@@ -1,0 +1,4 @@
+"group","sample_size","events","censored","age_mean","age_sd","age_median","age_min","age_max","followup_median_days","followup_min_days","followup_max_days"
+"Overall",227,164,63,62.4581497797357,9.0920446659459,63,39,82,259,5,1022
+"Male",137,111,26,63.3649635036496,9.16826039725604,64,39,82,225,11,1022
+"Female",90,53,37,61.0777777777778,8.84730363009522,61,41,77,292.5,5,965

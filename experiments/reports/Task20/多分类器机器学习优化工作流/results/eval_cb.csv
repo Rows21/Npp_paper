@@ -1,0 +1,8 @@
+"metric","CatBoost"
+"accuracy",0.972028
+"balanced_accuracy",0.962264
+"f1",
+"precision",
+"recall",
+"log_loss",0.073392
+"roc_auc_macro",0.998113

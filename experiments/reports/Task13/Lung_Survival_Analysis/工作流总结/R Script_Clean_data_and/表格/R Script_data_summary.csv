@@ -1,0 +1,16 @@
+Metric,Value
+Rows_raw,228
+Excluded_missing,1
+Excluded_invalid,0
+N_analyzed,227
+Deaths,164
+Censored,63
+N_Female,90
+Deaths_Female,53
+Censored_Female,37
+N_Male,137
+Deaths_Male,111
+Censored_Male,26
+Median_followup_Female_days,292.5
+Median_followup_Male_days,225
+Median_age_years,63

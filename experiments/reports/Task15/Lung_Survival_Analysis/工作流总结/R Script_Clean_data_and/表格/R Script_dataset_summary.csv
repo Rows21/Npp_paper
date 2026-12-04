@@ -1,0 +1,13 @@
+metric,value
+rows_raw,228
+rows_complete_cases,227
+rows_after_filter,227
+total_n,227
+events_death,164
+censored,63
+event_rate_pct,72.25
+median_followup_days,259
+female_n,90
+female_events,53
+male_n,137
+male_events,111

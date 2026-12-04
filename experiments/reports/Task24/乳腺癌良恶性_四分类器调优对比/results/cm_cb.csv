@@ -1,0 +1,5 @@
+"estimator","true_class","pred_class","count"
+"CatBoost","0","0",90
+"CatBoost","0","1",0
+"CatBoost","1","0",4
+"CatBoost","1","1",49

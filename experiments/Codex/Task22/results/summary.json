@@ -1,0 +1,157 @@
+{
+  "selected_model": "Logistic Regression",
+  "target_mapping": {
+    "0": "benign",
+    "1": "malignant"
+  },
+  "config": {
+    "seed": 42,
+    "test_size": 0.2,
+    "outer_folds": 5,
+    "inner_folds": 3,
+    "n_iter": 16,
+    "jobs": 4,
+    "selection_metric": "roc_auc",
+    "tie_breakers": [
+      "lower outer-fold ROC-AUC SD",
+      "alphabetical name"
+    ],
+    "threshold_policy": "estimator default predict rule, fixed before evaluation",
+    "bootstrap_repeats": 2000
+  },
+  "dataset": {
+    "samples": 569,
+    "features": 30,
+    "missing_values": 0,
+    "train_samples": 455,
+    "test_samples": 114,
+    "train_class_counts": {
+      "0": 285,
+      "1": 170
+    },
+    "test_class_counts": {
+      "0": 72,
+      "1": 42
+    },
+    "sha256": "3019c221882c9c756a9b1c76da7ad72cf606ffe8e51791044aeaadeb33efbd12"
+  },
+  "feature_names": [
+    "mean radius",
+    "mean texture",
+    "mean perimeter",
+    "mean area",
+    "mean smoothness",
+    "mean compactness",
+    "mean concavity",
+    "mean concave points",
+    "mean symmetry",
+    "mean fractal dimension",
+    "radius error",
+    "texture error",
+    "perimeter error",
+    "area error",
+    "smoothness error",
+    "compactness error",
+    "concavity error",
+    "concave points error",
+    "symmetry error",
+    "fractal dimension error",
+    "worst radius",
+    "worst texture",
+    "worst perimeter",
+    "worst area",
+    "worst smoothness",
+    "worst compactness",
+    "worst concavity",
+    "worst concave points",
+    "worst symmetry",
+    "worst fractal dimension"
+  ],
+  "best_params": {
+    "model__C": 1.918537370384187,
+    "model__class_weight": "balanced",
+    "model__penalty": "l2"
+  },
+  "final_inner_best_auc": 0.9951402629380469,
+  "test_metrics": {
+    "roc_auc": 0.9917328042328042,
+    "average_precision": 0.9884964064842114,
+    "accuracy": 0.9736842105263158,
+    "balanced_accuracy": 0.9692460317460317,
+    "precision": 0.975609756097561,
+    "recall": 0.9523809523809523,
+    "f1": 0.963855421686747,
+    "specificity": 0.9861111111111112
+  },
+  "score_type": "decision_function",
+  "test_auc_ci95": [
+    0.9778439153439153,
+    1.0
+  ],
+  "confusion_matrix": [
+    [
+      71,
+      1
+    ],
+    [
+      2,
+      40
+    ]
+  ],
+  "confusion_matrix_order": [
+    "benign (0)",
+    "malignant (1)"
+  ],
+  "classification_report": {
+    "benign": {
+      "precision": 0.9726027397260274,
+      "recall": 0.9861111111111112,
+      "f1-score": 0.9793103448275862,
+      "support": 72.0
+    },
+    "malignant": {
+      "precision": 0.975609756097561,
+      "recall": 0.9523809523809523,
+      "f1-score": 0.963855421686747,
+      "support": 42.0
+    },
+    "accuracy": 0.9736842105263158,
+    "macro avg": {
+      "precision": 0.9741062479117941,
+      "recall": 0.9692460317460317,
+      "f1-score": 0.9715828832571666,
+      "support": 114.0
+    },
+    "weighted avg": {
+      "precision": 0.9737105878629081,
+      "recall": 0.9736842105263158,
+      "f1-score": 0.9736164257756981,
+      "support": 114.0
+    }
+  },
+  "classification_report_text": "              precision    recall  f1-score   support\n\n      benign     0.9726    0.9861    0.9793        72\n   malignant     0.9756    0.9524    0.9639        42\n\n    accuracy                         0.9737       114\n   macro avg     0.9741    0.9692    0.9716       114\nweighted avg     0.9737    0.9737    0.9736       114\n",
+  "versions": {
+    "python": "3.12.12",
+    "numpy": "2.1.3",
+    "pandas": "2.2.3",
+    "scipy": "1.13.1",
+    "scikit-learn": "1.5.2",
+    "catboost": "1.2.8",
+    "matplotlib": "3.10.8",
+    "joblib": "1.5.3",
+    "threadpoolctl": "3.6.0"
+  },
+  "python_executable": "C:\\Users\\RW\\AppData\\Local\\Programs\\Orange\\python.exe",
+  "command": [
+    "run_workflow.py",
+    "--output",
+    "results",
+    "--n-iter",
+    "16",
+    "--jobs",
+    "4"
+  ],
+  "created_utc": "2026-10-21T00:44:12.347544+00:00",
+  "model_serialization_verified": true,
+  "elapsed_seconds": 141.06925209995825
+}

@@ -1,0 +1,29 @@
+Breast Cancer Wisconsin classification experiment
+Target: 1 = malignant; 0 = benign
+Split: 455 training / 114 test samples; random seed 42
+Search: 24 randomized candidates per model; 5-fold stratified CV
+All imputation and scaling fitted inside fold-specific pipelines.
+
+   model  mean_cv_roc_auc  std_cv_roc_auc  mean_cv_recall  mean_cv_f1
+      LR         0.995769        0.004666        0.952941    0.964048
+     SVM         0.995562        0.003772        0.958824    0.964423
+CatBoost         0.994943        0.003120        0.952941    0.964332
+      RF         0.989370        0.005525        0.947059    0.944225
+
+Selected by mean CV ROC-AUC: LR
+Best parameters: {"classifier__C": 1.4024971326600353, "classifier__class_weight": null, "classifier__solver": "lbfgs"}
+
+Independent test results:
+roc_auc: 0.994709
+average_precision: 0.992361
+accuracy: 0.973684
+balanced_accuracy: 0.969246
+precision: 0.975610
+recall: 0.952381
+specificity: 0.986111
+f1: 0.963855
+Confusion matrix [[TN, FP], [FN, TP]]: [[71, 1], [2, 40]]
+
+CV results are tuning/selection scores, not unbiased generalization estimates.
+The independent test partition comes from the same dataset; no external cohort was evaluated.
+Elapsed: 82.9 seconds

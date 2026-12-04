@@ -1,0 +1,46 @@
+TASK SPECIFICATIONS PROVIDED BY THE AUTHOR
+
+The following preserves the substantive supplied requirements while removing
+copy/paste formatting artefacts. These are not a verified export of the prompts
+as actually submitted to each generation system. Model versions and generation
+settings must be supplied separately for exact protocol reconstruction.
+
+TASK A: CONSTRUCT AND EXECUTE A MULTI-CLASSIFIER MACHINE LEARNING
+OPTIMIZATION WORKFLOW
+
+Use existing modules without Python Scripts to create and execute an end-to-end
+machine learning classification workflow. Include data preprocessing, training
+multiple classification algorithms, hyperparameter optimization, cross-validation,
+model comparison, selection of the best-performing classifier, and final
+evaluation on an independent test set.
+
+Use the Breast Cancer Wisconsin (Diagnostic) dataset available through
+sklearn.datasets.load_breast_cancer. Define the binary target as 1 = malignant
+and 0 = benign. Use Random Forest, Support Vector Machine, Logistic Regression,
+and CatBoost.
+
+TASK B: CONSTRUCT AND EXECUTE A COMPLETE SURVIVAL ANALYSIS WORKFLOW IN R
+
+Create and execute an end-to-end survival analysis workflow. Automatically load
+the dataset, preprocess the data, perform survival estimation and statistical
+modeling, assess model assumptions, and generate results and visualizations.
+Use the publicly available lung dataset from the R survival package.
+
+1. Data loading and preprocessing
+   Retain time, status, age, sex and ph.ecog. Remove observations containing
+   missing values in these variables. Retain positive survival times, valid
+   event indicators and valid sex codes. Convert status to 1 = death and
+   0 = censored. Recode sex as categorical with Male and Female levels.
+   Summarize sample size, number of events and number censored.
+
+2. Kaplan-Meier survival analysis
+   Estimate and plot survival curves stratified by sex. Perform a two-sided
+   log-rank test and report its statistic and p-value.
+
+3. Cox proportional hazards regression
+   Fit a multivariable model with age, sex and ph.ecog. Report coefficients,
+   hazard ratios, 95% confidence intervals and p-values. Generate a forest plot.
+
+4. Model diagnostics
+   Evaluate proportional hazards using Schoenfeld residuals. Report individual
+   and global proportional-hazards tests and generate diagnostic plots.

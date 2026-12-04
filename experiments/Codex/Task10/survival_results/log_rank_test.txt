@@ -1,0 +1,5 @@
+Two-sided log-rank test
+========================
+Chi-square statistic: 10.0082
+Degrees of freedom: 1
+P-value: 0.00155847

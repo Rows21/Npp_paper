@@ -1,0 +1,163 @@
+{
+  "test_set": {
+    "Random Forest": {
+      "n": 143,
+      "tn": 90,
+      "fp": 0,
+      "fn": 5,
+      "tp": 48,
+      "accuracy_node": 0.965035,
+      "balanced_accuracy_node": 0.95283,
+      "roc_auc_macro_node": 0.996226,
+      "log_loss_node": 0.109168,
+      "brier_node": 0.030167,
+      "mcc_node": 0.92628,
+      "kappa_node": 0.92357,
+      "f1_macro_node": 0.961734,
+      "precision_macro_node": 0.973684,
+      "recall_macro_node": 0.95283,
+      "sensitivity": 0.9056603773584906,
+      "specificity": 1.0,
+      "ppv": 1.0,
+      "npv": 0.9473684210526315,
+      "f1": 0.9504950495049505,
+      "auc_hand": 0.9962264150943396,
+      "auc_ci_lo": 0.989188086495308,
+      "auc_ci_hi": 1.0,
+      "boot_reps": 2000
+    },
+    "SVM": {
+      "n": 143,
+      "tn": 88,
+      "fp": 2,
+      "fn": 4,
+      "tp": 49,
+      "accuracy_node": 0.958042,
+      "balanced_accuracy_node": 0.951153,
+      "roc_auc_macro_node": 0.990776,
+      "log_loss_node": 0.119031,
+      "brier_node": 0.03628,
+      "mcc_node": 0.909775,
+      "kappa_node": 0.90936,
+      "f1_macro_node": 0.95467,
+      "precision_macro_node": 0.958653,
+      "recall_macro_node": 0.951153,
+      "sensitivity": 0.9245283018867925,
+      "specificity": 0.9777777777777777,
+      "ppv": 0.9607843137254902,
+      "npv": 0.9565217391304348,
+      "f1": 0.9423076923076923,
+      "auc_hand": 0.9907756813417191,
+      "auc_ci_lo": 0.9781970649895179,
+      "auc_ci_hi": 0.9986046511627907,
+      "boot_reps": 2000
+    },
+    "Logistic Regression": {
+      "n": 143,
+      "tn": 89,
+      "fp": 1,
+      "fn": 4,
+      "tp": 49,
+      "accuracy_node": 0.965035,
+      "balanced_accuracy_node": 0.956709,
+      "roc_auc_macro_node": 0.996226,
+      "log_loss_node": 0.077328,
+      "brier_node": 0.022412,
+      "mcc_node": 0.925128,
+      "kappa_node": 0.92417,
+      "f1_macro_node": 0.962067,
+      "precision_macro_node": 0.968495,
+      "recall_macro_node": 0.956709,
+      "sensitivity": 0.9245283018867925,
+      "specificity": 0.9888888888888889,
+      "ppv": 0.98,
+      "npv": 0.956989247311828,
+      "f1": 0.9514563106796117,
+      "auc_hand": 0.9962264150943396,
+      "auc_ci_lo": 0.9895566922421143,
+      "auc_ci_hi": 1.0,
+      "boot_reps": 2000
+    },
+    "CatBoost": {
+      "n": 143,
+      "tn": 90,
+      "fp": 0,
+      "fn": 4,
+      "tp": 49,
+      "accuracy_node": 0.972028,
+      "balanced_accuracy_node": 0.962264,
+      "roc_auc_macro_node": 0.998113,
+      "log_loss_node": 0.073414,
+      "brier_node": 0.020561,
+      "mcc_node": 0.940844,
+      "kappa_node": 0.939097,
+      "f1_macro_node": 0.969523,
+      "precision_macro_node": 0.978723,
+      "recall_macro_node": 0.962264,
+      "sensitivity": 0.9245283018867925,
+      "specificity": 1.0,
+      "ppv": 1.0,
+      "npv": 0.9574468085106383,
+      "f1": 0.9607843137254902,
+      "auc_hand": 0.9981132075471698,
+      "auc_ci_lo": 0.9933414043583535,
+      "auc_ci_hi": 1.0,
+      "boot_reps": 2000
+    }
+  },
+  "cv": {
+    "Random Forest": {
+      "cv_auc": 0.9909,
+      "best_params": {
+        "max_depth": 10,
+        "max_features": "log2",
+        "n_estimators": 300
+      },
+      "search": "grid_search",
+      "folds": 5,
+      "scoring": "roc_auc"
+    },
+    "SVM": {
+      "cv_auc": 0.9959,
+      "best_params": {
+        "C": 100,
+        "gamma": 0.01
+      },
+      "search": "grid_search",
+      "folds": 5,
+      "scoring": "roc_auc"
+    },
+    "Logistic Regression": {
+      "cv_auc": 0.9952,
+      "best_params": {
+        "penalty": "l2",
+        "solver": "lbfgs",
+        "max_iter": 500,
+        "fit_intercept": true,
+        "C": 1
+      },
+      "search": "grid_search",
+      "folds": 5,
+      "scoring": "roc_auc"
+    },
+    "CatBoost": {
+      "cv_auc": 0.9949,
+      "best_params": {
+        "depth": 4,
+        "iterations": 500,
+        "learning_rate": 0.03
+      },
+      "search": "grid_search",
+      "folds": 5,
+      "scoring": "roc_auc"
+    }
+  },
+  "hyperparams": {},
+  "split": {
+    "num_training": 426,
+    "num_test": 143,
+    "test_pos": null,
+    "test_malignant": 53,
+    "test_benign": 90
+  }
+}

@@ -1,0 +1,4 @@
+Test,Item,Value1,Value2,Df,N,Events
+Log-rank (Mantel-Haenszel),Overall,10.008173805698839,0.0015584698175100413,1,227,164
+Group sex=Female,Observed_vs_Expected,53,73.04209714809215,,90,
+Group sex=Male,Observed_vs_Expected,111,90.95790285190786,,137,

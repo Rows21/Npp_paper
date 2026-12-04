@@ -1,0 +1,16 @@
+{
+  "status": "passed",
+  "models_compared": 4,
+  "outer_fold_results": 20,
+  "training_oof_predictions": 1820,
+  "heldout_predictions_reproduced": 114,
+  "checks": [
+    "disjoint train/test sample IDs",
+    "correct target mapping",
+    "matching outer folds for all algorithms",
+    "no holdout rows in OOF predictions",
+    "complete finite candidate scores",
+    "selection agrees with CV ranking",
+    "saved model reproduces test predictions and metrics"
+  ]
+}

@@ -1,0 +1,2 @@
+test,chisq,df,p_value,n_total,events_total,group_levels,n_by_group,events_by_group,expected_by_group
+Log-rank (Mantel-Haenszel) two-sided,10.008173805698839,1,0.0015584698175100413,227,164,sex=Female/sex=Male,90/137,53/111,73.0421/90.9579

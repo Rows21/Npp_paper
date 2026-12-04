@@ -1,0 +1,102 @@
+<!doctype html><html lang="en"><meta charset="utf-8">
+<title>Breast cancer classifier optimization results</title>
+<style>body{font:16px/1.6 system-ui;max-width:1150px;margin:40px auto;padding:0 24px;color:#172b40}table{border-collapse:collapse;font-size:14px}td,th{padding:8px;border:1px solid #ccd5df;text-align:left}img{max-width:100%}pre{white-space:pre-wrap;background:#f0f4f8;padding:18px}h1,h2{line-height:1.2}</style>
+<h1>Breast cancer classifier optimization</h1>
+<p>Selected classifier: <strong>SVM</strong>, based exclusively on the highest mean outer-fold ROC AUC.</p>
+<h2>Data and evaluation design</h2>
+<p>sklearn Breast Cancer Wisconsin (Diagnostic): 569 samples, 30 numeric features; 212 malignant and 357 benign.
+The original labels are inverted: <strong>1 = malignant, 0 = benign</strong>.
+The stratified split contains 455 development samples and 114 independent held-out test samples, using random seed 42.</p>
+<p>Each classifier uses 5-fold stratified outer cross-validation on development data.
+Every outer training fold runs a separate 3-fold randomized search with 12 candidates, optimized for ROC AUC.
+All classifiers share the same outer folds and candidate budget. Median imputation is fitted inside every training fold; SVM and LR also use fold-fitted standard scaling. No missing values were found in this dataset.
+Tree models use unscaled features. Class weighting is a search option; no resampling is performed.</p>
+<p>After classifier selection, a fresh inner-CV search refits the winner on all development samples.
+Only that fitted model is evaluated on the test set; test results do not change selection, hyperparameters or thresholds.
+Predictions use estimator defaults: probability threshold 0.5, or signed-margin threshold 0 for SVM. SVM scores are margins, not calibrated probabilities.
+There is no feature selection, early stopping, probability calibration or test-driven threshold tuning.</p>
+<h2>Nested cross-validation comparison</h2>
+<p>Values below are mean +/- sample SD. The CSV contains all metrics and full precision.</p>
+<table class="dataframe">
+  <thead>
+    <tr style="text-align: right;">
+      <th>Classifier</th>
+      <th>roc_auc</th>
+      <th>average_precision</th>
+      <th>accuracy</th>
+      <th>sensitivity</th>
+      <th>specificity</th>
+      <th>f1</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>SVM</td>
+      <td>0.9949 +/- 0.0047</td>
+      <td>0.9938 +/- 0.0048</td>
+      <td>0.9736 +/- 0.0125</td>
+      <td>0.9471 +/- 0.0383</td>
+      <td>0.9895 +/- 0.0157</td>
+      <td>0.9639 +/- 0.0176</td>
+    </tr>
+    <tr>
+      <td>CatBoost</td>
+      <td>0.9939 +/- 0.0038</td>
+      <td>0.9925 +/- 0.0036</td>
+      <td>0.9758 +/- 0.0092</td>
+      <td>0.9529 +/- 0.0263</td>
+      <td>0.9895 +/- 0.0157</td>
+      <td>0.9671 +/- 0.0125</td>
+    </tr>
+    <tr>
+      <td>LR</td>
+      <td>0.9906 +/- 0.0046</td>
+      <td>0.9895 +/- 0.0036</td>
+      <td>0.9692 +/- 0.0211</td>
+      <td>0.9412 +/- 0.0416</td>
+      <td>0.9860 +/- 0.0147</td>
+      <td>0.9578 +/- 0.0294</td>
+    </tr>
+    <tr>
+      <td>RF</td>
+      <td>0.9886 +/- 0.0059</td>
+      <td>0.9864 +/- 0.0063</td>
+      <td>0.9560 +/- 0.0174</td>
+      <td>0.9353 +/- 0.0383</td>
+      <td>0.9684 +/- 0.0147</td>
+      <td>0.9406 +/- 0.0241</td>
+    </tr>
+  </tbody>
+</table>
+<p>Standard deviations describe variation across outer folds (ddof=1); they are not confidence intervals.
+The maximum of four model CV means is subject to selection optimism. The independent test set provides the final assessment.
+Small differences do not establish that one model family is universally better.</p>
+<img src="cv_comparison.png" alt="Nested cross-validation comparison">
+<h2>Final fitted hyperparameters</h2>
+<pre>{
+  &quot;model__C&quot;: 0.25070663643916685,
+  &quot;model__class_weight&quot;: &quot;balanced&quot;,
+  &quot;model__kernel&quot;: &quot;linear&quot;
+}</pre>
+<p>Final search best inner-CV AUC: 0.99545. This is a tuning score, not an independent performance estimate.</p>
+<h2>Independent test evaluation</h2>
+<table><tr><th>Metric</th><th>Value</th><th>95% bootstrap interval</th></tr><tr><td>roc_auc</td><td>0.9960</td><td>[0.9861, 1.0000]</td></tr><tr><td>average_precision</td><td>0.9945</td><td>[0.9818, 1.0000]</td></tr><tr><td>accuracy</td><td>0.9737</td><td>[0.9386, 1.0000]</td></tr><tr><td>balanced_accuracy</td><td>0.9692</td><td>[0.9315, 1.0000]</td></tr><tr><td>precision</td><td>0.9756</td><td>[0.9286, 1.0000]</td></tr><tr><td>sensitivity</td><td>0.9524</td><td>[0.8810, 1.0000]</td></tr><tr><td>specificity</td><td>0.9861</td><td>[0.9583, 1.0000]</td></tr><tr><td>f1</td><td>0.9639</td><td>[0.9157, 1.0000]</td></tr></table>
+<p>Positive-class precision, recall/sensitivity and F1 refer to malignancy. Specificity is benign recall.
+Confusion matrix rows = actual, columns = predicted, class order [benign, malignant]:
+TN=71, FP=1, FN=2, TP=40.</p>
+<p>Intervals use 2,000 stratified test-set bootstrap samples. They are conditional on this trained model and observed test class counts;
+they do not include model-selection or retraining uncertainty. This is an internal held-out split from the same source, not external clinical validation.</p>
+<img src="test_evaluation.png" alt="Test ROC, precision-recall and confusion matrix">
+<h2>Reproduction and artifacts</h2>
+<pre>python -m pip install -r requirements.txt
+python classification_workflow.py --output results</pre>
+<p>The workflow saves model_comparison.csv, outer_fold_results.csv, all randomized-search candidate scores under searches/,
+development_oof_predictions.csv, test_predictions.csv, split_manifest.csv, summary.json, best_model.joblib and figures.
+The saved pipeline includes preprocessing and expects the 30 feature columns in the original sklearn order.
+The model is trained on development data only; the test set remains excluded. Load trusted joblib files only.</p>
+<p>Python 3.12.12; scikit-learn 1.5.2.
+Runtime: 106.1 seconds. See summary.json for configuration and versions.</p>
+<h2>Method references</h2><ul>
+<li><a href="https://scikit-learn.org/stable/auto_examples/model_selection/plot_nested_cross_validation_iris.html">scikit-learn: nested versus non-nested cross-validation</a></li>
+<li><a href="https://scikit-learn.org/stable/modules/generated/sklearn.datasets.load_breast_cancer.html">scikit-learn: dataset definition and original labels</a></li>
+<li><a href="https://catboost.ai/docs/en/concepts/python-reference_catboostclassifier">CatBoostClassifier documentation</a></li></ul></html>

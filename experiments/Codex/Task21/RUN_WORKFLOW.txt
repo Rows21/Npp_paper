@@ -1,0 +1,58 @@
+Breast Cancer Wisconsin (Diagnostic) classification workflow
+=========================================================
+
+Python 3.12 is recommended. Install dependencies into your chosen environment:
+  python -m pip install -r requirements.txt
+
+Run the complete workflow:
+  python classification_workflow.py --output results
+
+In the environment used for this execution (PowerShell):
+  & 'C:\Users\RW\AppData\Local\Programs\Orange\python.exe' classification_workflow.py --output results
+
+Open results/report.html to review the comparison, test evaluation and methods.
+The output directory also contains CSV files, summary.json, two PNG figures,
+search candidate scores, and best_model.joblib (the entire fitted pipeline).
+execution.log records the actual run.
+
+Design:
+- Load sklearn.datasets.load_breast_cancer; invert sklearn's target labels so
+  1 = malignant and 0 = benign.
+- Reserve a stratified 20% test set before model development (random seed 42).
+- Compare RF, SVM, LR and CatBoost with shared five-fold outer CV.
+- In each outer training fold, perform a separate three-fold randomized search
+  with 12 candidate parameter sets, maximizing ROC AUC.
+- Fit median imputation inside every training fold; also standardize features
+  for SVM and LR inside the pipeline. All data are numeric and complete.
+- Select the classifier family with the highest mean outer-fold ROC AUC.
+- Tune that classifier again on all development data, then refit it.
+- Evaluate the selected model on the independent test set once. Use default
+  prediction thresholds. No thresholds or hyperparameters are chosen by test
+  performance. SVM ranking scores are signed margins, not probabilities.
+- Report ROC AUC, average precision, accuracy, balanced accuracy, malignant
+  precision/sensitivity/F1, specificity, and confusion counts. Test intervals
+  use 2,000 stratified bootstrap samples conditional on the fitted model.
+
+Command-line options:
+  --seed 42 --test-size 0.2 --outer-folds 5 --inner-folds 3 --n-iter 12 --jobs 4
+Verify the completed artifacts without retraining:
+  python verify_workflow.py --output results
+The candidate count is a search budget, not exhaustive optimization. Increasing
+it creates a different experiment. Use a separate --output path for new runs.
+The winner's CV mean is subject to selection optimism; the held-out test set
+is the final assessment. This is an internal held-out split from the same
+dataset, not validation on a separately collected external population.
+
+Use the fitted artifact on rows with the original 30 feature names/order:
+  import joblib
+  from sklearn.datasets import load_breast_cancer
+  model = joblib.load('results/best_model.joblib')
+  X = load_breast_cancer(as_frame=True).data
+  prediction = model.predict(X.iloc[:2])  # 1 malignant, 0 benign
+Only load trusted joblib artifacts. The saved model excludes the test set from
+training so its documented independent evaluation remains valid.
+
+Primary method references:
+https://scikit-learn.org/stable/auto_examples/model_selection/plot_nested_cross_validation_iris.html
+https://scikit-learn.org/stable/modules/generated/sklearn.datasets.load_breast_cancer.html
+https://catboost.ai/docs/en/concepts/python-reference_catboostclassifier

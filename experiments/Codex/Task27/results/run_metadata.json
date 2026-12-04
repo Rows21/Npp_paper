@@ -1,0 +1,79 @@
+{
+  "completed_at_utc": "2026-10-21T01:32:42.708321+00:00",
+  "dataset": "sklearn.datasets.load_breast_cancer",
+  "dataset_sha256": "3019c221882c9c756a9b1c76da7ad72cf606ffe8e51791044aeaadeb33efbd12",
+  "features": [
+    "mean radius",
+    "mean texture",
+    "mean perimeter",
+    "mean area",
+    "mean smoothness",
+    "mean compactness",
+    "mean concavity",
+    "mean concave points",
+    "mean symmetry",
+    "mean fractal dimension",
+    "radius error",
+    "texture error",
+    "perimeter error",
+    "area error",
+    "smoothness error",
+    "compactness error",
+    "concavity error",
+    "concave points error",
+    "symmetry error",
+    "fractal dimension error",
+    "worst radius",
+    "worst texture",
+    "worst perimeter",
+    "worst area",
+    "worst smoothness",
+    "worst compactness",
+    "worst concavity",
+    "worst concave points",
+    "worst symmetry",
+    "worst fractal dimension"
+  ],
+  "target_mapping": {
+    "benign": 0,
+    "malignant": 1
+  },
+  "samples": 569,
+  "predictors": 30,
+  "missing_values": 0,
+  "train_size": 455,
+  "test_size": 114,
+  "train_class_counts": {
+    "0": 285,
+    "1": 170
+  },
+  "test_class_counts": {
+    "0": 72,
+    "1": 42
+  },
+  "seed": 42,
+  "cv_folds": 5,
+  "search_candidates_per_model": 20,
+  "search_jobs": 2,
+  "selection_metric": "mean CV ROC-AUC",
+  "tie_break": "alphabetical model name",
+  "selected_model": "LR",
+  "selected_parameters": {
+    "model__C": 2.465832945854912,
+    "model__class_weight": null,
+    "model__l1_ratio": 0.0
+  },
+  "threshold": "Estimator default: probability 0.5 or SVM decision score 0; not tuned",
+  "cv_caveat": "CV scores were used for tuning and selection and can be optimistic; test data were held out until final evaluation.",
+  "versions": {
+    "python": "3.12.14",
+    "numpy": "2.5.4",
+    "pandas": "3.0.6",
+    "scipy": "1.18.1",
+    "scikit-learn": "1.9.1",
+    "catboost": "1.2.10",
+    "matplotlib": "3.11.2",
+    "joblib": "1.6.0"
+  },
+  "total_seconds": 85.62847840000177
+}

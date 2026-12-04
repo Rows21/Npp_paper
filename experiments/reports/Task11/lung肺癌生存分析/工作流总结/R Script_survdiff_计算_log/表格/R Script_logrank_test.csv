@@ -1,0 +1,4 @@
+Test,Group,N,Observed,Expected,ChiSquare,DF,PValue
+Log-rank (Mantel-Haenszel),sex=Female,90,53,73.04209714809215,,,
+Log-rank (Mantel-Haenszel),sex=Male,137,111,90.95790285190786,,,
+Log-rank (Mantel-Haenszel),TOTAL,227,164,164,10.008173805698839,1,0.0015584698175100413

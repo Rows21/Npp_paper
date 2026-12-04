@@ -1,0 +1,4 @@
+PASS: valid complete-case data and event recoding
+PASS: cohort, Kaplan-Meier, and Cox counts agree
+PASS: finite estimates, valid HR/CI extraction, and all four PH tests
+PASS: workflow completed without a model or graphics error

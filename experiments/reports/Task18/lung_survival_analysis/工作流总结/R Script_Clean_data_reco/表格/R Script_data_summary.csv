@@ -1,0 +1,9 @@
+metric,value
+rows_in_input,228
+rows_complete_case,227
+sample_size,227
+deaths,164
+censored,63
+male,137
+female,90
+median_time_days,259

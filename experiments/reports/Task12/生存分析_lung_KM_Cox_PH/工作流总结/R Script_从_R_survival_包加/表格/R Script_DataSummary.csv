@@ -1,0 +1,16 @@
+Metric,Value
+Records in source dataset (survival::lung),228
+Records complete on analysis variables,227
+Records after validity filters,227
+Final analysis sample size (n),227
+Events (death),164
+Censored,63
+Event rate (%),72.2
+Male (n),137
+Female (n),90
+Events among males,111
+Events among females,53
+"Median observed time, days",259
+"Median age, years",63.00
+"Mean age, years",62.46
+"Maximum follow-up, days",1022

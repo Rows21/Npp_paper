@@ -1,0 +1,24 @@
+2026-10-20 17:33:03,808 Data: (569, 30); training=455; held-out test=114; malignant=1
+2026-10-20 17:33:12,497 RF outer fold 1/5: AUC=0.9871, recall=0.9118 (8.7s)
+2026-10-20 17:33:21,142 RF outer fold 2/5: AUC=0.9985, recall=0.9706 (8.6s)
+2026-10-20 17:33:29,687 RF outer fold 3/5: AUC=0.9907, recall=0.8824 (8.5s)
+2026-10-20 17:33:38,279 RF outer fold 4/5: AUC=0.9830, recall=0.9412 (8.6s)
+2026-10-20 17:33:46,968 RF outer fold 5/5: AUC=0.9861, recall=0.9706 (8.7s)
+2026-10-20 17:33:47,404 SVM outer fold 1/5: AUC=0.9959, recall=0.8824 (0.4s)
+2026-10-20 17:33:47,834 SVM outer fold 2/5: AUC=0.9985, recall=0.9706 (0.4s)
+2026-10-20 17:33:48,261 SVM outer fold 3/5: AUC=0.9979, recall=0.9118 (0.4s)
+2026-10-20 17:33:48,700 SVM outer fold 4/5: AUC=0.9830, recall=0.9412 (0.4s)
+2026-10-20 17:33:49,142 SVM outer fold 5/5: AUC=0.9979, recall=0.9706 (0.4s)
+2026-10-20 17:33:49,558 LR outer fold 1/5: AUC=0.9943, recall=0.8824 (0.4s)
+2026-10-20 17:33:49,971 LR outer fold 2/5: AUC=0.9917, recall=0.9706 (0.4s)
+2026-10-20 17:33:50,391 LR outer fold 3/5: AUC=0.9850, recall=0.9118 (0.4s)
+2026-10-20 17:33:50,808 LR outer fold 4/5: AUC=0.9871, recall=0.9706 (0.4s)
+2026-10-20 17:33:51,218 LR outer fold 5/5: AUC=0.9964, recall=0.9706 (0.4s)
+2026-10-20 17:34:23,522 CatBoost outer fold 1/5: AUC=0.9964, recall=0.9412 (32.3s)
+2026-10-20 17:34:54,158 CatBoost outer fold 2/5: AUC=0.9990, recall=1.0000 (30.6s)
+2026-10-20 17:35:26,618 CatBoost outer fold 3/5: AUC=0.9969, recall=0.9118 (32.5s)
+2026-10-20 17:35:58,960 CatBoost outer fold 4/5: AUC=0.9866, recall=0.9706 (32.3s)
+2026-10-20 17:36:31,291 CatBoost outer fold 5/5: AUC=0.9886, recall=0.9706 (32.3s)
+2026-10-20 17:36:31,308 Selected SVM using training-only nested CV; retuning on all 455 training rows
+2026-10-20 17:36:32,398 Test results for SVM: {"roc_auc": 0.9923941798941799, "average_precision": 0.989505859993665, "accuracy": 0.9649122807017544, "balanced_accuracy": 0.9523809523809523, "precision": 1.0, "recall": 0.9047619047619048, "specificity": 1.0, "f1": 0.95, "brier_score": 0.031738346846819324, "log_loss": 0.11101611749060686, "true_negatives": 72, "false_positives": 0, "false_negatives": 4, "true_positives": 38}
+2026-10-20 17:36:32,399 Complete in 208.6s. Report: E:\NPP\Codex\Task20\results\report.html

@@ -1,0 +1,6 @@
+PASS: complete-case filtering and explicit event/sex recoding
+PASS: cohort, KM, and Cox sample sizes and event totals agree
+PASS: finite coefficients and ordered confidence intervals
+PASS: PH p-values and monotone survival probabilities
+PASS: cleaned CSV round trip
+PASS: four PNGs, four PDFs, and self-contained HTML report

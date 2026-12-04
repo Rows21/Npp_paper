@@ -1,0 +1,11 @@
+metric,value
+rows_raw,228
+rows_no_missing,227
+rows_clean,227
+events_death,164
+censored,63
+n_male,137
+n_female,90
+events_male,111
+events_female,53
+median_time_days,259

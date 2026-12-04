@@ -1,0 +1,78 @@
+<!doctype html><html lang='en'><head><meta charset='utf-8'>
+<meta name='viewport' content='width=device-width, initial-scale=1'>
+<title>Lung cancer survival analysis</title><style>
+body{font:16px/1.6 system-ui,sans-serif;color:#243447;background:#f4f7fa;margin:0}
+main{max-width:1120px;margin:35px auto;padding:35px;background:white;border-radius:12px}
+h1,h2{line-height:1.25}h1{color:#2563a6}h2{margin-top:38px}a{color:#2563a6}
+.lead{font-size:19px}.table-wrap{overflow-x:auto}table{border-collapse:collapse;width:100%;font-size:14px}
+th,td{padding:9px 12px;border-bottom:1px solid #dbe4ed;text-align:right;white-space:nowrap}
+th:first-child,td:first-child{text-align:left}th{background:#eef3f8}figure{margin:25px 0}
+img{display:block;width:100%;height:auto}figcaption{font-size:14px;color:#526477}
+code{background:#eef3f8;padding:2px 5px} .note{padding:15px 20px;background:#eef3f8;border-left:4px solid #2563a6}
+</style></head><body><main><h1>Lung cancer survival analysis</h1>
+<p class='lead'>227 patients; 164 deaths; 63 censored observations.</p>
+<p>Source: the NCCTG lung cancer dataset bundled with the R <code>survival</code> package. Survival time is measured in days.</p>
+<h2>Data preparation</h2>
+<p>Only time, status, age, sex, and ph.ecog were retained. Complete cases were filtered for finite positive survival time, original status codes 1/2, and original sex codes 1/2. Status was then recoded to 1 = death and 0 = censored. Sex has levels Male (reference) and Female. The same cleaned cohort was used throughout.</p>
+<div class='table-wrap'><table><thead><tr><th>step</th><th>n</th></tr></thead><tbody><tr><td>Original rows</td><td>228</td></tr>
+<tr><td>Removed: missing selected variables</td><td>1</td></tr>
+<tr><td>Removed: invalid time/status/sex after missing-value removal</td><td>0</td></tr>
+<tr><td>Retained rows</td><td>227</td></tr></tbody></table></div>
+<div class='table-wrap'><table><thead><tr><th>sex</th><th>n</th><th>events</th><th>censored</th><th>age_mean</th><th>age_sd</th></tr></thead><tbody><tr><td>Male</td><td>137</td><td>111</td><td>26</td><td>63.36</td><td>9.168</td></tr>
+<tr><td>Female</td><td>90</td><td>53</td><td>37</td><td>61.08</td><td>8.847</td></tr></tbody></table></div>
+<p>Missingness before cleaning:</p>
+<div class='table-wrap'><table><thead><tr><th>variable</th><th>missing</th></tr></thead><tbody><tr><td>time</td><td>0</td></tr>
+<tr><td>status</td><td>0</td></tr>
+<tr><td>age</td><td>0</td></tr>
+<tr><td>sex</td><td>0</td></tr>
+<tr><td>ph.ecog</td><td>1</td></tr></tbody></table></div>
+<p>ECOG score distribution in the cleaned cohort:</p>
+<div class='table-wrap'><table><thead><tr><th>sex</th><th>ph.ecog</th><th>Freq</th></tr></thead><tbody><tr><td>Male</td><td>0</td><td>36</td></tr>
+<tr><td>Female</td><td>0</td><td>27</td></tr>
+<tr><td>Male</td><td>1</td><td>71</td></tr>
+<tr><td>Female</td><td>1</td><td>42</td></tr>
+<tr><td>Male</td><td>2</td><td>29</td></tr>
+<tr><td>Female</td><td>2</td><td>21</td></tr>
+<tr><td>Male</td><td>3</td><td>1</td></tr>
+<tr><td>Female</td><td>3</td><td>0</td></tr></tbody></table></div>
+<h2>Kaplan-Meier estimates and log-rank comparison</h2>
+<p>Curves include pointwise 95% log-log confidence intervals and censor marks. Numbers at risk count patients still under observation immediately before each displayed time. The ordinary log-rank test (rho = 0) tests equality of survival distributions against differences in either direction.</p>
+<div class='table-wrap'><table><thead><tr><th>test</th><th>chisq</th><th>df</th><th>p_value</th></tr></thead><tbody><tr><td>Two-sided log-rank</td><td>10.01</td><td>1</td><td>0.001558</td></tr></tbody></table></div>
+<div class='table-wrap'><table><thead><tr><th>sex</th><th>median_days</th><th>lower_95_days</th><th>upper_95_days</th></tr></thead><tbody><tr><td>Male</td><td>270</td><td>212</td><td>310</td></tr>
+<tr><td>Female</td><td>426</td><td>345</td><td>524</td></tr></tbody></table></div>
+<figure><img src='kaplan_meier_by_sex.png' alt='Kaplan-Meier survival probabilities by sex, with numbers at risk.'><figcaption>Kaplan-Meier survival probabilities by sex, with numbers at risk. <a href='kaplan_meier_by_sex.pdf'>Vector PDF</a></figcaption></figure>
+<h2>Adjusted Cox proportional hazards model</h2>
+<p><code>Surv(time, status) ~ age + sex + ph.ecog</code>, fitted using Efron handling of ties. Age and ECOG are numeric: effects correspond to a one-year and a one-point increase, respectively. Sex compares Female with Male. Coefficient tests and 95% confidence intervals use the Wald method.</p>
+<div class='table-wrap'><table><thead><tr><th>term</th><th>comparison</th><th>coefficient</th><th>standard_error</th><th>hazard_ratio</th><th>lower_95</th><th>upper_95</th><th>z</th><th>p_value</th></tr></thead><tbody><tr><td>age</td><td>Age (per year)</td><td>0.01107</td><td>0.009267</td><td>1.011</td><td>0.9929</td><td> 1.03</td><td>1.194</td><td>0.2324</td></tr>
+<tr><td>sexFemale</td><td>Female vs Male</td><td>-0.5526</td><td>0.1677</td><td>0.5754</td><td>0.4142</td><td>0.7994</td><td>-3.294</td><td>0.0009861</td></tr>
+<tr><td>ph.ecog</td><td>ECOG score (per point)</td><td>0.4637</td><td>0.1136</td><td> 1.59</td><td>1.273</td><td>1.986</td><td>4.083</td><td>4.447e-05</td></tr></tbody></table></div>
+<p>Adjusted female-to-male HR = 0.575 (95% CI 0.414 to 0.799); ECOG HR per point = 1.590 (95% CI 1.273 to 1.986). These are associations conditional on the other predictors.</p>
+<figure><img src='cox_forest_plot.png' alt='Adjusted hazard ratios with 95% confidence intervals.'><figcaption>Adjusted hazard ratios with 95% confidence intervals. <a href='cox_forest_plot.pdf'>Vector PDF</a></figcaption></figure>
+<h2>Proportional hazards diagnostics</h2>
+<p>Schoenfeld residual score tests use a Kaplan-Meier transformation of follow-up time. Each term is tested for a time-dependent effect, and the global test evaluates all terms jointly.</p>
+<div class='table-wrap'><table><thead><tr><th>term</th><th>chisq</th><th>df</th><th>p_value</th></tr></thead><tbody><tr><td>age</td><td>0.188</td><td>1</td><td>0.6646</td></tr>
+<tr><td>sex</td><td>2.305</td><td>1</td><td>0.1289</td></tr>
+<tr><td>ph.ecog</td><td>2.054</td><td>1</td><td>0.1518</td></tr>
+<tr><td>GLOBAL</td><td>4.464</td><td>3</td><td>0.2156</td></tr></tbody></table></div>
+<p class='note'>The global test does not provide evidence of departure from proportional hazards at the 0.05 level. A nonsignificant result does not establish that hazards are proportional. None of the individual term tests has p &lt; 0.05.</p>
+<figure><img src='schoenfeld_diagnostics.png' alt='Estimated time-varying coefficients with approximate uncertainty bands and constant-coefficient reference lines.'><figcaption>Estimated time-varying coefficients with approximate uncertainty bands and constant-coefficient reference lines. <a href='schoenfeld_diagnostics.pdf'>Vector PDF</a></figcaption></figure>
+<h2>Additional residual and influence diagnostics</h2>
+<figure><img src='residual_diagnostics.png' alt='Martingale, deviance, and standardized DFBETA diagnostic plots.'><figcaption>Martingale, deviance, and standardized DFBETA diagnostic plots. <a href='residual_diagnostics.pdf'>Vector PDF</a></figcaption></figure>
+<p>Martingale residual patterns are descriptive screens for covariate specification; deviance residuals highlight unusual observations. DFBETA guides of +/-2/sqrt(n) screen for possible influence and do not justify automatic deletion. The original cohort is retained for all estimates.</p>
+<h2>Interpretation and limitations</h2>
+<p>Kaplan-Meier and log-rank results are unadjusted. Cox estimates adjust for the listed predictors and assume log-linear age/ECOG effects, proportional hazards, and noninformative censoring conditional on the model. Schoenfeld tests address proportionality, not all these assumptions. Sparse ECOG categories limit functional-form assessment. Complete-case filtering may introduce selection bias; these observational associations do not establish causation.</p>
+<h2>Reproducibility and outputs</h2>
+<div class='table-wrap'><table><thead><tr><th>check</th><th>result</th></tr></thead><tbody><tr><td>Cleaning counts reconcile</td><td>PASS</td></tr>
+<tr><td>Death/censor mapping matches source</td><td>PASS</td></tr>
+<tr><td>Group totals reconcile</td><td>PASS</td></tr>
+<tr><td>Cox uses all cleaned observations</td><td>PASS</td></tr>
+<tr><td>Log-rank statistic independently recovered from observed/expected events</td><td>PASS</td></tr>
+<tr><td>Hazard ratios equal exp(coefficients)</td><td>PASS</td></tr>
+<tr><td>Wald confidence intervals independently recovered</td><td>PASS</td></tr>
+<tr><td>KM estimates bounded and nonincreasing</td><td>PASS</td></tr>
+<tr><td>PH tests include valid global and term p-values</td><td>PASS</td></tr></tbody></table></div>
+<p>Executed using R version 4.6.1 (2026-06-24 ucrt) and survival 3.8.6. No random procedures were used.</p>
+<p>Run <code>Rscript --vanilla survival_analysis.R</code> to regenerate this report and all outputs. An optional first argument specifies a different output directory.</p>
+<p><a href='analysis_summary.txt'>Plain-text results</a> &middot; <a href='cleaned_lung.csv'>Cleaned dataset</a> &middot; <a href='cox_results.csv'>Cox results CSV</a> &middot; <a href='proportional_hazards_tests.csv'>PH tests CSV</a> &middot; <a href='analysis_objects.rds'>Saved R objects</a> &middot; <a href='session_info.txt'>Session information</a></p>
+<p>Method documentation: <a href='https://stat.ethz.ch/R-manual/R-devel/library/survival/html/lung.html'>lung dataset</a>, <a href='https://stat.ethz.ch/R-manual/R-devel/library/survival/html/survdiff.html'>survdiff</a>, <a href='https://stat.ethz.ch/R-manual/R-devel/library/survival/html/cox.zph.html'>cox.zph</a>.</p>
+</main></body></html>

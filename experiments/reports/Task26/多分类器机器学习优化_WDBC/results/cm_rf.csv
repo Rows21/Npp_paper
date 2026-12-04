@@ -1,0 +1,5 @@
+"estimator","true_class","pred_class","count"
+"RandomForest","0","0",90
+"RandomForest","0","1",0
+"RandomForest","1","0",5
+"RandomForest","1","1",48

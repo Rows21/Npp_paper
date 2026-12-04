@@ -1,0 +1,154 @@
+<!doctype html><html lang="en"><meta charset="utf-8">
+<title>Breast cancer classifier comparison</title>
+<style>body{font:16px system-ui;max-width:1150px;margin:40px auto;padding:0 24px;color:#17323b}table{border-collapse:collapse;font-size:14px}td,th{padding:8px;border:1px solid #ccd6d9;text-align:right}img{max-width:100%}pre{background:#f1f5f6;padding:18px;white-space:pre-wrap}h1,h2{color:#176377}</style>
+<h1>Breast cancer classifier comparison</h1>
+<p>Selected classifier: <strong>SVM</strong>. Selection used only mean outer-fold ROC-AUC on the training partition. Only the selected classifier was evaluated on the independent test partition.</p>
+<h2>Data and validation</h2>
+<p>Wisconsin Diagnostic Breast Cancer: 569 samples, 30 numeric predictors. Target: <strong>1 = malignant (212), 0 = benign (357)</strong>, reversing sklearn's source encoding.
+The fixed stratified 80/20 split contains 455 training and 114 test samples. Random seed: 42.</p>
+<p>Each of four algorithms received 16 randomized hyperparameter trials per search, with 3-fold stratified inner cross-validation and 5-fold stratified outer cross-validation. All algorithms used identical outer partitions and corresponding inner partitions. Median imputation and, for LR/SVM, standardization were fitted inside every training fold. Trees used unscaled inputs. No data augmentation or oversampling was used.</p>
+<p>Outer-fold scores evaluate each algorithm's tuning procedure. The winner was retuned on all training samples with 5-fold cross-validation, then refitted on the complete training partition. The test set was excluded from preprocessing, tuning, model selection, and threshold choices.</p>
+<h2>Model comparison</h2>
+<table border="1" class="dataframe">
+  <thead>
+    <tr style="text-align: right;">
+      <th>model</th>
+      <th>roc_auc_mean</th>
+      <th>roc_auc_std</th>
+      <th>average_precision_mean</th>
+      <th>accuracy_mean</th>
+      <th>recall_mean</th>
+      <th>specificity_mean</th>
+      <th>f1_mean</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>SVM</td>
+      <td>0.9946</td>
+      <td>0.0066</td>
+      <td>0.9938</td>
+      <td>0.9670</td>
+      <td>0.9353</td>
+      <td>0.9860</td>
+      <td>0.9548</td>
+    </tr>
+    <tr>
+      <td>CatBoost</td>
+      <td>0.9935</td>
+      <td>0.0055</td>
+      <td>0.9921</td>
+      <td>0.9758</td>
+      <td>0.9588</td>
+      <td>0.9860</td>
+      <td>0.9673</td>
+    </tr>
+    <tr>
+      <td>LR</td>
+      <td>0.9909</td>
+      <td>0.0048</td>
+      <td>0.9898</td>
+      <td>0.9692</td>
+      <td>0.9412</td>
+      <td>0.9860</td>
+      <td>0.9578</td>
+    </tr>
+    <tr>
+      <td>RF</td>
+      <td>0.9891</td>
+      <td>0.0059</td>
+      <td>0.9862</td>
+      <td>0.9538</td>
+      <td>0.9353</td>
+      <td>0.9649</td>
+      <td>0.9383</td>
+    </tr>
+  </tbody>
+</table>
+<p>The CSV includes mean and sample standard deviation for every metric. Bars show outer-fold sample SD, not confidence intervals. Choosing the largest mean among algorithms can introduce selection optimism; the independent test evaluation is the final check. Small score differences do not establish a statistically significant winner.</p>
+<img src="model_comparison.png" alt="Nested cross-validation ROC-AUC comparison">
+<h2>Selected hyperparameters</h2><pre>{
+  &quot;model__C&quot;: 695.8780103230359,
+  &quot;model__class_weight&quot;: null,
+  &quot;model__gamma&quot;: 0.0006672367170464204
+}</pre>
+<h2>Independent test evaluation</h2><table border="1" class="dataframe">
+  <thead>
+    <tr style="text-align: right;">
+      <th>Metric</th>
+      <th>Value</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>roc_auc</td>
+      <td>0.9924</td>
+    </tr>
+    <tr>
+      <td>average_precision</td>
+      <td>0.9895</td>
+    </tr>
+    <tr>
+      <td>accuracy</td>
+      <td>0.9649</td>
+    </tr>
+    <tr>
+      <td>balanced_accuracy</td>
+      <td>0.9524</td>
+    </tr>
+    <tr>
+      <td>precision</td>
+      <td>1.0000</td>
+    </tr>
+    <tr>
+      <td>recall</td>
+      <td>0.9048</td>
+    </tr>
+    <tr>
+      <td>specificity</td>
+      <td>1.0000</td>
+    </tr>
+    <tr>
+      <td>f1</td>
+      <td>0.9500</td>
+    </tr>
+    <tr>
+      <td>brier_score</td>
+      <td>0.0317</td>
+    </tr>
+    <tr>
+      <td>log_loss</td>
+      <td>0.1110</td>
+    </tr>
+    <tr>
+      <td>true_negatives</td>
+      <td>72.0000</td>
+    </tr>
+    <tr>
+      <td>false_positives</td>
+      <td>0.0000</td>
+    </tr>
+    <tr>
+      <td>false_negatives</td>
+      <td>4.0000</td>
+    </tr>
+    <tr>
+      <td>true_positives</td>
+      <td>38.0000</td>
+    </tr>
+  </tbody>
+</table>
+<p>Recall, precision, F1, and average precision refer to malignant cases. Specificity refers to benign cases. Predictions use each estimator's default decision rule, without threshold tuning. LR, RF, and CatBoost use a 0.5 probability threshold; SVM uses its zero decision-margin boundary. ROC-AUC/AP use SVM decision margins or positive-class probabilities for the other estimators. Brier score and log loss always use probabilities.</p>
+<img src="test_evaluation.png" alt="Independent test ROC, precision-recall, and confusion matrix">
+<h2>Classification report</h2><pre>               precision    recall  f1-score   support
+
+   Benign (0)     0.9474    1.0000    0.9730        72
+Malignant (1)     1.0000    0.9048    0.9500        42
+
+     accuracy                         0.9649       114
+    macro avg     0.9737    0.9524    0.9615       114
+ weighted avg     0.9668    0.9649    0.9645       114
+</pre>
+<h2>Reproducibility and limits</h2>
+<p>All split indices, per-fold metrics, sampled candidate scores, selected parameters, test predictions, package versions, and the fitted preprocessing/model pipeline are saved beside this report. Nested CV out-of-fold predictions cover only training samples. The holdout is an independent random partition of this same dataset, not an external cohort. Results describe this dataset and do not demonstrate clinical readiness. No diagnostic recommendation is inferred.</p>
+</html>

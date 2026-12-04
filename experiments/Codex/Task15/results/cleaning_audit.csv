@@ -1,0 +1,5 @@
+"step","n"
+"Original rows",228
+"Removed: missing selected variables",1
+"Removed: invalid time/status/sex after missing-value removal",0
+"Retained rows",227

@@ -1,0 +1,49 @@
+{
+  "dataset": "Wisconsin Original Breast Cancer (NPPManual source)",
+  "protocol": "npp-compatible",
+  "input_csv": "E:\\NPP\\Task2_NPPManual\\Task_MLO\\table_collector_20261023_100405_286\\Table_0002.csv",
+  "input_sha256": "fa7d890fd0b50a818174cc1f9c3cbb77486eaca1207d55169b8e3fa23d024bdc",
+  "script_sha256": "1e6828e880fbf071c4c8e0fcb8ade5efe7b24c51a8ad52aa747a4cc1dad080fb",
+  "missing_values_before_imputation": 16,
+  "feature_names": [
+    "Cl.thickness",
+    "Cell.size",
+    "Cell.shape",
+    "Marg.adhesion",
+    "Epith.c.size",
+    "Bare.nuclei",
+    "Bl.cromatin",
+    "Normal.nucleoli",
+    "Mitoses"
+  ],
+  "excluded_columns": [
+    "Id",
+    "Class"
+  ],
+  "preprocessing": "global median imputation; original unscaled nine features; NPP-compatible search grids",
+  "rf_random_state": 42,
+  "npp_rf_random_state_in_saved_model": null,
+  "positive_class": "malignant",
+  "n_samples": 699,
+  "n_features": 9,
+  "train_size": 559,
+  "test_size": 140,
+  "random_seed": 42,
+  "test_fraction": 0.2,
+  "cross_validation": "StratifiedKFold(5, shuffle=True, random_state=42)",
+  "tuning_metric": "ROC-AUC",
+  "selection_rule": "highest mean 5-fold CV ROC-AUC on training set only",
+  "selected_classifier": "LogisticRegression",
+  "selected_cv_auc": 0.9937293430083625,
+  "selected_params": {
+    "model__C": 10.0
+  },
+  "total_seconds": 5.675659299995459,
+  "python_version": "3.12.14",
+  "library_versions": {
+    "scikit-learn": "1.9.1",
+    "catboost": "1.2.10",
+    "numpy": "2.5.4",
+    "pandas": "3.0.6"
+  }
+}

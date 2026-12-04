@@ -1,0 +1,2 @@
+raw_rows,excluded_missing,excluded_invalid,sample_size,events,censored,event_rate,median_follow_up_days,male_n,female_n,age_mean,age_sd
+228,1,0,227,164,63,0.7225,259,137,90,62.46,9.09

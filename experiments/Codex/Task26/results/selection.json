@@ -1,0 +1,15 @@
+{
+  "winner": "LR",
+  "criterion": "highest mean training CV ROC-AUC",
+  "tie_breakers": [
+    "highest mean CV malignant recall",
+    "alphabetical model name"
+  ],
+  "best_params": {
+    "classifier__C": 1.4024971326600353,
+    "classifier__class_weight": null,
+    "classifier__solver": "lbfgs"
+  },
+  "best_cv_roc_auc": 0.9957688338493291,
+  "test_used_for_selection": false
+}

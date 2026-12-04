@@ -1,0 +1,10 @@
+Cleaned lung dataset summary
+=============================
+Sample size: 227
+Events (deaths): 164
+Censored observations: 63
+Male: 137
+Female: 90
+Median follow-up time: 259.0 days
+
+Variables retained: time, event, age, sex, ph.ecog

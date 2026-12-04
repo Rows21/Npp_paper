@@ -1,0 +1,19 @@
+Survival analysis workflow
+Generated: 2026-10-20 13:50:45 EDT
+
+Cleaned dataset summary
+Sample size: 227
+Events (death): 164
+Censored: 63
+Male: 137
+Female: 90
+Missing values remaining: 0
+
+Kaplan–Meier and log-rank comparison
+Log-rank chi-square: 10.0082
+Log-rank degrees of freedom: 1
+Log-rank p-value: 0.001558
+
+Cox model formula: Surv(time, event) ~ age + sex + ph.ecog
+Proportional hazards results are in proportional_hazards_tests.csv.
+The global proportional hazards test is the row labeled GLOBAL.

@@ -1,0 +1,6 @@
+﻿metric,Logistic_Classifier,RF_Classifier,SVM_Classifier,CB_Classifier
+accuracy,0.935714,0.95,0.964286,0.95
+f1_weighted,0.935193,0.950121,0.964531,0.950121
+precision_weighted,0.935639,0.950348,0.965726,0.950348
+recall_weighted,0.935714,0.95,0.964286,0.95
+roc_auc_weighted,0.994339,0.988451,0.976449,0.992074

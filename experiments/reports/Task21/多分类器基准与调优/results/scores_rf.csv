@@ -1,0 +1,10 @@
+"metric","RandomForest"
+"accuracy",0.965035
+"balanced_accuracy",0.95283
+"kappa",0.92357
+"mcc",0.92628
+"f1_macro",0.961734
+"precision_macro",0.973684
+"recall_macro",0.95283
+"log_loss",0.109168
+"roc_auc_macro",0.996226

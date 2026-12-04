@@ -1,0 +1,159 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><title>Breast cancer classification results</title>
+<style>body{font:16px/1.5 system-ui;max-width:1150px;margin:36px auto;padding:0 20px;color:#182c3a}
+table{border-collapse:collapse;display:block;overflow:auto}td,th{padding:8px 12px;border:1px solid #ccd5dc}
+th{background:#edf3f6}pre{background:#f4f6f8;padding:16px;overflow:auto}img{width:100%}</style>
+<h1>Breast cancer classification workflow</h1>
+<p>Selected classifier: <strong>SVM</strong>.
+Selection used training cross-validation ROC-AUC only; test data were used after selection.</p>
+<h2>Data and method</h2>
+<p>569 samples, 30 predictors; target 1 = malignant and 0 = benign. Seed 42.
+Stratified 80/20 split: 455 training samples and 114 test samples.
+The dataset contains 0 missing predictor values;
+median imputation remains in every pipeline to support missing inputs.
+Only SVM and Logistic Regression are standardized.</p>
+<p>All classifiers use identical 5-fold shuffled, stratified training folds.
+GridSearchCV clones and fits each complete pipeline inside each fold, including the imputer
+and scaler. The best candidate per classifier maximizes mean ROC-AUC. The classifier with
+highest mean ROC-AUC wins; exact cross-classifier ties use mean F1 and then model name.
+The selected pipeline is refitted on the complete training partition before test evaluation.</p>
+<h2>Cross-validation comparison</h2><table border="1" class="dataframe">
+  <thead>
+    <tr style="text-align: right;">
+      <th>model</th>
+      <th>candidates</th>
+      <th>cv_roc_auc_mean</th>
+      <th>cv_roc_auc_std</th>
+      <th>cv_accuracy_mean</th>
+      <th>cv_precision_mean</th>
+      <th>cv_recall_mean</th>
+      <th>cv_f1_mean</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>SVM</td>
+      <td>50</td>
+      <td>0.9960</td>
+      <td>0.0043</td>
+      <td>0.9736</td>
+      <td>0.9775</td>
+      <td>0.9529</td>
+      <td>0.9640</td>
+    </tr>
+    <tr>
+      <td>Logistic Regression</td>
+      <td>24</td>
+      <td>0.9959</td>
+      <td>0.0041</td>
+      <td>0.9736</td>
+      <td>0.9822</td>
+      <td>0.9471</td>
+      <td>0.9638</td>
+    </tr>
+    <tr>
+      <td>CatBoost</td>
+      <td>16</td>
+      <td>0.9940</td>
+      <td>0.0045</td>
+      <td>0.9736</td>
+      <td>0.9771</td>
+      <td>0.9529</td>
+      <td>0.9643</td>
+    </tr>
+    <tr>
+      <td>Random Forest</td>
+      <td>16</td>
+      <td>0.9889</td>
+      <td>0.0070</td>
+      <td>0.9626</td>
+      <td>0.9638</td>
+      <td>0.9353</td>
+      <td>0.9489</td>
+    </tr>
+  </tbody>
+</table>
+<p>The standard deviation describes variation across folds, not a confidence interval.
+These scores were used for tuning and selection and may be optimistic; they are not nested
+cross-validation estimates. The independent test evaluation below is the final assessment.</p>
+<h2>Independent test evaluation</h2><table border="1" class="dataframe">
+  <thead>
+    <tr style="text-align: right;">
+      <th>Metric</th>
+      <th>Value</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>roc_auc</td>
+      <td>0.995701</td>
+    </tr>
+    <tr>
+      <td>average_precision</td>
+      <td>0.993951</td>
+    </tr>
+    <tr>
+      <td>accuracy</td>
+      <td>0.973684</td>
+    </tr>
+    <tr>
+      <td>balanced_accuracy</td>
+      <td>0.964286</td>
+    </tr>
+    <tr>
+      <td>precision</td>
+      <td>1.000000</td>
+    </tr>
+    <tr>
+      <td>recall_sensitivity</td>
+      <td>0.928571</td>
+    </tr>
+    <tr>
+      <td>specificity</td>
+      <td>1.000000</td>
+    </tr>
+    <tr>
+      <td>f1</td>
+      <td>0.962963</td>
+    </tr>
+  </tbody>
+</table>
+<p>Precision, recall, F1, ROC-AUC and average precision use malignant as the positive class.
+Class predictions use the estimator's default decision rule; no threshold was tuned on the test set.
+Confusion matrix rows are actual classes and columns predicted classes, ordered benign, malignant:
+<strong>[[72, 0], [3, 39]]</strong>.</p>
+<p>Ranking scores: decision_function.
+The test partition is a held-out subset of this dataset, not an external cohort.</p>
+<img src="evaluation.png" alt="Cross-validation ROC-AUC comparison, test confusion matrix, ROC and precision-recall curves">
+<h2>Best hyperparameters</h2><h3>SVM</h3><pre>{
+  &quot;classifier__C&quot;: 100,
+  &quot;classifier__class_weight&quot;: null,
+  &quot;classifier__gamma&quot;: 0.001,
+  &quot;classifier__kernel&quot;: &quot;rbf&quot;
+}</pre><h3>Logistic Regression</h3><pre>{
+  &quot;classifier__C&quot;: 1,
+  &quot;classifier__class_weight&quot;: null,
+  &quot;classifier__penalty&quot;: &quot;l1&quot;
+}</pre><h3>CatBoost</h3><pre>{
+  &quot;classifier__depth&quot;: 6,
+  &quot;classifier__iterations&quot;: 400,
+  &quot;classifier__l2_leaf_reg&quot;: 3,
+  &quot;classifier__learning_rate&quot;: 0.03
+}</pre><h3>Random Forest</h3><pre>{
+  &quot;classifier__max_depth&quot;: null,
+  &quot;classifier__max_features&quot;: &quot;sqrt&quot;,
+  &quot;classifier__min_samples_leaf&quot;: 1,
+  &quot;classifier__n_estimators&quot;: 200
+}</pre>
+<h2>Artifacts and reproducibility</h2>
+<p><a href="metrics.json">Full metrics and run metadata</a> ·
+<a href="comparison.csv">CV comparison</a> · <a href="test_predictions.csv">Test predictions</a> ·
+<a href="split_and_folds.json">Exact split and folds</a> ·
+<a href="environment.lock.txt">Executed package versions</a></p>
+<p>best_model.joblib contains the fitted preprocessing pipeline and selected classifier.
+Full candidate-level results for every classifier are in cv_results/.</p>
+<h2>Library references</h2>
+<p><a href="https://scikit-learn.org/stable/modules/generated/sklearn.datasets.load_breast_cancer.html">Dataset loader</a> ·
+<a href="https://scikit-learn.org/stable/modules/generated/sklearn.model_selection.GridSearchCV.html">GridSearchCV</a> ·
+<a href="https://catboost.ai/en/docs/concepts/python-reference_catboostclassifier">CatBoostClassifier</a></p>
+</html>

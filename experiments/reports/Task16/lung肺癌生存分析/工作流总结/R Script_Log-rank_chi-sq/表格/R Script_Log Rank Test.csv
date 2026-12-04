@@ -1,0 +1,4 @@
+item,group,n,observed,expected,chisq,df,p_value
+log-rank test,all,227,164,164,10.008173805698839,1,0.0015584698175100413
+group,sex=Female,90,53,73.04209714809215,,,
+group,sex=Male,137,111,90.95790285190786,,,

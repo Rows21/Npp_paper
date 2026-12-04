@@ -1,0 +1,27 @@
+{
+  "RF": {
+    "classifier__n_estimators": 600,
+    "classifier__min_samples_split": 2,
+    "classifier__min_samples_leaf": 2,
+    "classifier__max_features": "log2",
+    "classifier__max_depth": 12,
+    "classifier__class_weight": "balanced"
+  },
+  "SVM": {
+    "classifier__C": 0.25070663643916685,
+    "classifier__class_weight": "balanced",
+    "classifier__kernel": "linear"
+  },
+  "LR": {
+    "classifier__C": 1.4024971326600353,
+    "classifier__class_weight": null,
+    "classifier__solver": "lbfgs"
+  },
+  "CatBoost": {
+    "classifier__auto_class_weights": "Balanced",
+    "classifier__depth": 3,
+    "classifier__iterations": 600,
+    "classifier__l2_leaf_reg": 1.0636066512540283,
+    "classifier__learning_rate": 0.18276027831785724
+  }
+}

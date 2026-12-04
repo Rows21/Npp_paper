@@ -1,0 +1,4 @@
+"group","n","events","censored","age_mean","age_sd","age_median","age_q1","age_q3","observed_time_median_days","observed_time_min_days","observed_time_max_days","ecog_median"
+"Overall",227,164,63,62.4581497797357,9.0920446659459,63,56,69,259,5,1022,1
+"Male",137,111,26,63.3649635036496,9.16826039725604,64,57,70,225,11,1022,1
+"Female",90,53,37,61.0777777777778,8.84730363009522,61,55,68,292.5,5,965,1

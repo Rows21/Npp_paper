@@ -1,0 +1,10 @@
+Survival analysis workflow
+Generated: 2026-10-20 13:50:45 EDT
+
+Cleaned dataset summary
+Sample size: 227
+Events (death): 164
+Censored: 63
+Male: 137
+Female: 90
+Missing values remaining: 0

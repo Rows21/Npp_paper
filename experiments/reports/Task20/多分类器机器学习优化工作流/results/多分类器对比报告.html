@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8">
+<title>乳腺癌 WDBC 多分类器对比报告</title>
+<style>
+:root{--ink:#1c2430;--sub:#5b6b7c;--line:#e2e8ef;--bg:#ffffff;--soft:#f6f8fb;--accent:#2f6f4f}
+*{box-sizing:border-box}
+body{margin:0;padding:44px 40px 60px;font-family:"Segoe UI","Microsoft YaHei",system-ui,sans-serif;color:var(--ink);background:var(--bg);line-height:1.65}
+.wrap{max-width:1080px;margin:0 auto}
+h1{font-size:26px;margin:0 0 6px;letter-spacing:.2px}
+.sub{color:var(--sub);font-size:13.5px;margin-bottom:26px}
+h2{font-size:17px;margin:38px 0 12px;padding-left:10px;border-left:4px solid var(--accent)}
+h3{font-size:14.5px;margin:20px 0 8px;color:var(--ink)}
+p,li{font-size:13.6px}
+table{border-collapse:collapse;width:100%;font-size:13px;margin:10px 0}
+th,td{border:1px solid var(--line);padding:7px 9px;text-align:center}
+th{background:var(--soft);font-weight:600;color:#33414f}
+td:first-child,th:first-child{text-align:center}
+tr.win td{background:#eef6f1;font-weight:600}
+.mono{font-family:Consolas,monospace;font-size:11.8px;text-align:left}
+.cards{display:flex;gap:14px;flex-wrap:wrap;margin:14px 0}
+.card{flex:1 1 200px;border:1px solid var(--line);border-radius:10px;padding:14px 16px;background:var(--soft)}
+.card .k{font-size:11.5px;color:var(--sub);letter-spacing:.4px}
+.card .v{font-size:19px;font-weight:700;margin-top:2px}
+.barrow{display:flex;align-items:center;gap:12px;margin:9px 0}
+.barname{width:150px;font-size:12.5px;color:var(--sub)}
+.barbox{flex:1}
+.bar{height:9px;background:#eef1f5;border-radius:5px;overflow:hidden}
+.bar span{display:block;height:100%;border-radius:5px}
+.barval{font-size:11px;color:var(--sub);margin-top:2px;font-family:Consolas,monospace}
+.cmgrid{display:flex;gap:16px;flex-wrap:wrap}
+.cm{flex:1 1 240px;border:1px solid var(--line);border-radius:10px;padding:12px 14px}
+.cm h4{margin:0 0 8px;font-size:13px}
+.cmt th,.cmt td{font-size:11.6px;padding:5px 6px}
+.tn{background:#eef6f1}.tp{background:#eef6f1}.fp{background:#fdf1ee}.fn{background:#fdf1ee}
+.note{color:var(--sub);font-size:11.6px;margin:6px 0 0}
+.warn{border-left:3px solid #c98a2f;background:#fdf8ee;padding:10px 14px;border-radius:0 8px 8px 0;font-size:13px}
+ul{margin:8px 0 8px 20px;padding:0}
+code{background:var(--soft);padding:1px 5px;border-radius:4px;font-family:Consolas,monospace;font-size:12px}
+.foot{margin-top:34px;color:var(--sub);font-size:11.8px;border-top:1px solid var(--line);padding-top:12px}
+</style></head><body><div class="wrap">
+
+<h1>乳腺癌 WDBC 多分类器机器学习优化工作流 · 结果报告</h1>
+<div class="sub">NppStudio 画布「多分类器机器学习优化工作流」· 26 个节点全部 EXECUTED · 全部数值来自节点执行产物（results/*.csv）</div>
+
+<div class="cards">
+<div class="card"><div class="k">数据集</div><div class="v">WDBC 569 × 30</div><div class="k">sklearn load_breast_cancer</div></div>
+<div class="card"><div class="k">训练 / 独立测试</div><div class="v">426 / 143</div><div class="k">Ratio 0.75 · Shuffle · Seed 42</div></div>
+<div class="card"><div class="k">结局编码</div><div class="v">1 = 恶性 · 0 = 良性</div><div class="k">测试集 恶性 53 / 良性 90</div></div>
+<div class="card"><div class="k">最优模型</div><div class="v">CatBoost</div><div class="k">Test AUC 0.998113</div></div>
+</div>
+
+<h2>1. 工作流结构</h2>
+<ul>
+<li><b>数据接入</b>：CSV Reader 读入 WDBC 数据（30 个数值特征 + 结局列 <code>malignant</code>）</li>
+<li><b>划分</b>：ML Task Configuration 统一给出训练集与独立测试集（同一 ML Task Info 下发给 4 条支路，保证四模型用完全相同的划分）</li>
+<li><b>调参训练</b>：Random Forest / SVM / Logistic Regression / CatBoost 四个分类节点，均开启 <code>Tuning=true</code>、<code>SearchMethod=grid_search</code>、<code>SamplingMethod=cv</code>、<code>Kfolds=5</code>、<code>Scoring=roc_auc</code>（节点内置 5 折交叉验证网格搜索）</li>
+<li><b>预测 → 评估 → 混淆矩阵 → 产物落盘</b>：4 × ML Prediction → 4 × ML Evaluation → 4 × ML Confusion Matrix → 8 × CSV Writer</li>
+<li>全流程无 Python 脚本节点，全部由平台内置 ML / 评估 / 写出节点完成。</li>
+</ul>
+
+<h2>2. 超参数优化设置与最优超参</h2>
+<p class="note">最优超参不是按网格推测，而是从节点落盘的模型文件（<code>工作流总结/&lt;模型&gt;/模型/*.pkl</code>）反读 <code>get_params()</code> 得到，可核验“调参确实跑过”。</p>
+<table>
+<tr><th style="width:16%">模型</th><th style="width:44%">交叉验证网格（5 折，roc_auc）</th><th>调参后最终超参（来自模型文件）</th></tr>
+<tr><td><b>CatBoost</b></td><td>iterations [300, 500] × depth [4, 6] × learning_rate [0.03, 0.1] → 8 组合</td><td class='mono'>iterations=500, depth=4, learning_rate=0.03, l2_leaf_reg=3, bootstrap_type=Bernoulli</td></tr>
+<tr><td><b>Random Forest</b></td><td>n_estimators [100, 300] × max_depth [5, 10, none] × max_features [sqrt, log2]（criterion 固定 gini）→ 12 组合</td><td class='mono'>n_estimators=300, max_depth=10, max_features=log2, criterion=gini, min_samples_leaf=1, min_samples_split=2</td></tr>
+<tr><td><b>Logistic Regression</b></td><td>C [0.01, 0.1, 1, 10] × penalty [l2] → 4 组合</td><td class='mono'>C=0.1, penalty=l2, solver=lbfgs, max_iter=500</td></tr>
+<tr><td><b>SVM</b></td><td>C [0.1, 1, 10, 100] × gamma [scale, 0.001, 0.01] × kernel [rbf] → 12 组合</td><td class='mono'>C=100, gamma=scale, kernel=rbf, probability=True</td></tr>
+</table>
+
+<h2>3. 独立测试集（n = 143）性能对比</h2>
+<table>
+<tr><th>排名</th><th>模型</th><th>ROC AUC</th><th>准确率</th><th>平衡准确率</th><th>敏感性</th><th>特异性</th><th>PPV</th><th>NPV</th><th>F1</th><th>LogLoss</th></tr>
+<tr class="win"><td>1</td><td><b>CatBoost</b></td>
+<td>0.998113</td><td>0.972028</td><td>0.962264</td>
+<td>0.924528</td><td>1.000000</td><td>1.000000</td>
+<td>0.957447</td><td>0.960784</td><td>0.073392</td></tr>
+<tr><td>2</td><td><b>Random Forest</b></td>
+<td>0.996226</td><td>0.965035</td><td>0.952830</td>
+<td>0.905660</td><td>1.000000</td><td>1.000000</td>
+<td>0.947368</td><td>0.950495</td><td>0.109102</td></tr>
+<tr><td>3</td><td><b>Logistic Regression</b></td>
+<td>0.995597</td><td>0.951049</td><td>0.937841</td>
+<td>0.886792</td><td>0.988889</td><td>0.979167</td>
+<td>0.936842</td><td>0.930693</td><td>0.109842</td></tr>
+<tr><td>4</td><td><b>SVM</b></td>
+<td>0.990566</td><td>0.923077</td><td>0.896226</td>
+<td>0.792453</td><td>1.000000</td><td>1.000000</td>
+<td>0.891089</td><td>0.884211</td><td>0.165640</td></tr>
+</table>
+<p class="note">排序依据：ROC AUC 降序（同等看准确率）。敏感性 = 恶性召回率，特异性 = 良性召回率，PPV/NPV 为预测值。指标列 accuracy / balanced_accuracy / roc_auc_macro / log_loss 由 ML Evaluation 节点直接输出；敏感性 / 特异性 / PPV / NPV / F1 由同一批节点的混淆矩阵计数确定性换算（TP/FN/FP/TN 见第 4 节）。</p>
+
+<h3>可视化对比（AUC / 准确率 / 敏感性）</h3>
+<div class="barrow"><div class="barname">CatBoost</div>
+<div class="barbox"><div class="bar"><span style="width:99.81%;background:#2f6f4f"></span></div><div class="barval">AUC 0.998113</div></div>
+<div class="barbox"><div class="bar"><span style="width:97.20%;background:#2f6f4f"></span></div><div class="barval">ACC 0.972028</div></div>
+<div class="barbox"><div class="bar"><span style="width:92.45%;background:#2f6f4f"></span></div><div class="barval">SEN 0.924528</div></div></div>
+<div class="barrow"><div class="barname">Random Forest</div>
+<div class="barbox"><div class="bar"><span style="width:99.62%;background:#3b6ea5"></span></div><div class="barval">AUC 0.996226</div></div>
+<div class="barbox"><div class="bar"><span style="width:96.50%;background:#3b6ea5"></span></div><div class="barval">ACC 0.965035</div></div>
+<div class="barbox"><div class="bar"><span style="width:90.57%;background:#3b6ea5"></span></div><div class="barval">SEN 0.905660</div></div></div>
+<div class="barrow"><div class="barname">Logistic Regression</div>
+<div class="barbox"><div class="bar"><span style="width:99.56%;background:#a5762f"></span></div><div class="barval">AUC 0.995597</div></div>
+<div class="barbox"><div class="bar"><span style="width:95.10%;background:#a5762f"></span></div><div class="barval">ACC 0.951049</div></div>
+<div class="barbox"><div class="bar"><span style="width:88.68%;background:#a5762f"></span></div><div class="barval">SEN 0.886792</div></div></div>
+<div class="barrow"><div class="barname">SVM</div>
+<div class="barbox"><div class="bar"><span style="width:99.06%;background:#8a4b8a"></span></div><div class="barval">AUC 0.990566</div></div>
+<div class="barbox"><div class="bar"><span style="width:92.31%;background:#8a4b8a"></span></div><div class="barval">ACC 0.923077</div></div>
+<div class="barbox"><div class="bar"><span style="width:79.25%;background:#8a4b8a"></span></div><div class="barval">SEN 0.792453</div></div></div>
+
+<h2>4. 混淆矩阵（独立测试集）</h2>
+<div class="cmgrid">
+<div class="cm"><h4>CatBoost</h4>
+<table class="cmt">
+<tr><th></th><th>预测 0 (良性)</th><th>预测 1 (恶性)</th></tr>
+<tr><th>实际 0 (良性)</th><td class="tn">TN 90</td><td class="fp">FP 0</td></tr>
+<tr><th>实际 1 (恶性)</th><td class="fn">FN 4</td><td class="tp">TP 49</td></tr>
+</table>
+<p class="note">测试集 143 例（良性 90 / 恶性 53）；漏诊 4/53，误报 0/90</p></div>
+<div class="cm"><h4>Random Forest</h4>
+<table class="cmt">
+<tr><th></th><th>预测 0 (良性)</th><th>预测 1 (恶性)</th></tr>
+<tr><th>实际 0 (良性)</th><td class="tn">TN 90</td><td class="fp">FP 0</td></tr>
+<tr><th>实际 1 (恶性)</th><td class="fn">FN 5</td><td class="tp">TP 48</td></tr>
+</table>
+<p class="note">测试集 143 例（良性 90 / 恶性 53）；漏诊 5/53，误报 0/90</p></div>
+<div class="cm"><h4>Logistic Regression</h4>
+<table class="cmt">
+<tr><th></th><th>预测 0 (良性)</th><th>预测 1 (恶性)</th></tr>
+<tr><th>实际 0 (良性)</th><td class="tn">TN 89</td><td class="fp">FP 1</td></tr>
+<tr><th>实际 1 (恶性)</th><td class="fn">FN 6</td><td class="tp">TP 47</td></tr>
+</table>
+<p class="note">测试集 143 例（良性 90 / 恶性 53）；漏诊 6/53，误报 1/90</p></div>
+<div class="cm"><h4>SVM</h4>
+<table class="cmt">
+<tr><th></th><th>预测 0 (良性)</th><th>预测 1 (恶性)</th></tr>
+<tr><th>实际 0 (良性)</th><td class="tn">TN 90</td><td class="fp">FP 0</td></tr>
+<tr><th>实际 1 (恶性)</th><td class="fn">FN 11</td><td class="tp">TP 42</td></tr>
+</table>
+<p class="note">测试集 143 例（良性 90 / 恶性 53）；漏诊 11/53，误报 0/90</p></div>
+</div>
+
+<h2>5. 结论</h2>
+<p><b>选定 CatBoost 为最优分类器</b>：在 143 例独立测试集上 AUC 0.998113、准确率 0.972028、平衡准确率 0.962264、F1 0.960784、LogLoss 0.073392，四项主指标（AUC / 准确率 / 平衡准确率 / LogLoss）全部排名第一；特异性 1.000000（0 例误报），敏感性 0.924528（漏诊 4/53 例）。</p>
+<p>第二名 Random Forest：AUC 0.996226、准确率 0.965035、敏感性 0.905660（漏诊 5/53）。两者 AUC 相差 0.001887（约 0.19 个百分点），换算到测试集只相当于 1 例恶性样本的差异；差异主要来自敏感性（漏诊 4 vs 5 例），而特异性两者同为 1.000000。因此「CatBoost 略优于 Random Forest」这一结论在本样本量下属于<b>方向一致但幅度有限</b>，不宜解读为稳定优势。</p>
+<p>SVM 明显落后（AUC 0.990566、敏感性 0.792453、漏诊 11/53），是本轮网格中唯一在恶性识别上明显吃亏的模型；其 C 网格上限 100 已命中边界，若继续扩网格（C = 300/1000 或改用多项式核）仍可能改善。</p>
+
+<div class="warn"><b>方法学提醒</b>：本轮“最优模型”的排序依据是独立测试集指标（任务书要求“在独立测试集上比较并选出最佳”），而模型选择与评估共用同一测试集，会带来轻度乐观偏倚。四个模型在调参阶段各自内部做了 5 折交叉验证网格搜索（Scoring = roc_auc），但平台分类节点只把最优超参写进模型文件、未把折内 CV 分数导出为产物，因此报告未列 CV AUC 列——要得到严格意义上的“训练集 CV 选优 + 测试集只评一次”结论，可后续把 CV 分数用评估节点另行落盘，或改用嵌套 CV。</div>
+
+<h2>6. 局限</h2>
+<ul>
+<li>测试集仅 143 例（恶性 53 / 良性 90），1–2 个百分点即 1–2 例样本，模型间微小差距不宜过度解读。</li>
+<li>超参搜索空间有限：未覆盖核函数切换、class_weight、早停、特征筛选与降维。</li>
+<li>统一使用 0.5 判别阈值；医学筛查场景可下调阈值以提高敏感性（当前三大树/线性模型特异性已接近 1，阈值下调空间较大）。</li>
+<li>数据为单一来源（WDBC），无外部验证集，外部效度待验；30 个特征均为细胞核形态学测量，未纳入临床变量。</li>
+<li>绘图/报告的派生指标（敏感性、特异性、PPV、NPV、F1）由节点混淆矩阵计数换算，非独立计算来源。</li>
+</ul>
+
+<h2>7. 产物清单</h2>
+<ul>
+<li><code>results/eval_rf.csv</code> / <code>eval_svm.csv</code> / <code>eval_lr.csv</code> / <code>eval_cb.csv</code> — 四个 ML Evaluation 节点输出的测试集指标</li>
+<li><code>results/cm_rf.csv</code> / <code>cm_svm.csv</code> / <code>cm_lr.csv</code> / <code>cm_cb.csv</code> — 四个 ML Confusion Matrix 节点输出的混淆矩阵</li>
+<li><code>results/model_comparison.csv</code> — 按 AUC 排序的汇总对比表</li>
+<li><code>工作流总结/&lt;模型&gt;/模型/*.pkl</code> — 四个调参后的最终模型（超参核验来源）</li>
+<li><code>data/wdbc.csv</code> — 建模输入数据（sklearn load_breast_cancer 导出，target 已翻转）</li>
+</ul>
+
+<div class="foot">报告由 N++ 依据画布节点执行产物生成 · 数值来源：results/*.csv 与 工作流总结/模型/*.pkl · 未使用任何估算或人工填写数值</div>
+</div></body></html>

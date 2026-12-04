@@ -1,0 +1,17 @@
+﻿family,metric,n,mean,SE,mean_lower_bound,mean_upper_bound,status
+Classification,node_multiset_jaccard,10,0.3080621932018153,0.018828506330124586,,,exact descriptive statistic
+Classification,directed_port_signature_jaccard,10,0.4004601931963248,0.014169362393794117,,,exact descriptive statistic
+Classification,reachability_signature_jaccard,10,0.07119523242059932,0.00696528981400899,,,exact descriptive statistic
+Classification,depth_absolute_difference,10,2.4,0.39999999999999997,,,exact descriptive statistic
+Classification,nodes,10,43.7,2.201262264146541,,,exact descriptive statistic
+Classification,port_connections,10,65.4,2.472964932132187,,,exact descriptive statistic
+Classification,labelled_GED,10,61.5,2.952400153547392,61.5,61.5,all exact
+Classification,normalized_labelled_GED,10,0.30262767351984293,0.008882957237487471,0.30262767351984293,0.30262767351984293,all exact
+Survival,node_multiset_jaccard,10,0.42242647058823535,0.008301735075705858,,,exact descriptive statistic
+Survival,directed_port_signature_jaccard,10,0.11640740740740743,0.00474941336352902,,,exact descriptive statistic
+Survival,reachability_signature_jaccard,10,0.12414143864189645,0.01128392873104421,,,exact descriptive statistic
+Survival,depth_absolute_difference,10,3.3,0.15275252316519466,,,exact descriptive statistic
+Survival,nodes,10,9.9,0.1795054935711501,,,exact descriptive statistic
+Survival,port_connections,10,9.9,0.1795054935711501,,,exact descriptive statistic
+Survival,labelled_GED,10,20.4,0.22110831935702666,20.4,20.4,all exact
+Survival,normalized_labelled_GED,10,0.4017335235981185,0.005012256891539218,0.4017335235981185,0.4017335235981185,all exact

@@ -1,0 +1,2 @@
+test,chi_square,df,p_value,n_total,observed_events,expected_events
+"Log-rank (Mantel-Haenszel), two-sided",10.0082,1,0.00155847,227,164,164

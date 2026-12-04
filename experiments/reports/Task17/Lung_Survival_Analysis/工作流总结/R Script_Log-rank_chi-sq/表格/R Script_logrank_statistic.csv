@@ -1,0 +1,2 @@
+test,chisq,df,p_value,group1,n_group1,observed_group1,expected_group1,group2,n_group2,observed_group2,expected_group2,n_total
+Log-rank (Mantel-Haenszel),10.008173805698839,1,0.0015584698175100664,sex=Female,90,53,73.04209714809215,sex=Male,137,111,90.95790285190786,227

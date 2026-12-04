@@ -1,0 +1,337 @@
+{
+  "seed": 42,
+  "cv_folds": 5,
+  "jobs": 4,
+  "dataset": {
+    "name": "Breast Cancer Wisconsin (Diagnostic)",
+    "samples": 569,
+    "features": 30,
+    "feature_names": [
+      "mean radius",
+      "mean texture",
+      "mean perimeter",
+      "mean area",
+      "mean smoothness",
+      "mean compactness",
+      "mean concavity",
+      "mean concave points",
+      "mean symmetry",
+      "mean fractal dimension",
+      "radius error",
+      "texture error",
+      "perimeter error",
+      "area error",
+      "smoothness error",
+      "compactness error",
+      "concavity error",
+      "concave points error",
+      "symmetry error",
+      "fractal dimension error",
+      "worst radius",
+      "worst texture",
+      "worst perimeter",
+      "worst area",
+      "worst smoothness",
+      "worst compactness",
+      "worst concavity",
+      "worst concave points",
+      "worst symmetry",
+      "worst fractal dimension"
+    ],
+    "target_mapping": {
+      "0": "benign",
+      "1": "malignant"
+    },
+    "missing_values": 0,
+    "class_counts": {
+      "benign_0": 357,
+      "malignant_1": 212
+    }
+  },
+  "split": {
+    "training_samples": 455,
+    "test_samples": 114,
+    "training_class_counts": {
+      "benign_0": 285,
+      "malignant_1": 170
+    },
+    "test_class_counts": {
+      "benign_0": 72,
+      "malignant_1": 42
+    }
+  },
+  "selection_metric": "mean stratified training CV ROC-AUC",
+  "selection_tiebreakers": [
+    "mean CV F1 descending",
+    "model name ascending"
+  ],
+  "selection_score_caveat": "Tuning scores are not nested-CV generalization estimates.",
+  "hyperparameter_grids": {
+    "Random Forest": {
+      "classifier__n_estimators": [
+        200,
+        400
+      ],
+      "classifier__max_depth": [
+        null,
+        6
+      ],
+      "classifier__min_samples_leaf": [
+        1,
+        3
+      ],
+      "classifier__max_features": [
+        "sqrt",
+        0.7
+      ]
+    },
+    "SVM": [
+      {
+        "classifier__kernel": [
+          "linear"
+        ],
+        "classifier__C": [
+          0.01,
+          0.1,
+          1,
+          10,
+          100
+        ],
+        "classifier__class_weight": [
+          null,
+          "balanced"
+        ]
+      },
+      {
+        "classifier__kernel": [
+          "rbf"
+        ],
+        "classifier__C": [
+          0.01,
+          0.1,
+          1,
+          10,
+          100
+        ],
+        "classifier__gamma": [
+          "scale",
+          0.001,
+          0.01,
+          0.1
+        ],
+        "classifier__class_weight": [
+          null,
+          "balanced"
+        ]
+      }
+    ],
+    "Logistic Regression": {
+      "classifier__C": [
+        0.001,
+        0.01,
+        0.1,
+        1,
+        10,
+        100
+      ],
+      "classifier__penalty": [
+        "l1",
+        "l2"
+      ],
+      "classifier__class_weight": [
+        null,
+        "balanced"
+      ]
+    },
+    "CatBoost": {
+      "classifier__iterations": [
+        200,
+        400
+      ],
+      "classifier__depth": [
+        4,
+        6
+      ],
+      "classifier__learning_rate": [
+        0.03,
+        0.1
+      ],
+      "classifier__l2_leaf_reg": [
+        3,
+        7
+      ]
+    }
+  },
+  "model_comparison": [
+    {
+      "model": "SVM",
+      "candidates": 50,
+      "search_seconds": 0.6641125999740325,
+      "best_parameters": {
+        "classifier__C": 100,
+        "classifier__class_weight": null,
+        "classifier__gamma": 0.001,
+        "classifier__kernel": "rbf"
+      },
+      "cv_roc_auc_mean": 0.9959752321981423,
+      "cv_roc_auc_std": 0.004309724049085829,
+      "cv_average_precision_mean": 0.9952333758669832,
+      "cv_average_precision_std": 0.004004269217187986,
+      "cv_accuracy_mean": 0.9736263736263737,
+      "cv_accuracy_std": 0.011206636293610508,
+      "cv_balanced_accuracy_mean": 0.9694530443756448,
+      "cv_balanced_accuracy_std": 0.015644634047210705,
+      "cv_precision_mean": 0.9774603174603176,
+      "cv_precision_std": 0.02760992368909068,
+      "cv_recall_mean": 0.9529411764705882,
+      "cv_recall_std": 0.03989605872426629,
+      "cv_f1_mean": 0.9640443814243295,
+      "cv_f1_std": 0.01606202709376378
+    },
+    {
+      "model": "Logistic Regression",
+      "candidates": 24,
+      "search_seconds": 0.2913667000248097,
+      "best_parameters": {
+        "classifier__C": 1,
+        "classifier__class_weight": null,
+        "classifier__penalty": "l1"
+      },
+      "cv_roc_auc_mean": 0.9958720330237358,
+      "cv_roc_auc_std": 0.00410208605043383,
+      "cv_average_precision_mean": 0.9949565900008975,
+      "cv_average_precision_std": 0.004156297241333566,
+      "cv_accuracy_mean": 0.9736263736263737,
+      "cv_accuracy_std": 0.011206636293610508,
+      "cv_balanced_accuracy_mean": 0.968266253869969,
+      "cv_balanced_accuracy_std": 0.015503078586444955,
+      "cv_precision_mean": 0.982174688057041,
+      "cv_precision_std": 0.014557944377251632,
+      "cv_recall_mean": 0.9470588235294117,
+      "cv_recall_std": 0.03429971702850177,
+      "cv_f1_mean": 0.9637949956101843,
+      "cv_f1_std": 0.0161864741304883
+    },
+    {
+      "model": "CatBoost",
+      "candidates": 16,
+      "search_seconds": 36.759413000021596,
+      "best_parameters": {
+        "classifier__depth": 6,
+        "classifier__iterations": 400,
+        "classifier__l2_leaf_reg": 3,
+        "classifier__learning_rate": 0.03
+      },
+      "cv_roc_auc_mean": 0.994014447884417,
+      "cv_roc_auc_std": 0.004481744220971828,
+      "cv_average_precision_mean": 0.9927193179633538,
+      "cv_average_precision_std": 0.004582945434795982,
+      "cv_accuracy_mean": 0.9736263736263737,
+      "cv_accuracy_std": 0.008791208791208798,
+      "cv_balanced_accuracy_mean": 0.9694530443756448,
+      "cv_balanced_accuracy_std": 0.009404157481853095,
+      "cv_precision_mean": 0.9771428571428572,
+      "cv_precision_std": 0.027994168488950616,
+      "cv_recall_mean": 0.9529411764705882,
+      "cv_recall_std": 0.02352941176470589,
+      "cv_f1_mean": 0.9643322457339328,
+      "cv_f1_std": 0.01175578826025214
+    },
+    {
+      "model": "Random Forest",
+      "candidates": 16,
+      "search_seconds": 9.115390199993271,
+      "best_parameters": {
+        "classifier__max_depth": null,
+        "classifier__max_features": "sqrt",
+        "classifier__min_samples_leaf": 1,
+        "classifier__n_estimators": 200
+      },
+      "cv_roc_auc_mean": 0.9888544891640866,
+      "cv_roc_auc_std": 0.006954276816855073,
+      "cv_average_precision_mean": 0.9869991113345803,
+      "cv_average_precision_std": 0.007526923211274267,
+      "cv_accuracy_mean": 0.9626373626373628,
+      "cv_accuracy_std": 0.014906219743132469,
+      "cv_balanced_accuracy_mean": 0.9571207430340557,
+      "cv_balanced_accuracy_std": 0.01956053169995915,
+      "cv_precision_mean": 0.9637587894395295,
+      "cv_precision_std": 0.011356287249804036,
+      "cv_recall_mean": 0.9352941176470588,
+      "cv_recall_std": 0.03901911518065177,
+      "cv_f1_mean": 0.948875692006585,
+      "cv_f1_std": 0.02096152854779826
+    }
+  ],
+  "selected_model": "SVM",
+  "test_evaluation": {
+    "roc_auc": 0.9957010582010581,
+    "average_precision": 0.9939509810067072,
+    "accuracy": 0.9736842105263158,
+    "balanced_accuracy": 0.9642857142857143,
+    "precision": 1.0,
+    "recall_sensitivity": 0.9285714285714286,
+    "specificity": 1.0,
+    "f1": 0.9629629629629629,
+    "confusion_matrix": [
+      [
+        72,
+        0
+      ],
+      [
+        3,
+        39
+      ]
+    ],
+    "confusion_matrix_order": [
+      "benign (0)",
+      "malignant (1)"
+    ],
+    "true_negative": 72,
+    "false_positive": 0,
+    "false_negative": 3,
+    "true_positive": 39,
+    "score_type": "decision_function",
+    "classification_report": {
+      "benign (0)": {
+        "precision": 0.96,
+        "recall": 1.0,
+        "f1-score": 0.9795918367346939,
+        "support": 72.0
+      },
+      "malignant (1)": {
+        "precision": 1.0,
+        "recall": 0.9285714285714286,
+        "f1-score": 0.9629629629629629,
+        "support": 42.0
+      },
+      "accuracy": 0.9736842105263158,
+      "macro avg": {
+        "precision": 0.98,
+        "recall": 0.9642857142857143,
+        "f1-score": 0.9712773998488284,
+        "support": 114.0
+      },
+      "weighted avg": {
+        "precision": 0.9747368421052632,
+        "recall": 0.9736842105263158,
+        "f1-score": 0.9734654095556351,
+        "support": 114.0
+      }
+    }
+  },
+  "environment": {
+    "python": "3.12.14",
+    "platform": "Windows-11-10.0.26200-SP0",
+    "packages": {
+      "numpy": "2.5.4",
+      "pandas": "2.3.3",
+      "scipy": "1.18.1",
+      "scikit-learn": "1.7.2",
+      "catboost": "1.2.10",
+      "matplotlib": "3.11.2",
+      "joblib": "1.6.0"
+    }
+  },
+  "elapsed_seconds": 47.15521910000825
+}

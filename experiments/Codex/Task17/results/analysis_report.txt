@@ -1,0 +1,59 @@
+SURVIVAL ANALYSIS: survival::lung
+
+DATA CLEANING
+                                                  stage   n
+                                          Original data 228
+                      Excluded: missing required values   1
+ Excluded: invalid time/status/sex among complete cases   0
+                                           Cleaned data 227
+
+CLEANED SAMPLE
+   group   n events censored age_mean   age_sd age_median ecog_median time_min_days time_max_days
+ Overall 227    164       63 62.45815 9.092045         63           1             5          1022
+    Male 137    111       26 63.36496 9.168260         64           1            11          1022
+  Female  90     53       37 61.07778 8.847304         61           1             5           965
+
+KAPLAN-MEIER MEDIANS (days; 95% confidence intervals)
+    sex   n events median_days median_lower_95 median_upper_95
+   Male 137    111         270             212             310
+ Female  90     53         426             345             524
+
+TWO-SIDED LOG-RANK TEST
+               test    chisq df    p_value
+ Two-sided log-rank 10.00817  1 0.00155847
+
+COX MODEL: Surv(time, status) ~ age + sex + ph.ecog
+Male reference; age per year; ECOG per point; Efron ties; 95% Wald intervals.
+      term             comparison coefficient standard_error hazard_ratio  lower_95  upper_95         z
+       age         Age (per year)  0.01106676    0.009267411    1.0111282 0.9929281 1.0296620  1.194159
+ sexFemale         Female vs Male -0.55261240    0.167739054    0.5754446 0.4142130 0.7994351 -3.294477
+   ph.ecog ECOG score (per point)  0.46372848    0.113577266    1.5899912 1.2726752 1.9864236  4.082934
+      p_value
+ 2.324157e-01
+ 9.860514e-04
+ 4.447067e-05
+
+Female versus Male: adjusted HR 0.575 (95% CI 0.414-0.799; p = 0.0010). Each one-point increase in ECOG score: adjusted HR 1.590 (95% CI 1.273-1.986; p = 4.45e-05). Each additional year of age: adjusted HR 1.011 (95% CI 0.993-1.030; p = 0.2324).
+
+PROPORTIONAL HAZARDS TESTS (KM time transformation)
+    term     chisq df   p_value
+     age 0.1879877  1 0.6645968
+     sex 2.3054372  1 0.1289220
+ ph.ecog 2.0542488  1 0.1517821
+  GLOBAL 4.4636576  3 0.2155549
+
+The global test does not detect a departure from proportional hazards at alpha = 0.05. This is not proof of proportional hazards; inspect each term and the smooth diagnostic curves.
+Smooth curves show some time variation, including non-monotonic age/ECOG patterns;
+the formal tests target trends under the selected time transformation.
+
+EXPLORATORY FUNCTIONAL FORM CHECKS
+                                check     chisq df   p_value
+ Age: natural spline (3 df) vs linear 2.4886098  2 0.2881411
+          ECOG: categorical vs linear 0.3660533  2 0.8327459
+
+Influence screening: 23 observations exceed 2/sqrt(n) = 0.1327; no observations removed.
+
+Complete-case observational analysis; associations are not causal.
+Assumes independent subjects and non-informative censoring conditional on modeled covariates.
+Age/ECOG effects are linear in log hazard; exploratory specification checks are unadjusted.
+ECOG category 3 is sparse; its categorical comparison should be interpreted cautiously.

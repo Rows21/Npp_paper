@@ -1,0 +1,1821 @@
+model,fold,sample_id,target,prediction,malignant_score,score_type
+Random Forest,1,407,0,0,0.05997749450549451,malignant_probability
+Random Forest,1,430,1,1,0.8255865755865756,malignant_probability
+Random Forest,1,212,1,1,0.8665054945054945,malignant_probability
+Random Forest,1,90,0,0,0.06883289569372063,malignant_probability
+Random Forest,1,67,0,0,0.0,malignant_probability
+Random Forest,1,262,1,1,0.9898239999999999,malignant_probability
+Random Forest,1,209,0,0,0.2115283940545743,malignant_probability
+Random Forest,1,373,1,1,0.992,malignant_probability
+Random Forest,1,361,0,0,0.004,malignant_probability
+Random Forest,1,372,1,1,0.9545054945054945,malignant_probability
+Random Forest,1,76,0,0,0.061702913539290895,malignant_probability
+Random Forest,1,317,1,1,0.996,malignant_probability
+Random Forest,1,514,1,1,0.6262636444689128,malignant_probability
+Random Forest,1,264,1,1,0.9683294945054943,malignant_probability
+Random Forest,1,138,1,1,0.9255865755865755,malignant_probability
+Random Forest,1,215,1,1,0.5555164835164836,malignant_probability
+Random Forest,1,436,0,0,0.0014339622641509433,malignant_probability
+Random Forest,1,524,0,0,0.008,malignant_probability
+Random Forest,1,246,0,0,0.041192192192192195,malignant_probability
+Random Forest,1,224,0,0,0.0068619246861924684,malignant_probability
+Random Forest,1,231,0,0,0.025063002040304972,malignant_probability
+Random Forest,1,114,0,0,0.005192192192192193,malignant_probability
+Random Forest,1,304,0,0,0.0,malignant_probability
+Random Forest,1,423,0,0,0.12469300911854103,malignant_probability
+Random Forest,1,283,1,1,0.9705054945054945,malignant_probability
+Random Forest,1,550,0,0,0.0,malignant_probability
+Random Forest,1,158,0,0,0.0,malignant_probability
+Random Forest,1,340,0,0,0.20437980643460663,malignant_probability
+Random Forest,1,382,0,0,0.01883498901098901,malignant_probability
+Random Forest,1,281,0,0,0.03459756459756459,malignant_probability
+Random Forest,1,364,0,0,0.004,malignant_probability
+Random Forest,1,187,0,0,0.006505494505494505,malignant_probability
+Random Forest,1,210,1,1,0.9006676566676566,malignant_probability
+Random Forest,1,542,0,0,0.09865406720368552,malignant_probability
+Random Forest,1,424,0,0,0.1804130983501737,malignant_probability
+Random Forest,1,460,1,1,0.996,malignant_probability
+Random Forest,1,510,0,0,0.0031985036240355386,malignant_probability
+Random Forest,1,47,1,1,0.7679394567696455,malignant_probability
+Random Forest,1,481,0,0,0.025824000000000003,malignant_probability
+Random Forest,1,214,1,1,0.8764215645975646,malignant_probability
+Random Forest,1,355,0,0,0.01508108108108108,malignant_probability
+Random Forest,1,12,1,1,0.9283294945054945,malignant_probability
+Random Forest,1,426,0,0,0.0,malignant_probability
+Random Forest,1,564,1,1,0.992,malignant_probability
+Random Forest,1,388,0,0,0.013510841655753574,malignant_probability
+Random Forest,1,471,0,0,0.2430099797061059,malignant_probability
+Random Forest,1,23,1,1,0.9870810810810811,malignant_probability
+Random Forest,1,442,0,0,0.0025054945054945052,malignant_probability
+Random Forest,1,386,0,0,0.0006930091185410334,malignant_probability
+Random Forest,1,11,1,1,0.9985054945054944,malignant_probability
+Random Forest,1,463,0,0,0.004,malignant_probability
+Random Forest,1,234,0,0,0.007647999999999999,malignant_probability
+Random Forest,1,285,0,0,0.0,malignant_probability
+Random Forest,1,141,1,1,0.9639394567696454,malignant_probability
+Random Forest,1,115,0,0,0.015198503624035539,malignant_probability
+Random Forest,1,33,1,1,1.0,malignant_probability
+Random Forest,1,452,0,0,0.027422458982812755,malignant_probability
+Random Forest,1,147,0,0,0.16531446570084393,malignant_probability
+Random Forest,1,402,0,0,0.004,malignant_probability
+Random Forest,1,193,1,0,0.4422054349644858,malignant_probability
+Random Forest,1,255,1,0,0.26782660279758924,malignant_probability
+Random Forest,1,496,0,0,0.16775158470511664,malignant_probability
+Random Forest,1,396,0,0,0.2263915559431992,malignant_probability
+Random Forest,1,144,0,0,0.0,malignant_probability
+Random Forest,1,40,1,0,0.030505494505494505,malignant_probability
+Random Forest,1,293,0,0,0.004,malignant_probability
+Random Forest,1,478,0,0,0.0,malignant_probability
+Random Forest,1,512,1,1,0.8705054945054945,malignant_probability
+Random Forest,1,557,0,0,0.031516483516483514,malignant_probability
+Random Forest,1,365,1,1,1.0,malignant_probability
+Random Forest,1,168,1,1,0.992,malignant_probability
+Random Forest,1,377,0,0,0.06434137790173168,malignant_probability
+Random Forest,1,88,0,0,0.004,malignant_probability
+Random Forest,1,248,0,0,0.06381037792869361,malignant_probability
+Random Forest,1,167,1,1,0.96,malignant_probability
+Random Forest,1,232,0,0,0.027568496545799476,malignant_probability
+Random Forest,1,449,1,1,0.992,malignant_probability
+Random Forest,1,129,1,1,1.0,malignant_probability
+Random Forest,1,544,0,0,0.004329494505494505,malignant_probability
+Random Forest,1,200,0,0,0.02494386205598906,malignant_probability
+Random Forest,1,474,0,0,0.037927584705116625,malignant_probability
+Random Forest,1,156,1,1,1.0,malignant_probability
+Random Forest,1,184,1,1,0.616383880572258,malignant_probability
+Random Forest,1,445,0,0,0.03150989979183812,malignant_probability
+Random Forest,1,547,0,0,0.004,malignant_probability
+Random Forest,1,55,0,0,0.0,malignant_probability
+Random Forest,1,351,1,1,0.9735865755865756,malignant_probability
+Random Forest,1,363,0,1,0.7548513251722371,malignant_probability
+Random Forest,1,230,1,1,0.988,malignant_probability
+Random Forest,1,192,0,0,0.051276042135499106,malignant_probability
+Random Forest,1,415,0,0,0.0014339622641509433,malignant_probability
+Random Forest,2,170,0,0,0.02045691382765531,malignant_probability
+Random Forest,2,353,1,1,0.98,malignant_probability
+Random Forest,2,470,0,0,0.0,malignant_probability
+Random Forest,2,45,1,1,0.984,malignant_probability
+Random Forest,2,251,0,0,0.004,malignant_probability
+Random Forest,2,286,0,0,0.036,malignant_probability
+Random Forest,2,299,0,0,0.004,malignant_probability
+Random Forest,2,18,1,1,1.0,malignant_probability
+Random Forest,2,485,0,0,0.14303296703296703,malignant_probability
+Random Forest,2,413,0,0,0.44912518396386647,malignant_probability
+Random Forest,2,51,0,0,0.010505494505494506,malignant_probability
+Random Forest,2,327,0,0,0.0,malignant_probability
+Random Forest,2,316,0,0,0.010505494505494506,malignant_probability
+Random Forest,2,520,0,0,0.07050549450549451,malignant_probability
+Random Forest,2,310,0,0,0.001824,malignant_probability
+Random Forest,2,201,1,1,0.981010989010989,malignant_probability
+Random Forest,2,228,0,0,0.16336246153846157,malignant_probability
+Random Forest,2,268,0,0,0.032,malignant_probability
+Random Forest,2,517,1,1,0.996,malignant_probability
+Random Forest,2,102,0,0,0.018153494505494507,malignant_probability
+Random Forest,2,72,1,1,1.0,malignant_probability
+Random Forest,2,226,0,0,0.0025054945054945052,malignant_probability
+Random Forest,2,421,0,1,0.5117080803308581,malignant_probability
+Random Forest,2,312,0,0,0.0,malignant_probability
+Random Forest,2,331,0,0,0.0420662954303932,malignant_probability
+Random Forest,2,515,0,0,0.022505494505494505,malignant_probability
+Random Forest,2,493,0,0,0.0,malignant_probability
+Random Forest,2,163,0,0,0.024,malignant_probability
+Random Forest,2,203,1,1,0.9570109890109889,malignant_probability
+Random Forest,2,6,1,1,0.992,malignant_probability
+Random Forest,2,376,0,0,0.21888318708845544,malignant_probability
+Random Forest,2,267,0,0,0.032,malignant_probability
+Random Forest,2,204,0,0,0.05290508108108108,malignant_probability
+Random Forest,2,96,0,0,0.025467902838644318,malignant_probability
+Random Forest,2,0,1,1,0.8764258066310749,malignant_probability
+Random Forest,2,140,0,0,0.0,malignant_probability
+Random Forest,2,322,0,0,0.017306708855346988,malignant_probability
+Random Forest,2,119,1,1,0.8215908176200859,malignant_probability
+Random Forest,2,69,0,0,0.01736199490873639,malignant_probability
+Random Forest,2,431,0,0,0.0025054945054945052,malignant_probability
+Random Forest,2,17,1,1,1.0,malignant_probability
+Random Forest,2,342,0,0,0.012295719844357976,malignant_probability
+Random Forest,2,467,0,0,0.0,malignant_probability
+Random Forest,2,254,1,1,1.0,malignant_probability
+Random Forest,2,145,0,0,0.012,malignant_probability
+Random Forest,2,1,1,1,0.9215865755865755,malignant_probability
+Random Forest,2,95,1,1,0.9918716981132075,malignant_probability
+Random Forest,2,401,0,0,0.007939456769645447,malignant_probability
+Random Forest,2,235,0,0,0.04683498901098901,malignant_probability
+Random Forest,2,213,1,1,0.82591607009207,malignant_probability
+Random Forest,2,313,0,0,0.0,malignant_probability
+Random Forest,2,32,1,1,1.0,malignant_probability
+Random Forest,2,31,1,1,0.877010989010989,malignant_probability
+Random Forest,2,409,0,0,0.02633904334523202,malignant_probability
+Random Forest,2,181,1,1,0.996,malignant_probability
+Random Forest,2,508,0,0,0.22336246153846157,malignant_probability
+Random Forest,2,87,1,1,0.9918716981132075,malignant_probability
+Random Forest,2,174,0,0,0.010505494505494506,malignant_probability
+Random Forest,2,535,1,1,0.9998716981132075,malignant_probability
+Random Forest,2,24,1,1,1.0,malignant_probability
+Random Forest,2,57,1,1,0.9725274725274726,malignant_probability
+Random Forest,2,146,1,0,0.47473057376603056,malignant_probability
+Random Forest,2,541,0,1,0.5484234186469733,malignant_probability
+Random Forest,2,80,0,0,0.02184207987134816,malignant_probability
+Random Forest,2,29,1,1,0.8139160700920701,malignant_probability
+Random Forest,2,82,1,1,1.0,malignant_probability
+Random Forest,2,530,0,0,0.027939456769645446,malignant_probability
+Random Forest,2,350,0,0,0.0,malignant_probability
+Random Forest,2,50,0,0,0.004,malignant_probability
+Random Forest,2,35,1,1,1.0,malignant_probability
+Random Forest,2,453,0,0,0.10315596073197052,malignant_probability
+Random Forest,2,320,0,0,0.004,malignant_probability
+Random Forest,2,336,0,0,0.0,malignant_probability
+Random Forest,2,444,1,1,0.9158111548828531,malignant_probability
+Random Forest,2,559,0,0,0.12372915463598144,malignant_probability
+Random Forest,2,379,1,1,0.5768612090664774,malignant_probability
+Random Forest,2,266,0,0,0.0,malignant_probability
+Random Forest,2,149,0,0,0.026153494505494507,malignant_probability
+Random Forest,2,9,1,1,0.7236781182061183,malignant_probability
+Random Forest,2,161,1,1,0.8378463219048585,malignant_probability
+Random Forest,2,509,1,1,0.9825054945054945,malignant_probability
+Random Forest,2,56,1,1,1.0,malignant_probability
+Random Forest,2,395,0,0,0.02045691382765531,malignant_probability
+Random Forest,2,256,1,1,0.9998716981132075,malignant_probability
+Random Forest,2,562,1,1,0.996,malignant_probability
+Random Forest,2,191,0,0,0.2827596978698964,malignant_probability
+Random Forest,2,136,0,0,0.06368415974269633,malignant_probability
+Random Forest,2,457,0,0,0.04026895127513996,malignant_probability
+Random Forest,2,427,0,0,0.004,malignant_probability
+Random Forest,2,527,0,0,0.026597564597564592,malignant_probability
+Random Forest,2,37,0,0,0.02379349919350897,malignant_probability
+Random Forest,3,84,0,0,0.006128825883143514,malignant_probability
+Random Forest,3,315,0,0,0.014642873196572698,malignant_probability
+Random Forest,3,526,0,0,0.1092836269129119,malignant_probability
+Random Forest,3,504,0,0,0.14136641017738583,malignant_probability
+Random Forest,3,236,1,1,0.9996092095212782,malignant_probability
+Random Forest,3,3,1,1,0.725553295896369,malignant_probability
+Random Forest,3,110,0,0,0.0034425544522295984,malignant_probability
+Random Forest,3,330,1,1,0.9318252192577435,malignant_probability
+Random Forest,3,425,0,0,0.012520096059586795,malignant_probability
+Random Forest,3,176,0,0,0.05409320925199921,malignant_probability
+Random Forest,3,326,0,0,0.015019886568232162,malignant_probability
+Random Forest,3,113,0,0,0.0033315728448704072,malignant_probability
+Random Forest,3,16,1,1,0.8986767471045884,malignant_probability
+Random Forest,3,105,1,1,0.7296057547785589,malignant_probability
+Random Forest,3,328,1,1,0.9995473913394601,malignant_probability
+Random Forest,3,404,0,0,0.0013912771759322217,malignant_probability
+Random Forest,3,450,0,0,0.010683239671813154,malignant_probability
+Random Forest,3,252,1,1,0.9989114777088121,malignant_probability
+Random Forest,3,289,0,0,0.0015947982699129053,malignant_probability
+Random Forest,3,417,1,1,0.9996092095212782,malignant_probability
+Random Forest,3,244,1,1,0.9992333035796448,malignant_probability
+Random Forest,3,257,1,1,0.9861966463824836,malignant_probability
+Random Forest,3,288,0,0,0.08017599697367518,malignant_probability
+Random Forest,3,369,1,1,0.9989787577833902,malignant_probability
+Random Forest,3,482,0,0,0.03281447471749772,malignant_probability
+Random Forest,3,489,1,1,0.6087096667122436,malignant_probability
+Random Forest,3,186,1,1,0.7799433820505834,malignant_probability
+Random Forest,3,241,0,0,0.024080070770836657,malignant_probability
+Random Forest,3,243,0,0,0.08587923091276022,malignant_probability
+Random Forest,3,258,1,1,0.9913639921586459,malignant_probability
+Random Forest,3,391,0,0,0.009314263053532626,malignant_probability
+Random Forest,3,343,1,1,0.9990519547693966,malignant_probability
+Random Forest,3,79,0,0,0.0021413940060896553,malignant_probability
+Random Forest,3,279,0,0,0.024307757095419328,malignant_probability
+Random Forest,3,195,0,0,0.0038856521724528995,malignant_probability
+Random Forest,3,107,0,0,0.009360571871844268,malignant_probability
+Random Forest,3,352,1,1,0.999360580636452,malignant_probability
+Random Forest,3,172,1,1,0.8628291403184207,malignant_probability
+Random Forest,3,13,1,1,0.6701563663389946,malignant_probability
+Random Forest,3,61,0,0,0.0017877042740545898,malignant_probability
+Random Forest,3,434,0,0,0.03647219279247199,malignant_probability
+Random Forest,3,484,0,1,0.5250051580018217,malignant_probability
+Random Forest,3,272,1,1,0.9990519547693966,malignant_probability
+Random Forest,3,41,1,0,0.21127231394027948,malignant_probability
+Random Forest,3,240,0,0,0.021381642285724194,malignant_probability
+Random Forest,3,217,0,0,0.005431175250651488,malignant_probability
+Random Forest,3,271,0,0,0.006430960783706773,malignant_probability
+Random Forest,3,519,0,0,0.0043064021609756885,malignant_probability
+Random Forest,3,89,0,0,0.48915578281459005,malignant_probability
+Random Forest,3,300,1,1,0.999360580636452,malignant_probability
+Random Forest,3,66,0,0,0.0033791338670803054,malignant_probability
+Random Forest,3,397,0,0,0.010755525598551937,malignant_probability
+Random Forest,3,332,0,0,0.012475195795224258,malignant_probability
+Random Forest,3,19,0,0,0.047588635964392494,malignant_probability
+Random Forest,3,465,0,0,0.30080035089087565,malignant_probability
+Random Forest,3,126,1,0,0.49820166145768147,malignant_probability
+Random Forest,3,492,1,1,0.9990519547693966,malignant_probability
+Random Forest,3,58,0,0,0.0033058757611351265,malignant_probability
+Random Forest,3,25,1,1,0.9956092095212782,malignant_probability
+Random Forest,3,155,0,0,0.0018764192731235995,malignant_probability
+Random Forest,3,435,1,1,0.8161544861098743,malignant_probability
+Random Forest,3,15,1,1,0.9942229166023214,malignant_probability
+Random Forest,3,536,1,0,0.3265541709866821,malignant_probability
+Random Forest,3,185,0,0,0.005800566917697728,malignant_probability
+Random Forest,3,273,0,0,0.005464277544463337,malignant_probability
+Random Forest,3,261,1,1,0.6747397019565372,malignant_probability
+Random Forest,3,103,0,0,0.013987002958130376,malignant_probability
+Random Forest,3,101,0,0,0.006927436862858958,malignant_probability
+Random Forest,3,454,0,0,0.014838356988843442,malignant_probability
+Random Forest,3,152,0,0,0.26295833170267474,malignant_probability
+Random Forest,3,287,0,0,0.007530391357047587,malignant_probability
+Random Forest,3,225,0,0,0.2700848738060336,malignant_probability
+Random Forest,3,491,0,0,0.46482876081208724,malignant_probability
+Random Forest,3,78,1,1,0.9950499043988307,malignant_probability
+Random Forest,3,546,0,0,0.002733407632465559,malignant_probability
+Random Forest,3,142,0,0,0.00294303572589618,malignant_probability
+Random Forest,3,538,0,0,0.0074379221378495265,malignant_probability
+Random Forest,3,567,1,1,0.9993418170404329,malignant_probability
+Random Forest,3,354,0,0,0.003889127640031526,malignant_probability
+Random Forest,3,8,1,1,0.8640260857443757,malignant_probability
+Random Forest,3,38,1,0,0.3036154627247979,malignant_probability
+Random Forest,3,446,1,1,0.999434897293636,malignant_probability
+Random Forest,3,539,0,0,0.028723700506986475,malignant_probability
+Random Forest,3,422,0,0,0.010460284267384124,malignant_probability
+Random Forest,3,513,0,0,0.20753506314326212,malignant_probability
+Random Forest,3,153,0,0,0.0018036233418430964,malignant_probability
+Random Forest,3,93,0,0,0.021104337452491337,malignant_probability
+Random Forest,3,59,0,0,0.0038781113529481625,malignant_probability
+Random Forest,3,229,1,1,0.6653660038826645,malignant_probability
+Random Forest,3,324,0,0,0.0020196892573049775,malignant_probability
+Random Forest,3,476,0,0,0.18387900074581454,malignant_probability
+Random Forest,4,27,1,1,0.996,malignant_probability
+Random Forest,4,180,1,1,1.0,malignant_probability
+Random Forest,4,292,0,0,0.014623813135489315,malignant_probability
+Random Forest,4,52,0,0,0.0,malignant_probability
+Random Forest,4,43,1,1,0.8764215645975645,malignant_probability
+Random Forest,4,566,1,1,0.9519394567696454,malignant_probability
+Random Forest,4,253,1,1,0.9490109890109891,malignant_probability
+Random Forest,4,173,0,0,0.0,malignant_probability
+Random Forest,4,306,0,0,0.004118318629994811,malignant_probability
+Random Forest,4,263,1,1,0.5491177311593767,malignant_probability
+Random Forest,4,160,0,0,0.02,malignant_probability
+Random Forest,4,339,1,1,1.0,malignant_probability
+Random Forest,4,150,0,0,0.014505494505494505,malignant_probability
+Random Forest,4,378,0,0,0.03312930764098382,malignant_probability
+Random Forest,4,211,0,0,0.0,malignant_probability
+Random Forest,4,532,0,0,0.09312930764098384,malignant_probability
+Random Forest,4,551,0,0,0.016,malignant_probability
+Random Forest,4,26,1,1,0.9754809160305343,malignant_probability
+Random Forest,4,565,1,1,1.0,malignant_probability
+Random Forest,4,104,0,0,0.008,malignant_probability
+Random Forest,4,486,0,0,0.16027995331962952,malignant_probability
+Random Forest,4,443,0,0,0.004,malignant_probability
+Random Forest,4,439,0,0,0.008118318629994811,malignant_probability
+Random Forest,4,558,0,0,0.1608518901184529,malignant_probability
+Random Forest,4,227,0,0,0.22313597391384327,malignant_probability
+Random Forest,4,305,0,0,0.008,malignant_probability
+Random Forest,4,182,1,1,0.8811605853658536,malignant_probability
+Random Forest,4,121,1,1,0.9985054945054944,malignant_probability
+Random Forest,4,501,1,1,0.8089103671807795,malignant_probability
+Random Forest,4,297,1,0,0.042505494505494505,malignant_probability
+Random Forest,4,437,0,0,0.049942318629994806,malignant_probability
+Random Forest,4,124,0,0,0.01712930764098382,malignant_probability
+Random Forest,4,164,1,1,0.992,malignant_probability
+Random Forest,4,65,1,1,0.8966729427673552,malignant_probability
+Random Forest,4,166,0,0,0.012,malignant_probability
+Random Forest,4,389,1,1,1.0,malignant_probability
+Random Forest,4,298,0,0,0.11638726990513479,malignant_probability
+Random Forest,4,132,1,1,0.9781621621621621,malignant_probability
+Random Forest,4,494,0,0,0.027766318629994815,malignant_probability
+Random Forest,4,259,1,1,0.9579864105360287,malignant_probability
+Random Forest,4,357,0,0,0.00011831862999481053,malignant_probability
+Random Forest,4,157,0,1,0.6036443225037793,malignant_probability
+Random Forest,4,561,0,0,0.06832949450549451,malignant_probability
+Random Forest,4,134,1,1,0.984,malignant_probability
+Random Forest,4,223,1,1,0.98,malignant_probability
+Random Forest,4,477,0,0,0.05146835098621584,malignant_probability
+Random Forest,4,175,0,0,0.0,malignant_probability
+Random Forest,4,543,0,0,0.036645791157467335,malignant_probability
+Random Forest,4,307,0,0,0.0,malignant_probability
+Random Forest,4,368,1,1,0.9825975645975646,malignant_probability
+Random Forest,4,249,0,0,0.0,malignant_probability
+Random Forest,4,151,0,0,0.09343396226415095,malignant_probability
+Random Forest,4,356,0,0,0.13452319130527984,malignant_probability
+Random Forest,4,472,0,0,0.2872222589161238,malignant_probability
+Random Forest,4,521,1,1,1.0,malignant_probability
+Random Forest,4,518,0,0,0.12602197802197804,malignant_probability
+Random Forest,4,303,0,0,0.004,malignant_probability
+Random Forest,4,91,1,1,0.5385067399809594,malignant_probability
+Random Forest,4,220,0,0,0.010623813135489315,malignant_probability
+Random Forest,4,523,0,0,0.02594231862999481,malignant_probability
+Random Forest,4,516,1,1,0.996,malignant_probability
+Random Forest,4,301,0,0,0.004,malignant_probability
+Random Forest,4,537,0,0,0.08667317073170733,malignant_probability
+Random Forest,4,525,0,0,0.0,malignant_probability
+Random Forest,4,405,0,0,0.004,malignant_probability
+Random Forest,4,202,1,1,1.0,malignant_probability
+Random Forest,4,497,0,0,0.004,malignant_probability
+Random Forest,4,54,1,1,0.7317910854807311,malignant_probability
+Random Forest,4,165,0,0,0.11370489421657042,malignant_probability
+Random Forest,4,133,0,0,0.4156703219048585,malignant_probability
+Random Forest,4,360,0,0,0.03690508108108108,malignant_probability
+Random Forest,4,414,1,0,0.4672002524117093,malignant_probability
+Random Forest,4,419,0,0,0.0,malignant_probability
+Random Forest,4,545,0,0,0.04127890399584847,malignant_probability
+Random Forest,4,274,1,1,0.8684215645975646,malignant_probability
+Random Forest,4,374,0,0,0.010623813135489315,malignant_probability
+Random Forest,4,199,1,1,0.8973969861226044,malignant_probability
+Random Forest,4,276,0,0,0.0,malignant_probability
+Random Forest,4,337,1,1,0.9974339622641509,malignant_probability
+Random Forest,4,148,0,0,0.3510863671807795,malignant_probability
+Random Forest,4,197,1,1,0.7980262200554884,malignant_probability
+Random Forest,4,432,1,1,1.0,malignant_probability
+Random Forest,4,81,0,1,0.5973404835164835,malignant_probability
+Random Forest,4,21,0,0,0.0,malignant_probability
+Random Forest,4,63,0,0,0.004,malignant_probability
+Random Forest,4,159,0,0,0.004,malignant_probability
+Random Forest,4,392,1,1,1.0,malignant_probability
+Random Forest,4,112,0,0,0.4901396566676567,malignant_probability
+Random Forest,4,549,0,0,0.008,malignant_probability
+Random Forest,4,92,0,0,0.12834347785515404,malignant_probability
+Random Forest,4,335,1,1,1.0,malignant_probability
+Random Forest,5,10,1,1,0.6731811116163887,malignant_probability
+Random Forest,5,36,1,1,0.7412942637160702,malignant_probability
+Random Forest,5,171,1,1,0.5706800053863396,malignant_probability
+Random Forest,5,237,1,1,0.9029961051733151,malignant_probability
+Random Forest,5,461,1,1,0.9990514329086906,malignant_probability
+Random Forest,5,488,0,0,0.0022907135091084028,malignant_probability
+Random Forest,5,390,0,0,0.0037945851047656754,malignant_probability
+Random Forest,5,311,0,0,0.08855614831728863,malignant_probability
+Random Forest,5,473,0,0,0.02946915020993434,malignant_probability
+Random Forest,5,466,0,0,0.18196200025413953,malignant_probability
+Random Forest,5,28,1,1,0.9991951961222211,malignant_probability
+Random Forest,5,46,0,0,0.002222864974230986,malignant_probability
+Random Forest,5,384,0,0,0.009810148888182914,malignant_probability
+Random Forest,5,552,0,0,0.00870500213585413,malignant_probability
+Random Forest,5,97,0,0,0.016851124315180144,malignant_probability
+Random Forest,5,122,1,1,0.9397438690676692,malignant_probability
+Random Forest,5,555,0,0,0.025333763062153607,malignant_probability
+Random Forest,5,2,1,1,0.9991951961222211,malignant_probability
+Random Forest,5,540,0,0,0.0029282192322811706,malignant_probability
+Random Forest,5,44,1,0,0.4865689283902579,malignant_probability
+Random Forest,5,359,0,0,0.006552649967811262,malignant_probability
+Random Forest,5,53,1,1,0.9721885046527524,malignant_probability
+Random Forest,5,42,1,1,0.9841240790825254,malignant_probability
+Random Forest,5,358,0,0,0.04164219462873671,malignant_probability
+Random Forest,5,143,0,0,0.02238106277674861,malignant_probability
+Random Forest,5,242,0,0,0.2066785638278466,malignant_probability
+Random Forest,5,85,1,1,0.9991019815917208,malignant_probability
+Random Forest,5,127,1,1,0.9178365506931458,malignant_probability
+Random Forest,5,398,0,0,0.008050189573635753,malignant_probability
+Random Forest,5,106,0,0,0.026343342454915798,malignant_probability
+Random Forest,5,367,0,0,0.009141343822321839,malignant_probability
+Random Forest,5,48,0,0,0.01171444478577132,malignant_probability
+Random Forest,5,30,1,1,0.9991019815917208,malignant_probability
+Random Forest,5,278,0,0,0.05571556876993935,malignant_probability
+Random Forest,5,247,0,0,0.28988075283669484,malignant_probability
+Random Forest,5,338,0,0,0.0021218232306994492,malignant_probability
+Random Forest,5,117,1,1,0.9934845584967293,malignant_probability
+Random Forest,5,400,1,1,0.9991196825186676,malignant_probability
+Random Forest,5,531,0,0,0.019691545651443255,malignant_probability
+Random Forest,5,498,1,1,0.9988665046189626,malignant_probability
+Random Forest,5,319,0,0,0.034731403652315314,malignant_probability
+Random Forest,5,399,0,0,0.0024404776155119616,malignant_probability
+Random Forest,5,408,1,1,0.9951951961222211,malignant_probability
+Random Forest,5,469,0,0,0.3009985586743822,malignant_probability
+Random Forest,5,441,1,1,0.9339791306176135,malignant_probability
+Random Forest,5,380,0,0,0.046800105089695405,malignant_probability
+Random Forest,5,206,0,0,0.00454393976653397,malignant_probability
+Random Forest,5,490,0,0,0.0073558221346413976,malignant_probability
+Random Forest,5,260,1,1,0.997416002931208,malignant_probability
+Random Forest,5,416,0,0,0.006713361933779472,malignant_probability
+Random Forest,5,290,0,0,0.30624840003619214,malignant_probability
+Random Forest,5,302,1,1,0.9986389996876001,malignant_probability
+Random Forest,5,194,1,1,0.7851068309412267,malignant_probability
+Random Forest,5,108,1,1,0.9683329619460146,malignant_probability
+Random Forest,5,507,0,0,0.023525505532969792,malignant_probability
+Random Forest,5,499,1,1,0.9990514329086906,malignant_probability
+Random Forest,5,403,0,0,0.02423449637362055,malignant_probability
+Random Forest,5,475,0,0,0.0024095810950463194,malignant_probability
+Random Forest,5,295,0,0,0.0032922808983827313,malignant_probability
+Random Forest,5,239,1,1,0.9951951961222211,malignant_probability
+Random Forest,5,323,1,1,0.9991951961222211,malignant_probability
+Random Forest,5,137,0,0,0.0021851365208663833,malignant_probability
+Random Forest,5,77,1,1,0.9749266461504068,malignant_probability
+Random Forest,5,370,1,1,0.9991951961222211,malignant_probability
+Random Forest,5,462,0,0,0.08568670551491375,malignant_probability
+Random Forest,5,394,0,0,0.0030735425464819173,malignant_probability
+Random Forest,5,341,0,0,0.05794888783468244,malignant_probability
+Random Forest,5,135,1,0,0.02232914416574425,malignant_probability
+Random Forest,5,68,0,0,0.3321296567257638,malignant_probability
+Random Forest,5,265,1,1,0.9984478841842555,malignant_probability
+Random Forest,5,412,0,0,0.0026416219507484832,malignant_probability
+Random Forest,5,238,0,0,0.29128469955904257,malignant_probability
+Random Forest,5,62,1,1,0.9049311131541952,malignant_probability
+Random Forest,5,344,0,0,0.0024282245732768037,malignant_probability
+Random Forest,5,334,0,0,0.003017805331434621,malignant_probability
+Random Forest,5,284,0,0,0.07126127308695163,malignant_probability
+Random Forest,5,131,1,1,0.9963765432724803,malignant_probability
+Random Forest,5,406,0,1,0.5094562531112505,malignant_probability
+Random Forest,5,500,0,0,0.27453647041500995,malignant_probability
+Random Forest,5,366,1,1,0.9986389996876001,malignant_probability
+Random Forest,5,178,0,0,0.045684708633585966,malignant_probability
+Random Forest,5,233,1,1,0.9399766532619723,malignant_probability
+Random Forest,5,480,0,0,0.0025119639900105235,malignant_probability
+Random Forest,5,495,0,0,0.126471813859577,malignant_probability
+Random Forest,5,270,0,0,0.029194508159288677,malignant_probability
+Random Forest,5,109,0,0,0.01565208709042631,malignant_probability
+Random Forest,5,189,0,0,0.01153981281678223,malignant_probability
+Random Forest,5,291,0,0,0.2987122080219883,malignant_probability
+Random Forest,5,49,0,0,0.047290581479790386,malignant_probability
+Random Forest,5,333,0,0,0.002792103999313492,malignant_probability
+Random Forest,5,458,0,0,0.026531866271279396,malignant_probability
+SVM,1,407,0,0,-4.257646776879432,decision_function
+SVM,1,430,1,1,1.8450521406185743,decision_function
+SVM,1,212,1,1,23.258748558970197,decision_function
+SVM,1,90,0,0,-1.5787145952416768,decision_function
+SVM,1,67,0,0,-2.80493059462638,decision_function
+SVM,1,262,1,1,2.838245135074441,decision_function
+SVM,1,209,0,0,-2.327296496035098,decision_function
+SVM,1,373,1,1,7.113250130620059,decision_function
+SVM,1,361,0,0,-2.5872786721814696,decision_function
+SVM,1,372,1,1,3.433052679011819,decision_function
+SVM,1,76,0,0,-3.1919670479106586,decision_function
+SVM,1,317,1,1,3.720758581205168,decision_function
+SVM,1,514,1,1,0.015820754368042894,decision_function
+SVM,1,264,1,1,4.840953271861993,decision_function
+SVM,1,138,1,1,5.946510124080675,decision_function
+SVM,1,215,1,0,-0.8876095658045692,decision_function
+SVM,1,436,0,0,-2.244699543103751,decision_function
+SVM,1,524,0,0,-5.027298403608505,decision_function
+SVM,1,246,0,0,-3.339202902759721,decision_function
+SVM,1,224,0,0,-2.1161573076169784,decision_function
+SVM,1,231,0,0,-3.823140112922514,decision_function
+SVM,1,114,0,0,-4.649035208163185,decision_function
+SVM,1,304,0,0,-4.886056856761287,decision_function
+SVM,1,423,0,0,-2.2055720181573713,decision_function
+SVM,1,283,1,1,1.0743575135015757,decision_function
+SVM,1,550,0,0,-4.979260483701925,decision_function
+SVM,1,158,0,0,-4.768664269248441,decision_function
+SVM,1,340,0,0,-1.3639887922494442,decision_function
+SVM,1,382,0,0,-5.703004488255864,decision_function
+SVM,1,281,0,0,-3.135782785006693,decision_function
+SVM,1,364,0,0,-3.6714529700081173,decision_function
+SVM,1,187,0,0,-2.6531087604078105,decision_function
+SVM,1,210,1,1,7.884606292701351,decision_function
+SVM,1,542,0,0,-0.6220062607733206,decision_function
+SVM,1,424,0,0,-3.000882415500296,decision_function
+SVM,1,460,1,1,7.317102561607875,decision_function
+SVM,1,510,0,0,-6.261826203647503,decision_function
+SVM,1,47,1,1,1.9644931216420367,decision_function
+SVM,1,481,0,0,-2.282417921112649,decision_function
+SVM,1,214,1,1,3.3189711894906786,decision_function
+SVM,1,355,0,0,-3.2598100623784245,decision_function
+SVM,1,12,1,1,3.145228770492048,decision_function
+SVM,1,426,0,0,-4.6279121977813,decision_function
+SVM,1,564,1,1,11.603313338316664,decision_function
+SVM,1,388,0,0,-7.366475869888271,decision_function
+SVM,1,471,0,0,-1.5570519100901123,decision_function
+SVM,1,23,1,1,9.153887858275716,decision_function
+SVM,1,442,0,0,-4.582696797942231,decision_function
+SVM,1,386,0,0,-4.873670483488369,decision_function
+SVM,1,11,1,1,2.2796485374413242,decision_function
+SVM,1,463,0,0,-2.8055972767723834,decision_function
+SVM,1,234,0,0,-4.452397357661152,decision_function
+SVM,1,285,0,0,-4.655253895819421,decision_function
+SVM,1,141,1,1,2.2898612340700315,decision_function
+SVM,1,115,0,0,-2.7784982105572666,decision_function
+SVM,1,33,1,1,6.442198169861376,decision_function
+SVM,1,452,0,0,-2.3963464854076872,decision_function
+SVM,1,147,0,0,-3.43415696051029,decision_function
+SVM,1,402,0,0,-4.298004150802284,decision_function
+SVM,1,193,1,1,1.3900983324593703,decision_function
+SVM,1,255,1,1,0.08148470244173259,decision_function
+SVM,1,496,0,0,-1.6462012822421683,decision_function
+SVM,1,396,0,0,-0.9168763446024136,decision_function
+SVM,1,144,0,0,-5.570929192546463,decision_function
+SVM,1,40,1,0,-1.3828892914967283,decision_function
+SVM,1,293,0,0,-2.7023123313543955,decision_function
+SVM,1,478,0,0,-4.277433520513801,decision_function
+SVM,1,512,1,1,2.31535814865198,decision_function
+SVM,1,557,0,0,-3.6073403605160674,decision_function
+SVM,1,365,1,1,5.485944927589971,decision_function
+SVM,1,168,1,1,7.736917106460057,decision_function
+SVM,1,377,0,0,-1.5941878122120359,decision_function
+SVM,1,88,0,0,-1.9777063502310932,decision_function
+SVM,1,248,0,0,-1.2762385574583965,decision_function
+SVM,1,167,1,1,2.148407859670339,decision_function
+SVM,1,232,0,0,-1.9574720598581408,decision_function
+SVM,1,449,1,1,7.952944446249694,decision_function
+SVM,1,129,1,1,7.166976295118583,decision_function
+SVM,1,544,0,0,-3.4603057125752854,decision_function
+SVM,1,200,0,0,-1.6422701763837215,decision_function
+SVM,1,474,0,0,-6.143114098943918,decision_function
+SVM,1,156,1,1,4.477480125372843,decision_function
+SVM,1,184,1,0,-0.3708457259587479,decision_function
+SVM,1,445,0,0,-1.944258139389093,decision_function
+SVM,1,547,0,0,-5.391851032871683,decision_function
+SVM,1,55,0,0,-2.3081935461618968,decision_function
+SVM,1,351,1,1,3.9276639637380013,decision_function
+SVM,1,363,0,1,0.14008822606163943,decision_function
+SVM,1,230,1,1,4.427396875995746,decision_function
+SVM,1,192,0,0,-9.376331023576807,decision_function
+SVM,1,415,0,0,-2.5555159040889013,decision_function
+SVM,2,170,0,0,-1.3160200245236446,decision_function
+SVM,2,353,1,1,0.7785465952724031,decision_function
+SVM,2,470,0,0,-1.3914571935892674,decision_function
+SVM,2,45,1,1,2.046545714195603,decision_function
+SVM,2,251,0,0,-1.3466684282130814,decision_function
+SVM,2,286,0,0,-0.9541529008814991,decision_function
+SVM,2,299,0,0,-1.7550875225049147,decision_function
+SVM,2,18,1,1,2.448333929480655,decision_function
+SVM,2,485,0,0,-0.46296698092135036,decision_function
+SVM,2,413,0,1,0.07015255165940881,decision_function
+SVM,2,51,0,0,-1.306754496905078,decision_function
+SVM,2,327,0,0,-1.9126716040047491,decision_function
+SVM,2,316,0,0,-2.098908646741026,decision_function
+SVM,2,520,0,0,-1.266204982317727,decision_function
+SVM,2,310,0,0,-1.28532936455684,decision_function
+SVM,2,201,1,1,0.818064609196967,decision_function
+SVM,2,228,0,0,-0.4941751883465806,decision_function
+SVM,2,268,0,0,-0.9919117048619974,decision_function
+SVM,2,517,1,1,1.4572628479697236,decision_function
+SVM,2,102,0,0,-1.1408477514792807,decision_function
+SVM,2,72,1,1,2.1963286110129916,decision_function
+SVM,2,226,0,0,-1.7908607702467976,decision_function
+SVM,2,421,0,0,-0.15460962693625224,decision_function
+SVM,2,312,0,0,-1.3573383000122796,decision_function
+SVM,2,331,0,0,-0.5602193076835136,decision_function
+SVM,2,515,0,0,-1.0874726132178403,decision_function
+SVM,2,493,0,0,-2.1401533470127196,decision_function
+SVM,2,163,0,0,-0.9118831725443706,decision_function
+SVM,2,203,1,1,2.0899727646567614,decision_function
+SVM,2,6,1,1,1.271275885578565,decision_function
+SVM,2,376,0,0,-0.9229402274857883,decision_function
+SVM,2,267,0,0,-0.9304450446927668,decision_function
+SVM,2,204,0,0,-0.49456332980665896,decision_function
+SVM,2,96,0,0,-1.4640147468380633,decision_function
+SVM,2,0,1,1,3.003534206149216,decision_function
+SVM,2,140,0,0,-2.342107841689372,decision_function
+SVM,2,322,0,0,-0.9733386062200744,decision_function
+SVM,2,119,1,1,0.7081577997197861,decision_function
+SVM,2,69,0,0,-1.4471994423563885,decision_function
+SVM,2,431,0,0,-1.0357411494331459,decision_function
+SVM,2,17,1,1,1.8047765752476337,decision_function
+SVM,2,342,0,0,-1.1783542914352723,decision_function
+SVM,2,467,0,0,-1.7273090543978775,decision_function
+SVM,2,254,1,1,1.8277759708452777,decision_function
+SVM,2,145,0,0,-1.380264929574117,decision_function
+SVM,2,1,1,1,1.1792714966807167,decision_function
+SVM,2,95,1,1,1.8883541603943896,decision_function
+SVM,2,401,0,0,-1.4709806683034572,decision_function
+SVM,2,235,0,0,-0.8422101663137511,decision_function
+SVM,2,213,1,0,-0.177129690595492,decision_function
+SVM,2,313,0,0,-1.9020222457983629,decision_function
+SVM,2,32,1,1,1.876578607329791,decision_function
+SVM,2,31,1,1,0.9574230291874855,decision_function
+SVM,2,409,0,0,-0.7844764410494698,decision_function
+SVM,2,181,1,1,3.6831914044371645,decision_function
+SVM,2,508,0,0,-0.5792021757816059,decision_function
+SVM,2,87,1,1,1.8583542315016224,decision_function
+SVM,2,174,0,0,-2.110848053604239,decision_function
+SVM,2,535,1,1,2.0896853876509285,decision_function
+SVM,2,24,1,1,2.3882293412719493,decision_function
+SVM,2,57,1,1,0.8993443649146016,decision_function
+SVM,2,146,1,1,0.5177857306756202,decision_function
+SVM,2,541,0,1,0.2257957495444216,decision_function
+SVM,2,80,0,0,-0.8185836122496426,decision_function
+SVM,2,29,1,1,0.3976059141829651,decision_function
+SVM,2,82,1,1,4.189744234812065,decision_function
+SVM,2,530,0,0,-0.8279335164920447,decision_function
+SVM,2,350,0,0,-1.7691092743552652,decision_function
+SVM,2,50,0,0,-1.4793260601419569,decision_function
+SVM,2,35,1,1,1.4501682119655086,decision_function
+SVM,2,453,0,0,-0.7522410757193498,decision_function
+SVM,2,320,0,0,-1.4343937857256919,decision_function
+SVM,2,336,0,0,-1.5788106659048176,decision_function
+SVM,2,444,1,1,0.4827297060192286,decision_function
+SVM,2,559,0,0,-0.7027609198226152,decision_function
+SVM,2,379,1,1,1.316295645892265,decision_function
+SVM,2,266,0,0,-1.1599670398071134,decision_function
+SVM,2,149,0,0,-1.2563528743127457,decision_function
+SVM,2,9,1,1,2.074878009149825,decision_function
+SVM,2,161,1,1,0.8944648954993581,decision_function
+SVM,2,509,1,1,1.334435840832296,decision_function
+SVM,2,56,1,1,2.1430127387250915,decision_function
+SVM,2,395,0,0,-1.1441556295002286,decision_function
+SVM,2,256,1,1,2.597569302425698,decision_function
+SVM,2,562,1,1,2.387007914754496,decision_function
+SVM,2,191,0,0,-1.251138528464444,decision_function
+SVM,2,136,0,0,-1.3579181110793137,decision_function
+SVM,2,457,0,0,-0.8051564616654858,decision_function
+SVM,2,427,0,0,-0.9517369366798605,decision_function
+SVM,2,527,0,0,-1.2316966910268825,decision_function
+SVM,2,37,0,0,-1.6722722591157393,decision_function
+SVM,3,84,0,0,-0.9607433790228169,decision_function
+SVM,3,315,0,0,-1.9721171378136166,decision_function
+SVM,3,526,0,0,-0.26826196706492783,decision_function
+SVM,3,504,0,0,-0.9642771379561038,decision_function
+SVM,3,236,1,1,3.622810955217967,decision_function
+SVM,3,3,1,1,1.8638809695184573,decision_function
+SVM,3,110,0,0,-1.6485526858019324,decision_function
+SVM,3,330,1,1,0.5475679863635202,decision_function
+SVM,3,425,0,0,-1.9937681449697326,decision_function
+SVM,3,176,0,0,-1.3820395053166916,decision_function
+SVM,3,326,0,0,-1.3758330426302667,decision_function
+SVM,3,113,0,0,-1.5172194668099668,decision_function
+SVM,3,16,1,1,0.2632744985886883,decision_function
+SVM,3,105,1,1,0.5793481297328734,decision_function
+SVM,3,328,1,1,0.8651873306436025,decision_function
+SVM,3,404,0,0,-1.6541040190617136,decision_function
+SVM,3,450,0,0,-1.293782917084209,decision_function
+SVM,3,252,1,1,2.375919432744413,decision_function
+SVM,3,289,0,0,-1.3348656988285026,decision_function
+SVM,3,417,1,1,1.936834483726751,decision_function
+SVM,3,244,1,1,1.415708471398857,decision_function
+SVM,3,257,1,1,1.2535477225203866,decision_function
+SVM,3,288,0,0,-0.9313621309306525,decision_function
+SVM,3,369,1,1,2.903668452360036,decision_function
+SVM,3,482,0,0,-0.6914699179530691,decision_function
+SVM,3,489,1,1,0.1921134743751149,decision_function
+SVM,3,186,1,1,0.5769568051656103,decision_function
+SVM,3,241,0,0,-1.73236691519318,decision_function
+SVM,3,243,0,0,-0.8507030577667803,decision_function
+SVM,3,258,1,1,2.403301776081039,decision_function
+SVM,3,391,0,0,-2.076253970886261,decision_function
+SVM,3,343,1,1,2.1081638836688144,decision_function
+SVM,3,79,0,0,-0.9562317282490808,decision_function
+SVM,3,279,0,0,-0.8030297071869631,decision_function
+SVM,3,195,0,0,-1.1779591675756589,decision_function
+SVM,3,107,0,0,-1.2069356932039714,decision_function
+SVM,3,352,1,1,4.479199467983327,decision_function
+SVM,3,172,1,1,0.6849182617931172,decision_function
+SVM,3,13,1,1,0.0038132338032485363,decision_function
+SVM,3,61,0,0,-1.5492238554948952,decision_function
+SVM,3,434,0,0,-0.9087496270579128,decision_function
+SVM,3,484,0,0,-0.27932121345302124,decision_function
+SVM,3,272,1,1,2.8312409045152145,decision_function
+SVM,3,41,1,0,-0.22915590083146614,decision_function
+SVM,3,240,0,0,-0.9848720250808659,decision_function
+SVM,3,217,0,0,-1.6764242487697107,decision_function
+SVM,3,271,0,0,-1.532566536650646,decision_function
+SVM,3,519,0,0,-0.7591729778271782,decision_function
+SVM,3,89,0,0,-0.014316571236723988,decision_function
+SVM,3,300,1,1,2.3739125268502677,decision_function
+SVM,3,66,0,0,-1.469411636862959,decision_function
+SVM,3,397,0,0,-1.2685092464930972,decision_function
+SVM,3,332,0,0,-1.3686246871960475,decision_function
+SVM,3,19,0,0,-0.6083370041348898,decision_function
+SVM,3,465,0,0,-0.17568905123118955,decision_function
+SVM,3,126,1,1,0.03730820955689633,decision_function
+SVM,3,492,1,1,1.1278963642227733,decision_function
+SVM,3,58,0,0,-1.5270343285581565,decision_function
+SVM,3,25,1,1,2.2624481132112444,decision_function
+SVM,3,155,0,0,-1.0699044918424587,decision_function
+SVM,3,435,1,1,0.27593806421526307,decision_function
+SVM,3,15,1,1,1.4552669531031401,decision_function
+SVM,3,536,1,1,0.01607761659601674,decision_function
+SVM,3,185,0,0,-1.7483197940745054,decision_function
+SVM,3,273,0,0,-1.7851245495719834,decision_function
+SVM,3,261,1,0,-0.029150266019983676,decision_function
+SVM,3,103,0,0,-1.2094201513853282,decision_function
+SVM,3,101,0,0,-2.422332746730921,decision_function
+SVM,3,454,0,0,-1.044065374765663,decision_function
+SVM,3,152,0,0,-0.6379117181411805,decision_function
+SVM,3,287,0,0,-1.853806608102212,decision_function
+SVM,3,225,0,0,-0.3925169482266864,decision_function
+SVM,3,491,0,0,-0.5987595596239833,decision_function
+SVM,3,78,1,1,3.8506823464321465,decision_function
+SVM,3,546,0,0,-1.892952069275226,decision_function
+SVM,3,142,0,0,-1.3143407477739022,decision_function
+SVM,3,538,0,0,-2.038372743164414,decision_function
+SVM,3,567,1,1,3.8527889775218314,decision_function
+SVM,3,354,0,0,-1.82206000167841,decision_function
+SVM,3,8,1,1,0.9994395956320284,decision_function
+SVM,3,38,1,0,-0.6747092886902427,decision_function
+SVM,3,446,1,1,1.5439573758172702,decision_function
+SVM,3,539,0,0,-1.519064311778661,decision_function
+SVM,3,422,0,0,-0.995318594152747,decision_function
+SVM,3,513,0,0,-0.6134397276501579,decision_function
+SVM,3,153,0,0,-1.6980692322237847,decision_function
+SVM,3,93,0,0,-0.8299187336921866,decision_function
+SVM,3,59,0,0,-2.0489015314115036,decision_function
+SVM,3,229,1,1,0.6367865380570935,decision_function
+SVM,3,324,0,0,-1.3792891516665666,decision_function
+SVM,3,476,0,0,-0.38943629443359856,decision_function
+SVM,4,27,1,1,4.275887758293509,decision_function
+SVM,4,180,1,1,14.424591164623495,decision_function
+SVM,4,292,0,0,-2.9663837868730933,decision_function
+SVM,4,52,0,0,-3.4959971897697937,decision_function
+SVM,4,43,1,1,1.8772203828871898,decision_function
+SVM,4,566,1,1,1.909915739327305,decision_function
+SVM,4,253,1,1,2.7023702965431813,decision_function
+SVM,4,173,0,0,-7.1723179794663405,decision_function
+SVM,4,306,0,0,-4.680563296200814,decision_function
+SVM,4,263,1,0,-0.24343813122679414,decision_function
+SVM,4,160,0,0,-2.2078439231673155,decision_function
+SVM,4,339,1,1,13.707609512731453,decision_function
+SVM,4,150,0,0,-0.9649361229130431,decision_function
+SVM,4,378,0,0,-4.337854846786497,decision_function
+SVM,4,211,0,0,-3.9819644467462307,decision_function
+SVM,4,532,0,0,-2.548306389618558,decision_function
+SVM,4,551,0,0,-4.52218517944304,decision_function
+SVM,4,26,1,1,4.017331857546809,decision_function
+SVM,4,565,1,1,6.704404984128944,decision_function
+SVM,4,104,0,0,-4.8556802131602534,decision_function
+SVM,4,486,0,0,-2.2503149331708254,decision_function
+SVM,4,443,0,0,-6.952971555094548,decision_function
+SVM,4,439,0,0,-3.971233336441726,decision_function
+SVM,4,558,0,0,-2.921374666441393,decision_function
+SVM,4,227,0,0,-2.3750305636049642,decision_function
+SVM,4,305,0,0,-4.157415153786799,decision_function
+SVM,4,182,1,1,1.9383296853448133,decision_function
+SVM,4,121,1,1,4.494116465206973,decision_function
+SVM,4,501,1,1,2.0510238986178013,decision_function
+SVM,4,297,1,0,-3.5933766592257665,decision_function
+SVM,4,437,0,0,-2.5163504666150356,decision_function
+SVM,4,124,0,0,-5.079862253113886,decision_function
+SVM,4,164,1,1,8.582012515311378,decision_function
+SVM,4,65,1,1,3.2244524071683305,decision_function
+SVM,4,166,0,0,-6.233217540155847,decision_function
+SVM,4,389,1,1,3.537663871271052,decision_function
+SVM,4,298,0,0,-2.72217616812331,decision_function
+SVM,4,132,1,1,3.090343942084262,decision_function
+SVM,4,494,0,0,-3.601635353630952,decision_function
+SVM,4,259,1,1,7.514395524482085,decision_function
+SVM,4,357,0,0,-3.774538071306308,decision_function
+SVM,4,157,0,0,-1.7378397611787886,decision_function
+SVM,4,561,0,0,-6.716491154013893,decision_function
+SVM,4,134,1,1,5.768901860551482,decision_function
+SVM,4,223,1,1,3.1202994302904177,decision_function
+SVM,4,477,0,0,-3.84567193031374,decision_function
+SVM,4,175,0,0,-7.101333430570078,decision_function
+SVM,4,543,0,0,-1.1569607991298607,decision_function
+SVM,4,307,0,0,-6.847071486707291,decision_function
+SVM,4,368,1,1,11.178999647389633,decision_function
+SVM,4,249,0,0,-3.657889813444383,decision_function
+SVM,4,151,0,0,-5.439391757555837,decision_function
+SVM,4,356,0,0,-2.8322611336607064,decision_function
+SVM,4,472,0,0,-2.163241568868143,decision_function
+SVM,4,521,1,1,12.199941298588742,decision_function
+SVM,4,518,0,0,-1.6782323538034074,decision_function
+SVM,4,303,0,0,-5.193039915284244,decision_function
+SVM,4,91,1,1,1.289179899264882,decision_function
+SVM,4,220,0,0,-4.196729248544427,decision_function
+SVM,4,523,0,0,-1.9131633232256444,decision_function
+SVM,4,516,1,1,5.464870594614995,decision_function
+SVM,4,301,0,0,-4.017927892299992,decision_function
+SVM,4,537,0,0,-1.7258696922486205,decision_function
+SVM,4,525,0,0,-5.688092089124593,decision_function
+SVM,4,405,0,0,-3.825221324597903,decision_function
+SVM,4,202,1,1,11.699947478594355,decision_function
+SVM,4,497,0,0,-2.9963274091889343,decision_function
+SVM,4,54,1,1,1.5338242672505817,decision_function
+SVM,4,165,0,0,-2.913887038625587,decision_function
+SVM,4,133,0,0,-1.400057972387044,decision_function
+SVM,4,360,0,0,-4.502692637097466,decision_function
+SVM,4,414,1,1,1.7001512605761082,decision_function
+SVM,4,419,0,0,-3.767025494079162,decision_function
+SVM,4,545,0,0,-2.1913191372174605,decision_function
+SVM,4,274,1,1,2.484373364232697,decision_function
+SVM,4,374,0,0,-3.4114470105468353,decision_function
+SVM,4,199,1,1,3.968507602373892,decision_function
+SVM,4,276,0,0,-5.733587971229992,decision_function
+SVM,4,337,1,1,5.796143844990199,decision_function
+SVM,4,148,0,0,-1.4862649281953235,decision_function
+SVM,4,197,1,0,-0.5247143122455622,decision_function
+SVM,4,432,1,1,6.432720919975383,decision_function
+SVM,4,81,0,0,-0.8641666843459301,decision_function
+SVM,4,21,0,0,-5.649943667309271,decision_function
+SVM,4,63,0,0,-8.010129075199172,decision_function
+SVM,4,159,0,0,-5.898272861239247,decision_function
+SVM,4,392,1,1,5.777998945983386,decision_function
+SVM,4,112,0,0,-3.5865808787323328,decision_function
+SVM,4,549,0,0,-2.8942879358490767,decision_function
+SVM,4,92,0,0,-3.2248454463121288,decision_function
+SVM,4,335,1,1,5.529489907325926,decision_function
+SVM,5,10,1,1,0.9941944997300372,decision_function
+SVM,5,36,1,1,1.5394487173461986,decision_function
+SVM,5,171,1,1,1.0172049339445781,decision_function
+SVM,5,237,1,1,3.925447296217323,decision_function
+SVM,5,461,1,1,22.174009337571697,decision_function
+SVM,5,488,0,0,-2.3629825437636267,decision_function
+SVM,5,390,0,0,-4.9571105168556695,decision_function
+SVM,5,311,0,0,-2.220407736826365,decision_function
+SVM,5,473,0,0,-2.4969773980059298,decision_function
+SVM,5,466,0,0,-0.5002191560889795,decision_function
+SVM,5,28,1,1,5.433977782856909,decision_function
+SVM,5,46,0,0,-5.037092423668815,decision_function
+SVM,5,384,0,0,-3.145973561498357,decision_function
+SVM,5,552,0,0,-0.7899478044157089,decision_function
+SVM,5,97,0,0,-5.089152135242619,decision_function
+SVM,5,122,1,1,10.961675075997443,decision_function
+SVM,5,555,0,0,-2.0887251613305065,decision_function
+SVM,5,2,1,1,6.268511734812131,decision_function
+SVM,5,540,0,0,-4.554984720189912,decision_function
+SVM,5,44,1,1,0.846517462010917,decision_function
+SVM,5,359,0,0,-2.90829886625807,decision_function
+SVM,5,53,1,1,3.1047910073544873,decision_function
+SVM,5,42,1,1,6.8161227531383535,decision_function
+SVM,5,358,0,0,-4.508093936072447,decision_function
+SVM,5,143,0,0,-1.9510905788862996,decision_function
+SVM,5,242,0,0,-1.9073298932439169,decision_function
+SVM,5,85,1,1,4.837219302871171,decision_function
+SVM,5,127,1,1,3.1307397659689915,decision_function
+SVM,5,398,0,0,-4.42871516617385,decision_function
+SVM,5,106,0,0,-1.3829326316466162,decision_function
+SVM,5,367,0,0,-1.7036235409681293,decision_function
+SVM,5,48,0,0,-2.389592753351172,decision_function
+SVM,5,30,1,1,7.770115567348791,decision_function
+SVM,5,278,0,0,-2.3495841181472823,decision_function
+SVM,5,247,0,0,-2.434874239131835,decision_function
+SVM,5,338,0,0,-3.5835156004428708,decision_function
+SVM,5,117,1,1,2.880498972280458,decision_function
+SVM,5,400,1,1,5.885741964721143,decision_function
+SVM,5,531,0,0,-1.6748516449960729,decision_function
+SVM,5,498,1,1,3.5421805956113364,decision_function
+SVM,5,319,0,0,-4.769807743392795,decision_function
+SVM,5,399,0,0,-3.009560367039631,decision_function
+SVM,5,408,1,1,2.934372528327396,decision_function
+SVM,5,469,0,0,-0.9459314583111844,decision_function
+SVM,5,441,1,1,3.4428404728599222,decision_function
+SVM,5,380,0,0,-2.3947945766440224,decision_function
+SVM,5,206,0,0,-3.9613074506887695,decision_function
+SVM,5,490,0,0,-1.6869695137699008,decision_function
+SVM,5,260,1,1,6.7312357216461525,decision_function
+SVM,5,416,0,0,-3.074675825217076,decision_function
+SVM,5,290,0,0,-4.597177696277646,decision_function
+SVM,5,302,1,1,7.610788449414082,decision_function
+SVM,5,194,1,1,1.178468385249852,decision_function
+SVM,5,108,1,1,12.750830565664382,decision_function
+SVM,5,507,0,0,-4.363436347733062,decision_function
+SVM,5,499,1,1,6.247300466979079,decision_function
+SVM,5,403,0,0,-2.8235783202803812,decision_function
+SVM,5,475,0,0,-2.3082164182315577,decision_function
+SVM,5,295,0,0,-3.8262495187799512,decision_function
+SVM,5,239,1,1,6.5148630723687635,decision_function
+SVM,5,323,1,1,9.418943098612027,decision_function
+SVM,5,137,0,0,-3.563193328539006,decision_function
+SVM,5,77,1,1,4.1151025941753065,decision_function
+SVM,5,370,1,1,5.150503766432104,decision_function
+SVM,5,462,0,0,-0.9133875716787028,decision_function
+SVM,5,394,0,0,-2.0385670834167,decision_function
+SVM,5,341,0,0,-3.4944131829331067,decision_function
+SVM,5,135,1,0,-0.576170708629439,decision_function
+SVM,5,68,0,1,1.441401863396658,decision_function
+SVM,5,265,1,1,12.4862981913954,decision_function
+SVM,5,412,0,0,-4.8204266835048255,decision_function
+SVM,5,238,0,1,0.35661050403347794,decision_function
+SVM,5,62,1,1,2.8881981142083593,decision_function
+SVM,5,344,0,0,-2.826003145907526,decision_function
+SVM,5,334,0,0,-3.251339977317519,decision_function
+SVM,5,284,0,0,-2.9448205013386595,decision_function
+SVM,5,131,1,1,2.7264704463926197,decision_function
+SVM,5,406,0,0,-1.0827226757060142,decision_function
+SVM,5,500,0,0,-1.6672871715343884,decision_function
+SVM,5,366,1,1,7.314848566296172,decision_function
+SVM,5,178,0,0,-3.1206284018589425,decision_function
+SVM,5,233,1,1,6.217690364129675,decision_function
+SVM,5,480,0,0,-3.0340051682267752,decision_function
+SVM,5,495,0,0,-0.8976784603497148,decision_function
+SVM,5,270,0,0,-3.7446172253470476,decision_function
+SVM,5,109,0,0,-1.2098260015969284,decision_function
+SVM,5,189,0,0,-3.8282324231129277,decision_function
+SVM,5,291,0,0,-0.6685525370685408,decision_function
+SVM,5,49,0,0,-0.4704516180754066,decision_function
+SVM,5,333,0,0,-4.423072113139318,decision_function
+SVM,5,458,0,0,-1.6032749494023104,decision_function
+Logistic Regression,1,407,0,0,-4.114654903973591,decision_function
+Logistic Regression,1,430,1,1,3.189807119003086,decision_function
+Logistic Regression,1,212,1,1,22.45934264133178,decision_function
+Logistic Regression,1,90,0,0,-1.5344744523775642,decision_function
+Logistic Regression,1,67,0,0,-4.627783533683936,decision_function
+Logistic Regression,1,262,1,1,3.921608857653976,decision_function
+Logistic Regression,1,209,0,0,-3.176520879200742,decision_function
+Logistic Regression,1,373,1,1,7.280089685857534,decision_function
+Logistic Regression,1,361,0,0,-3.125910793015006,decision_function
+Logistic Regression,1,372,1,1,4.412799401292437,decision_function
+Logistic Regression,1,76,0,0,-4.1877053060157055,decision_function
+Logistic Regression,1,317,1,1,3.958292135228348,decision_function
+Logistic Regression,1,514,1,0,-0.2793151638468825,decision_function
+Logistic Regression,1,264,1,1,4.945980422783357,decision_function
+Logistic Regression,1,138,1,1,5.126554189519954,decision_function
+Logistic Regression,1,215,1,0,-0.18538054526821968,decision_function
+Logistic Regression,1,436,0,0,-2.9420035291004734,decision_function
+Logistic Regression,1,524,0,0,-6.025784000982006,decision_function
+Logistic Regression,1,246,0,0,-4.446015084498662,decision_function
+Logistic Regression,1,224,0,0,-3.0669229522279906,decision_function
+Logistic Regression,1,231,0,0,-4.7096887896547655,decision_function
+Logistic Regression,1,114,0,0,-5.8233849627295395,decision_function
+Logistic Regression,1,304,0,0,-5.684716313402912,decision_function
+Logistic Regression,1,423,0,0,-1.9793203130626322,decision_function
+Logistic Regression,1,283,1,1,1.951471674464973,decision_function
+Logistic Regression,1,550,0,0,-6.496926769528968,decision_function
+Logistic Regression,1,158,0,0,-5.953126572180594,decision_function
+Logistic Regression,1,340,0,0,-1.1205759893471767,decision_function
+Logistic Regression,1,382,0,0,-5.159481677729407,decision_function
+Logistic Regression,1,281,0,0,-4.3442617099414695,decision_function
+Logistic Regression,1,364,0,0,-4.502553422345965,decision_function
+Logistic Regression,1,187,0,0,-4.010507149254517,decision_function
+Logistic Regression,1,210,1,1,8.368602365026412,decision_function
+Logistic Regression,1,542,0,0,-0.44422263004218115,decision_function
+Logistic Regression,1,424,0,0,-3.7922929108273262,decision_function
+Logistic Regression,1,460,1,1,7.917816584935198,decision_function
+Logistic Regression,1,510,0,0,-6.490812499608063,decision_function
+Logistic Regression,1,47,1,1,2.041613548388438,decision_function
+Logistic Regression,1,481,0,0,-2.6797041498011347,decision_function
+Logistic Regression,1,214,1,1,3.6117847734896826,decision_function
+Logistic Regression,1,355,0,0,-3.8961061131212995,decision_function
+Logistic Regression,1,12,1,1,6.826989696448118,decision_function
+Logistic Regression,1,426,0,0,-4.990756981989552,decision_function
+Logistic Regression,1,564,1,1,11.74108302281586,decision_function
+Logistic Regression,1,388,0,0,-7.028466033848729,decision_function
+Logistic Regression,1,471,0,0,-1.6190306242746093,decision_function
+Logistic Regression,1,23,1,1,10.454764997023947,decision_function
+Logistic Regression,1,442,0,0,-5.392440647023966,decision_function
+Logistic Regression,1,386,0,0,-5.450192507515694,decision_function
+Logistic Regression,1,11,1,1,3.3305904812478264,decision_function
+Logistic Regression,1,463,0,0,-4.208794331312567,decision_function
+Logistic Regression,1,234,0,0,-6.480997808750056,decision_function
+Logistic Regression,1,285,0,0,-5.747351157310294,decision_function
+Logistic Regression,1,141,1,1,2.4045991717674147,decision_function
+Logistic Regression,1,115,0,0,-3.261542416544839,decision_function
+Logistic Regression,1,33,1,1,8.177179850974918,decision_function
+Logistic Regression,1,452,0,0,-2.5370604984938296,decision_function
+Logistic Regression,1,147,0,0,-2.5944246338377783,decision_function
+Logistic Regression,1,402,0,0,-4.511173798757721,decision_function
+Logistic Regression,1,193,1,1,2.307146870599229,decision_function
+Logistic Regression,1,255,1,0,-0.20516526062994578,decision_function
+Logistic Regression,1,496,0,0,-1.7504372717464642,decision_function
+Logistic Regression,1,396,0,0,-1.1171366172668256,decision_function
+Logistic Regression,1,144,0,0,-7.0787614489588515,decision_function
+Logistic Regression,1,40,1,0,-1.7142532844416039,decision_function
+Logistic Regression,1,293,0,0,-3.8551314218142663,decision_function
+Logistic Regression,1,478,0,0,-4.97253780371617,decision_function
+Logistic Regression,1,512,1,1,2.651384209253709,decision_function
+Logistic Regression,1,557,0,0,-4.553825789408286,decision_function
+Logistic Regression,1,365,1,1,6.211870238871179,decision_function
+Logistic Regression,1,168,1,1,8.499012108694378,decision_function
+Logistic Regression,1,377,0,0,-2.059877262688529,decision_function
+Logistic Regression,1,88,0,0,-1.9112381782230425,decision_function
+Logistic Regression,1,248,0,0,-2.228289372159107,decision_function
+Logistic Regression,1,167,1,1,2.420097505262334,decision_function
+Logistic Regression,1,232,0,0,-2.4362160103026715,decision_function
+Logistic Regression,1,449,1,1,8.871558569452617,decision_function
+Logistic Regression,1,129,1,1,7.7019844918557325,decision_function
+Logistic Regression,1,544,0,0,-3.2958797465699377,decision_function
+Logistic Regression,1,200,0,0,-2.0080210324845313,decision_function
+Logistic Regression,1,474,0,0,-6.060735797147079,decision_function
+Logistic Regression,1,156,1,1,4.917866838727215,decision_function
+Logistic Regression,1,184,1,1,0.08437568773472803,decision_function
+Logistic Regression,1,445,0,0,-2.0804069952042563,decision_function
+Logistic Regression,1,547,0,0,-6.314651514396221,decision_function
+Logistic Regression,1,55,0,0,-3.869652712839205,decision_function
+Logistic Regression,1,351,1,1,4.288769838184604,decision_function
+Logistic Regression,1,363,0,0,-0.2470139916924744,decision_function
+Logistic Regression,1,230,1,1,4.804767969435134,decision_function
+Logistic Regression,1,192,0,0,-9.448873461743212,decision_function
+Logistic Regression,1,415,0,0,-3.1912028496304674,decision_function
+Logistic Regression,2,170,0,0,-4.812985352359986,decision_function
+Logistic Regression,2,353,1,1,4.103533895229265,decision_function
+Logistic Regression,2,470,0,0,-4.804743092007441,decision_function
+Logistic Regression,2,45,1,1,7.53322034031421,decision_function
+Logistic Regression,2,251,0,0,-4.2698850345910575,decision_function
+Logistic Regression,2,286,0,0,-3.8707899680358517,decision_function
+Logistic Regression,2,299,0,0,-5.945783207032849,decision_function
+Logistic Regression,2,18,1,1,10.889591240012079,decision_function
+Logistic Regression,2,485,0,0,-2.853294965311778,decision_function
+Logistic Regression,2,413,0,1,0.34719128559923984,decision_function
+Logistic Regression,2,51,0,0,-4.503448775263211,decision_function
+Logistic Regression,2,327,0,0,-6.383148661629153,decision_function
+Logistic Regression,2,316,0,0,-7.2874154374743485,decision_function
+Logistic Regression,2,520,0,0,-5.228545043573057,decision_function
+Logistic Regression,2,310,0,0,-4.358728152552857,decision_function
+Logistic Regression,2,201,1,1,3.365595010177735,decision_function
+Logistic Regression,2,228,0,0,-1.4983139414681654,decision_function
+Logistic Regression,2,268,0,0,-3.589210837205389,decision_function
+Logistic Regression,2,517,1,1,5.961301653357491,decision_function
+Logistic Regression,2,102,0,0,-3.3399806875597173,decision_function
+Logistic Regression,2,72,1,1,7.743521897854502,decision_function
+Logistic Regression,2,226,0,0,-6.5188039992616655,decision_function
+Logistic Regression,2,421,0,0,-1.328283087490133,decision_function
+Logistic Regression,2,312,0,0,-5.143343378487273,decision_function
+Logistic Regression,2,331,0,0,-2.3828751455996535,decision_function
+Logistic Regression,2,515,0,0,-3.7987196573597144,decision_function
+Logistic Regression,2,493,0,0,-7.660840333434855,decision_function
+Logistic Regression,2,163,0,0,-3.2632407924424705,decision_function
+Logistic Regression,2,203,1,1,8.06488459152338,decision_function
+Logistic Regression,2,6,1,1,5.530024405951456,decision_function
+Logistic Regression,2,376,0,0,-4.900276043152579,decision_function
+Logistic Regression,2,267,0,0,-2.9222811963331434,decision_function
+Logistic Regression,2,204,0,0,-1.5528874977444096,decision_function
+Logistic Regression,2,96,0,0,-5.066845272552438,decision_function
+Logistic Regression,2,0,1,1,10.851566757070591,decision_function
+Logistic Regression,2,140,0,0,-8.612602319888154,decision_function
+Logistic Regression,2,322,0,0,-3.7093935534177067,decision_function
+Logistic Regression,2,119,1,1,3.5728085975646913,decision_function
+Logistic Regression,2,69,0,0,-4.79450921502161,decision_function
+Logistic Regression,2,431,0,0,-4.363004207688333,decision_function
+Logistic Regression,2,17,1,1,6.792276842090055,decision_function
+Logistic Regression,2,342,0,0,-4.661916259849129,decision_function
+Logistic Regression,2,467,0,0,-5.813833011928577,decision_function
+Logistic Regression,2,254,1,1,7.653597390890433,decision_function
+Logistic Regression,2,145,0,0,-6.024535391225642,decision_function
+Logistic Regression,2,1,1,1,5.341695474169721,decision_function
+Logistic Regression,2,95,1,1,7.776120916841205,decision_function
+Logistic Regression,2,401,0,0,-5.129784304635696,decision_function
+Logistic Regression,2,235,0,0,-2.4457520707856473,decision_function
+Logistic Regression,2,213,1,0,-0.2930597685058114,decision_function
+Logistic Regression,2,313,0,0,-7.335083621417862,decision_function
+Logistic Regression,2,32,1,1,7.620554923529644,decision_function
+Logistic Regression,2,31,1,1,3.036931242551855,decision_function
+Logistic Regression,2,409,0,0,-2.574484012159016,decision_function
+Logistic Regression,2,181,1,1,13.077041218450931,decision_function
+Logistic Regression,2,508,0,0,-1.8829980059248383,decision_function
+Logistic Regression,2,87,1,1,7.752438032361202,decision_function
+Logistic Regression,2,174,0,0,-7.488078317116633,decision_function
+Logistic Regression,2,535,1,1,8.409836838524704,decision_function
+Logistic Regression,2,24,1,1,10.246853830701156,decision_function
+Logistic Regression,2,57,1,1,3.2544620563201043,decision_function
+Logistic Regression,2,146,1,1,0.7319508783993716,decision_function
+Logistic Regression,2,541,0,1,0.5473445637426467,decision_function
+Logistic Regression,2,80,0,0,-2.5460893469488655,decision_function
+Logistic Regression,2,29,1,1,1.797106475539399,decision_function
+Logistic Regression,2,82,1,1,16.089795434931,decision_function
+Logistic Regression,2,530,0,0,-2.55850830450162,decision_function
+Logistic Regression,2,350,0,0,-5.803484227061734,decision_function
+Logistic Regression,2,50,0,0,-4.47744740258172,decision_function
+Logistic Regression,2,35,1,1,5.714212575519009,decision_function
+Logistic Regression,2,453,0,0,-2.682485172988864,decision_function
+Logistic Regression,2,320,0,0,-5.928462715343466,decision_function
+Logistic Regression,2,336,0,0,-6.3548280390229515,decision_function
+Logistic Regression,2,444,1,1,1.9867362513711793,decision_function
+Logistic Regression,2,559,0,0,-2.242048602437222,decision_function
+Logistic Regression,2,379,1,1,3.1781889434267967,decision_function
+Logistic Regression,2,266,0,0,-4.420365160127522,decision_function
+Logistic Regression,2,149,0,0,-4.231273829735425,decision_function
+Logistic Regression,2,9,1,1,5.660483891589354,decision_function
+Logistic Regression,2,161,1,1,4.509114040641567,decision_function
+Logistic Regression,2,509,1,1,4.484681338622356,decision_function
+Logistic Regression,2,56,1,1,8.991238227948712,decision_function
+Logistic Regression,2,395,0,0,-3.890830022756939,decision_function
+Logistic Regression,2,256,1,1,10.407457126646715,decision_function
+Logistic Regression,2,562,1,1,8.129553201838648,decision_function
+Logistic Regression,2,191,0,0,-3.6260271364673162,decision_function
+Logistic Regression,2,136,0,0,-4.219974954915158,decision_function
+Logistic Regression,2,457,0,0,-1.8869138794842624,decision_function
+Logistic Regression,2,427,0,0,-2.894880315618914,decision_function
+Logistic Regression,2,527,0,0,-4.566619843886798,decision_function
+Logistic Regression,2,37,0,0,-5.718150291248508,decision_function
+Logistic Regression,3,84,0,0,-5.543948815625909,decision_function
+Logistic Regression,3,315,0,0,-9.519342738409007,decision_function
+Logistic Regression,3,526,0,0,-1.302040151474833,decision_function
+Logistic Regression,3,504,0,0,-8.308672044021748,decision_function
+Logistic Regression,3,236,1,1,27.66330110133973,decision_function
+Logistic Regression,3,3,1,1,6.94769708584493,decision_function
+Logistic Regression,3,110,0,0,-7.371112837585848,decision_function
+Logistic Regression,3,330,1,1,2.7865197225411595,decision_function
+Logistic Regression,3,425,0,0,-8.936739770277768,decision_function
+Logistic Regression,3,176,0,0,-10.19135440643872,decision_function
+Logistic Regression,3,326,0,0,-7.147240368211791,decision_function
+Logistic Regression,3,113,0,0,-9.234852944410315,decision_function
+Logistic Regression,3,16,1,1,5.776178421905929,decision_function
+Logistic Regression,3,105,1,1,2.994510483873023,decision_function
+Logistic Regression,3,328,1,1,6.07592342787365,decision_function
+Logistic Regression,3,404,0,0,-7.146388543307112,decision_function
+Logistic Regression,3,450,0,0,-8.132181442802253,decision_function
+Logistic Regression,3,252,1,1,15.28732876333443,decision_function
+Logistic Regression,3,289,0,0,-7.366468523162974,decision_function
+Logistic Regression,3,417,1,1,18.861210289488344,decision_function
+Logistic Regression,3,244,1,1,7.389932660257993,decision_function
+Logistic Regression,3,257,1,1,6.414716839523656,decision_function
+Logistic Regression,3,288,0,0,-7.059080443818592,decision_function
+Logistic Regression,3,369,1,1,20.809202224899245,decision_function
+Logistic Regression,3,482,0,0,-4.5646340789209985,decision_function
+Logistic Regression,3,489,1,1,1.4321730165316793,decision_function
+Logistic Regression,3,186,1,1,5.058141380746951,decision_function
+Logistic Regression,3,241,0,0,-8.882561295928076,decision_function
+Logistic Regression,3,243,0,0,-3.431341838097537,decision_function
+Logistic Regression,3,258,1,1,17.143456205987935,decision_function
+Logistic Regression,3,391,0,0,-9.454349991480225,decision_function
+Logistic Regression,3,343,1,1,12.529904055275974,decision_function
+Logistic Regression,3,79,0,0,-4.987746221662684,decision_function
+Logistic Regression,3,279,0,0,-4.755005956728111,decision_function
+Logistic Regression,3,195,0,0,-6.26518878259419,decision_function
+Logistic Regression,3,107,0,0,-5.499048105276014,decision_function
+Logistic Regression,3,352,1,1,28.17419826169038,decision_function
+Logistic Regression,3,172,1,1,4.165468157668737,decision_function
+Logistic Regression,3,13,1,1,0.7505601727900977,decision_function
+Logistic Regression,3,61,0,0,-8.38517061142068,decision_function
+Logistic Regression,3,434,0,0,-4.137612802602696,decision_function
+Logistic Regression,3,484,0,0,-3.504425473810349,decision_function
+Logistic Regression,3,272,1,1,20.28277896492491,decision_function
+Logistic Regression,3,41,1,1,0.2873913853816213,decision_function
+Logistic Regression,3,240,0,0,-4.188052981117157,decision_function
+Logistic Regression,3,217,0,0,-9.373367890663394,decision_function
+Logistic Regression,3,271,0,0,-8.277801177270673,decision_function
+Logistic Regression,3,519,0,0,-3.936158480694689,decision_function
+Logistic Regression,3,89,0,0,-0.709822780649213,decision_function
+Logistic Regression,3,300,1,1,18.89492201279059,decision_function
+Logistic Regression,3,66,0,0,-7.047963798697094,decision_function
+Logistic Regression,3,397,0,0,-6.7883486983663595,decision_function
+Logistic Regression,3,332,0,0,-7.275320732352692,decision_function
+Logistic Regression,3,19,0,0,-2.9326812052765354,decision_function
+Logistic Regression,3,465,0,0,-3.4577927011302267,decision_function
+Logistic Regression,3,126,1,1,2.634529104214832,decision_function
+Logistic Regression,3,492,1,1,8.697213755679453,decision_function
+Logistic Regression,3,58,0,0,-6.968898781814217,decision_function
+Logistic Regression,3,25,1,1,15.016670889601992,decision_function
+Logistic Regression,3,155,0,0,-5.230776175833107,decision_function
+Logistic Regression,3,435,1,1,2.812456648274862,decision_function
+Logistic Regression,3,15,1,1,7.183633090824662,decision_function
+Logistic Regression,3,536,1,0,-0.8211071155626145,decision_function
+Logistic Regression,3,185,0,0,-6.9982478363616085,decision_function
+Logistic Regression,3,273,0,0,-9.013898031106617,decision_function
+Logistic Regression,3,261,1,1,2.0552824194801538,decision_function
+Logistic Regression,3,103,0,0,-6.679601852129799,decision_function
+Logistic Regression,3,101,0,0,-13.09118540137528,decision_function
+Logistic Regression,3,454,0,0,-4.998261731049774,decision_function
+Logistic Regression,3,152,0,0,-6.800163997188465,decision_function
+Logistic Regression,3,287,0,0,-9.777865199569016,decision_function
+Logistic Regression,3,225,0,0,-0.6163352963712923,decision_function
+Logistic Regression,3,491,0,0,-0.8971555115684333,decision_function
+Logistic Regression,3,78,1,1,19.511994942032576,decision_function
+Logistic Regression,3,546,0,0,-9.682484202113727,decision_function
+Logistic Regression,3,142,0,0,-7.160188418116224,decision_function
+Logistic Regression,3,538,0,0,-7.512484497645665,decision_function
+Logistic Regression,3,567,1,1,20.413180554244033,decision_function
+Logistic Regression,3,354,0,0,-9.380044287879224,decision_function
+Logistic Regression,3,8,1,1,4.851591057784846,decision_function
+Logistic Regression,3,38,1,1,2.520104533722338,decision_function
+Logistic Regression,3,446,1,1,11.378219327860407,decision_function
+Logistic Regression,3,539,0,0,-8.800829398850352,decision_function
+Logistic Regression,3,422,0,0,-5.594527731758507,decision_function
+Logistic Regression,3,513,0,0,-2.379779230049213,decision_function
+Logistic Regression,3,153,0,0,-8.744942446980174,decision_function
+Logistic Regression,3,93,0,0,-3.9085589797026974,decision_function
+Logistic Regression,3,59,0,0,-10.704549642852221,decision_function
+Logistic Regression,3,229,1,1,2.33304380367575,decision_function
+Logistic Regression,3,324,0,0,-6.719155875594144,decision_function
+Logistic Regression,3,476,0,0,-1.2849954094497629,decision_function
+Logistic Regression,4,27,1,1,9.734423119075377,decision_function
+Logistic Regression,4,180,1,1,31.1121536969521,decision_function
+Logistic Regression,4,292,0,0,-5.420884965338479,decision_function
+Logistic Regression,4,52,0,0,-8.013456049612245,decision_function
+Logistic Regression,4,43,1,1,3.9466042454622676,decision_function
+Logistic Regression,4,566,1,1,4.844929158289059,decision_function
+Logistic Regression,4,253,1,1,6.388829051286277,decision_function
+Logistic Regression,4,173,0,0,-14.376727775470167,decision_function
+Logistic Regression,4,306,0,0,-9.952258627298962,decision_function
+Logistic Regression,4,263,1,1,0.07385472447830449,decision_function
+Logistic Regression,4,160,0,0,-3.6036618126149143,decision_function
+Logistic Regression,4,339,1,1,28.01527687258425,decision_function
+Logistic Regression,4,150,0,0,-2.73482501447793,decision_function
+Logistic Regression,4,378,0,0,-7.199692130700194,decision_function
+Logistic Regression,4,211,0,0,-7.726999360053995,decision_function
+Logistic Regression,4,532,0,0,-5.444144468956081,decision_function
+Logistic Regression,4,551,0,0,-8.463624070564842,decision_function
+Logistic Regression,4,26,1,1,9.277604647983537,decision_function
+Logistic Regression,4,565,1,1,15.587748936394272,decision_function
+Logistic Regression,4,104,0,0,-10.052293890349286,decision_function
+Logistic Regression,4,486,0,0,-3.763449961060422,decision_function
+Logistic Regression,4,443,0,0,-12.90098015149398,decision_function
+Logistic Regression,4,439,0,0,-8.1793747194565,decision_function
+Logistic Regression,4,558,0,0,-4.913298283108784,decision_function
+Logistic Regression,4,227,0,0,-3.920149190570077,decision_function
+Logistic Regression,4,305,0,0,-7.349031947458832,decision_function
+Logistic Regression,4,182,1,1,6.616639152625874,decision_function
+Logistic Regression,4,121,1,1,10.225930698500074,decision_function
+Logistic Regression,4,501,1,1,4.879479234595682,decision_function
+Logistic Regression,4,297,1,0,-6.378564249829083,decision_function
+Logistic Regression,4,437,0,0,-4.552762601867549,decision_function
+Logistic Regression,4,124,0,0,-9.26549274091001,decision_function
+Logistic Regression,4,164,1,1,19.291107364929196,decision_function
+Logistic Regression,4,65,1,1,6.948595058840329,decision_function
+Logistic Regression,4,166,0,0,-13.516628296977933,decision_function
+Logistic Regression,4,389,1,1,9.455390590951614,decision_function
+Logistic Regression,4,298,0,0,-5.391899604265657,decision_function
+Logistic Regression,4,132,1,1,7.142464475079849,decision_function
+Logistic Regression,4,494,0,0,-6.2839307682286725,decision_function
+Logistic Regression,4,259,1,1,15.776511579340845,decision_function
+Logistic Regression,4,357,0,0,-6.759008630065196,decision_function
+Logistic Regression,4,157,0,0,-1.3516132944125598,decision_function
+Logistic Regression,4,561,0,0,-10.96523478906971,decision_function
+Logistic Regression,4,134,1,1,12.303659356141052,decision_function
+Logistic Regression,4,223,1,1,7.28991158140575,decision_function
+Logistic Regression,4,477,0,0,-8.017807127027021,decision_function
+Logistic Regression,4,175,0,0,-16.043620589128704,decision_function
+Logistic Regression,4,543,0,0,-1.9290217586056493,decision_function
+Logistic Regression,4,307,0,0,-15.037916295308655,decision_function
+Logistic Regression,4,368,1,1,24.58181904908548,decision_function
+Logistic Regression,4,249,0,0,-7.114274739205617,decision_function
+Logistic Regression,4,151,0,0,-10.505683957764065,decision_function
+Logistic Regression,4,356,0,0,-4.198377409135088,decision_function
+Logistic Regression,4,472,0,0,-4.314822947810166,decision_function
+Logistic Regression,4,521,1,1,24.83207690367993,decision_function
+Logistic Regression,4,518,0,0,-3.286231367638585,decision_function
+Logistic Regression,4,303,0,0,-10.207889925541817,decision_function
+Logistic Regression,4,91,1,1,1.7211563922567996,decision_function
+Logistic Regression,4,220,0,0,-8.570610483049736,decision_function
+Logistic Regression,4,523,0,0,-2.8727444410688343,decision_function
+Logistic Regression,4,516,1,1,10.808294995889169,decision_function
+Logistic Regression,4,301,0,0,-7.828889312819402,decision_function
+Logistic Regression,4,537,0,0,-2.1770063522421172,decision_function
+Logistic Regression,4,525,0,0,-11.603552174735032,decision_function
+Logistic Regression,4,405,0,0,-6.812746182167767,decision_function
+Logistic Regression,4,202,1,1,23.62742547075455,decision_function
+Logistic Regression,4,497,0,0,-5.256274153490109,decision_function
+Logistic Regression,4,54,1,1,3.7945536847751913,decision_function
+Logistic Regression,4,165,0,0,-5.325121535436293,decision_function
+Logistic Regression,4,133,0,0,-2.0231023333814546,decision_function
+Logistic Regression,4,360,0,0,-9.6989219919067,decision_function
+Logistic Regression,4,414,1,1,4.010116963781154,decision_function
+Logistic Regression,4,419,0,0,-6.744863827549418,decision_function
+Logistic Regression,4,545,0,0,-3.513114197146941,decision_function
+Logistic Regression,4,274,1,1,6.297300225733294,decision_function
+Logistic Regression,4,374,0,0,-6.595715608891111,decision_function
+Logistic Regression,4,199,1,1,8.63851956791231,decision_function
+Logistic Regression,4,276,0,0,-11.437348372823875,decision_function
+Logistic Regression,4,337,1,1,14.899992178301577,decision_function
+Logistic Regression,4,148,0,0,-2.2401677122199524,decision_function
+Logistic Regression,4,197,1,1,0.370131625711378,decision_function
+Logistic Regression,4,432,1,1,12.987658714362277,decision_function
+Logistic Regression,4,81,0,0,-0.8716930627511459,decision_function
+Logistic Regression,4,21,0,0,-12.202198612989434,decision_function
+Logistic Regression,4,63,0,0,-15.131850797286791,decision_function
+Logistic Regression,4,159,0,0,-11.547588471275436,decision_function
+Logistic Regression,4,392,1,1,12.342686535489323,decision_function
+Logistic Regression,4,112,0,0,-6.771977303260617,decision_function
+Logistic Regression,4,549,0,0,-4.999777237964002,decision_function
+Logistic Regression,4,92,0,0,-5.395403923679762,decision_function
+Logistic Regression,4,335,1,1,12.960479147583888,decision_function
+Logistic Regression,5,10,1,1,1.2199165698345653,decision_function
+Logistic Regression,5,36,1,1,1.8409435517835357,decision_function
+Logistic Regression,5,171,1,1,0.6959774205682672,decision_function
+Logistic Regression,5,237,1,1,5.606666158668379,decision_function
+Logistic Regression,5,461,1,1,30.448494490030043,decision_function
+Logistic Regression,5,488,0,0,-3.1491607733760327,decision_function
+Logistic Regression,5,390,0,0,-6.956645930755725,decision_function
+Logistic Regression,5,311,0,0,-3.64586032913083,decision_function
+Logistic Regression,5,473,0,0,-3.2877839495371797,decision_function
+Logistic Regression,5,466,0,0,-1.2366248003727969,decision_function
+Logistic Regression,5,28,1,1,7.394451913227114,decision_function
+Logistic Regression,5,46,0,0,-7.913321335164002,decision_function
+Logistic Regression,5,384,0,0,-4.502689614662317,decision_function
+Logistic Regression,5,552,0,0,-1.9873922176760568,decision_function
+Logistic Regression,5,97,0,0,-6.616120790339191,decision_function
+Logistic Regression,5,122,1,1,16.246784000869493,decision_function
+Logistic Regression,5,555,0,0,-3.3300745227227697,decision_function
+Logistic Regression,5,2,1,1,9.029955182148793,decision_function
+Logistic Regression,5,540,0,0,-5.887658658730917,decision_function
+Logistic Regression,5,44,1,1,0.8880759538873388,decision_function
+Logistic Regression,5,359,0,0,-4.732440955482543,decision_function
+Logistic Regression,5,53,1,1,4.860200346576831,decision_function
+Logistic Regression,5,42,1,1,10.511704760825765,decision_function
+Logistic Regression,5,358,0,0,-7.062061785837602,decision_function
+Logistic Regression,5,143,0,0,-2.9711576942109934,decision_function
+Logistic Regression,5,242,0,0,-2.4634604142964465,decision_function
+Logistic Regression,5,85,1,1,6.629693771428409,decision_function
+Logistic Regression,5,127,1,1,4.18432874385453,decision_function
+Logistic Regression,5,398,0,0,-6.524935022052374,decision_function
+Logistic Regression,5,106,0,0,-1.633557136753014,decision_function
+Logistic Regression,5,367,0,0,-2.8779584492736365,decision_function
+Logistic Regression,5,48,0,0,-3.573678627165018,decision_function
+Logistic Regression,5,30,1,1,10.49873002424903,decision_function
+Logistic Regression,5,278,0,0,-3.8597562283092763,decision_function
+Logistic Regression,5,247,0,0,-2.875076191993256,decision_function
+Logistic Regression,5,338,0,0,-4.957978397106969,decision_function
+Logistic Regression,5,117,1,1,4.405246203159579,decision_function
+Logistic Regression,5,400,1,1,8.248632478190807,decision_function
+Logistic Regression,5,531,0,0,-2.4703548805700457,decision_function
+Logistic Regression,5,498,1,1,5.319316486408922,decision_function
+Logistic Regression,5,319,0,0,-6.655716281295408,decision_function
+Logistic Regression,5,399,0,0,-4.320395588883028,decision_function
+Logistic Regression,5,408,1,1,4.6769703955748305,decision_function
+Logistic Regression,5,469,0,0,-1.0439052628384644,decision_function
+Logistic Regression,5,441,1,1,4.848114817474107,decision_function
+Logistic Regression,5,380,0,0,-2.969674015400553,decision_function
+Logistic Regression,5,206,0,0,-5.652917606624554,decision_function
+Logistic Regression,5,490,0,0,-2.854735548791501,decision_function
+Logistic Regression,5,260,1,1,9.037469160846472,decision_function
+Logistic Regression,5,416,0,0,-4.126057611165474,decision_function
+Logistic Regression,5,290,0,0,-4.143904980712772,decision_function
+Logistic Regression,5,302,1,1,10.42705641490103,decision_function
+Logistic Regression,5,194,1,1,1.781525078904729,decision_function
+Logistic Regression,5,108,1,1,18.056838654774655,decision_function
+Logistic Regression,5,507,0,0,-5.026875234704111,decision_function
+Logistic Regression,5,499,1,1,8.90374461348132,decision_function
+Logistic Regression,5,403,0,0,-3.992560490352081,decision_function
+Logistic Regression,5,475,0,0,-3.632534104112194,decision_function
+Logistic Regression,5,295,0,0,-5.247141230644981,decision_function
+Logistic Regression,5,239,1,1,8.678251501869333,decision_function
+Logistic Regression,5,323,1,1,12.810265519048144,decision_function
+Logistic Regression,5,137,0,0,-5.233421817876969,decision_function
+Logistic Regression,5,77,1,1,6.9234344185633585,decision_function
+Logistic Regression,5,370,1,1,6.439525538445986,decision_function
+Logistic Regression,5,462,0,0,-2.147094854289592,decision_function
+Logistic Regression,5,394,0,0,-2.961650257696075,decision_function
+Logistic Regression,5,341,0,0,-5.515399025621261,decision_function
+Logistic Regression,5,135,1,0,-1.4595114774405713,decision_function
+Logistic Regression,5,68,0,0,-1.3853748789524256,decision_function
+Logistic Regression,5,265,1,1,16.840409905174287,decision_function
+Logistic Regression,5,412,0,0,-7.306362431307862,decision_function
+Logistic Regression,5,238,0,1,0.05970155612684447,decision_function
+Logistic Regression,5,62,1,1,4.364500281478186,decision_function
+Logistic Regression,5,344,0,0,-4.039213370717575,decision_function
+Logistic Regression,5,334,0,0,-4.875324395592045,decision_function
+Logistic Regression,5,284,0,0,-4.610304200433775,decision_function
+Logistic Regression,5,131,1,1,3.3896727937227515,decision_function
+Logistic Regression,5,406,0,0,-1.476795780662986,decision_function
+Logistic Regression,5,500,0,0,-1.9377858539045845,decision_function
+Logistic Regression,5,366,1,1,10.264763798368971,decision_function
+Logistic Regression,5,178,0,0,-5.450195470907121,decision_function
+Logistic Regression,5,233,1,1,8.281430908287822,decision_function
+Logistic Regression,5,480,0,0,-4.363998738838838,decision_function
+Logistic Regression,5,495,0,0,-1.3351156080793123,decision_function
+Logistic Regression,5,270,0,0,-5.934478608021977,decision_function
+Logistic Regression,5,109,0,0,-2.496128740445587,decision_function
+Logistic Regression,5,189,0,0,-5.7178952646563435,decision_function
+Logistic Regression,5,291,0,0,-0.49924461655516905,decision_function
+Logistic Regression,5,49,0,0,-1.1236281457140058,decision_function
+Logistic Regression,5,333,0,0,-6.5402375286773875,decision_function
+Logistic Regression,5,458,0,0,-2.7257827547850884,decision_function
+CatBoost,1,407,0,0,0.007945798280476216,malignant_probability
+CatBoost,1,430,1,1,0.9895137986888138,malignant_probability
+CatBoost,1,212,1,1,0.9757388540062659,malignant_probability
+CatBoost,1,90,0,0,0.02480540834072558,malignant_probability
+CatBoost,1,67,0,0,0.0019323937859717453,malignant_probability
+CatBoost,1,262,1,1,0.9969274297006754,malignant_probability
+CatBoost,1,209,0,0,0.0338709464529182,malignant_probability
+CatBoost,1,373,1,1,0.9904669075405258,malignant_probability
+CatBoost,1,361,0,0,0.004272995675947691,malignant_probability
+CatBoost,1,372,1,1,0.9715651167405293,malignant_probability
+CatBoost,1,76,0,0,0.008809734117655411,malignant_probability
+CatBoost,1,317,1,1,0.9942117681343418,malignant_probability
+CatBoost,1,514,1,0,0.4812791882595597,malignant_probability
+CatBoost,1,264,1,1,0.9974535408771978,malignant_probability
+CatBoost,1,138,1,1,0.9808181723828029,malignant_probability
+CatBoost,1,215,1,1,0.7988564414064239,malignant_probability
+CatBoost,1,436,0,0,0.0017733739229302448,malignant_probability
+CatBoost,1,524,0,0,0.0015236766821374978,malignant_probability
+CatBoost,1,246,0,0,0.006523110400139276,malignant_probability
+CatBoost,1,224,0,0,0.0024160228528635986,malignant_probability
+CatBoost,1,231,0,0,0.021296477369895095,malignant_probability
+CatBoost,1,114,0,0,0.00229807715540183,malignant_probability
+CatBoost,1,304,0,0,0.0013341012618495632,malignant_probability
+CatBoost,1,423,0,0,0.014608088442070481,malignant_probability
+CatBoost,1,283,1,1,0.9704376211993639,malignant_probability
+CatBoost,1,550,0,0,0.0023088867824898017,malignant_probability
+CatBoost,1,158,0,0,0.0014286634407249723,malignant_probability
+CatBoost,1,340,0,0,0.017143591727626254,malignant_probability
+CatBoost,1,382,0,0,0.007445991828599428,malignant_probability
+CatBoost,1,281,0,0,0.009862066078740898,malignant_probability
+CatBoost,1,364,0,0,0.001478340033808887,malignant_probability
+CatBoost,1,187,0,0,0.0021899370533069572,malignant_probability
+CatBoost,1,210,1,1,0.9965860114601056,malignant_probability
+CatBoost,1,542,0,0,0.09246315073240674,malignant_probability
+CatBoost,1,424,0,0,0.03573558093661388,malignant_probability
+CatBoost,1,460,1,1,0.9974977838688333,malignant_probability
+CatBoost,1,510,0,0,0.0019928166713037575,malignant_probability
+CatBoost,1,47,1,1,0.9465267944546846,malignant_probability
+CatBoost,1,481,0,0,0.011984046940180728,malignant_probability
+CatBoost,1,214,1,1,0.9915716245844964,malignant_probability
+CatBoost,1,355,0,0,0.001974892670293686,malignant_probability
+CatBoost,1,12,1,1,0.9965501398758888,malignant_probability
+CatBoost,1,426,0,0,0.0028318875890355486,malignant_probability
+CatBoost,1,564,1,1,0.9980142030379884,malignant_probability
+CatBoost,1,388,0,0,0.002193674447325583,malignant_probability
+CatBoost,1,471,0,0,0.12667903962441493,malignant_probability
+CatBoost,1,23,1,1,0.996906496155378,malignant_probability
+CatBoost,1,442,0,0,0.0014736981819413136,malignant_probability
+CatBoost,1,386,0,0,0.002015000700161505,malignant_probability
+CatBoost,1,11,1,1,0.9977761937609546,malignant_probability
+CatBoost,1,463,0,0,0.001784557133046606,malignant_probability
+CatBoost,1,234,0,0,0.0013456622443026377,malignant_probability
+CatBoost,1,285,0,0,0.001658637732168368,malignant_probability
+CatBoost,1,141,1,1,0.983082277490864,malignant_probability
+CatBoost,1,115,0,0,0.004315084662248228,malignant_probability
+CatBoost,1,33,1,1,0.9984134377219782,malignant_probability
+CatBoost,1,452,0,0,0.010739591299224966,malignant_probability
+CatBoost,1,147,0,0,0.02621723912616068,malignant_probability
+CatBoost,1,402,0,0,0.0020881000928689043,malignant_probability
+CatBoost,1,193,1,1,0.5779523661896555,malignant_probability
+CatBoost,1,255,1,0,0.07400085004113861,malignant_probability
+CatBoost,1,496,0,0,0.014521065664105224,malignant_probability
+CatBoost,1,396,0,0,0.2425216260106275,malignant_probability
+CatBoost,1,144,0,0,0.0011780801583035044,malignant_probability
+CatBoost,1,40,1,0,0.024629751597223547,malignant_probability
+CatBoost,1,293,0,0,0.0022903389455141638,malignant_probability
+CatBoost,1,478,0,0,0.0021194396176595076,malignant_probability
+CatBoost,1,512,1,1,0.9812202456146246,malignant_probability
+CatBoost,1,557,0,0,0.015183926523283167,malignant_probability
+CatBoost,1,365,1,1,0.9968028726982053,malignant_probability
+CatBoost,1,168,1,1,0.9975924116925405,malignant_probability
+CatBoost,1,377,0,0,0.0375513033596814,malignant_probability
+CatBoost,1,88,0,0,0.009269425957553546,malignant_probability
+CatBoost,1,248,0,0,0.035296240793094985,malignant_probability
+CatBoost,1,167,1,1,0.9925239189410847,malignant_probability
+CatBoost,1,232,0,0,0.020809661105937353,malignant_probability
+CatBoost,1,449,1,1,0.9959203502758708,malignant_probability
+CatBoost,1,129,1,1,0.9981752501999892,malignant_probability
+CatBoost,1,544,0,0,0.0026137576105399168,malignant_probability
+CatBoost,1,200,0,0,0.007733381895810239,malignant_probability
+CatBoost,1,474,0,0,0.0029814699493002058,malignant_probability
+CatBoost,1,156,1,1,0.9948088886381231,malignant_probability
+CatBoost,1,184,1,1,0.6032150836050059,malignant_probability
+CatBoost,1,445,0,0,0.008811013433269777,malignant_probability
+CatBoost,1,547,0,0,0.0012651045569101122,malignant_probability
+CatBoost,1,55,0,0,0.0017987098035684265,malignant_probability
+CatBoost,1,351,1,1,0.9939414970471357,malignant_probability
+CatBoost,1,363,0,1,0.5275168939957815,malignant_probability
+CatBoost,1,230,1,1,0.9905266961751127,malignant_probability
+CatBoost,1,192,0,0,0.006140938011816199,malignant_probability
+CatBoost,1,415,0,0,0.0033615546572413816,malignant_probability
+CatBoost,2,170,0,0,0.0002065877878411566,malignant_probability
+CatBoost,2,353,1,1,0.9999536400608551,malignant_probability
+CatBoost,2,470,0,0,0.00010267194506187199,malignant_probability
+CatBoost,2,45,1,1,0.9995992668168016,malignant_probability
+CatBoost,2,251,0,0,0.0015113704436881487,malignant_probability
+CatBoost,2,286,0,0,0.00021107450266258918,malignant_probability
+CatBoost,2,299,0,0,0.00031234596399076856,malignant_probability
+CatBoost,2,18,1,1,0.9999764127682519,malignant_probability
+CatBoost,2,485,0,0,0.0029339177010270427,malignant_probability
+CatBoost,2,413,0,0,0.13252481329868915,malignant_probability
+CatBoost,2,51,0,0,8.109964394884567e-05,malignant_probability
+CatBoost,2,327,0,0,0.00015507253972229346,malignant_probability
+CatBoost,2,316,0,0,0.00010682085514238866,malignant_probability
+CatBoost,2,520,0,0,0.0002555679874406541,malignant_probability
+CatBoost,2,310,0,0,0.0001716908359404063,malignant_probability
+CatBoost,2,201,1,1,0.9992451285797054,malignant_probability
+CatBoost,2,228,0,0,0.016936054734973748,malignant_probability
+CatBoost,2,268,0,0,7.796449486754228e-05,malignant_probability
+CatBoost,2,517,1,1,0.9996988848687283,malignant_probability
+CatBoost,2,102,0,0,0.0006340796069755908,malignant_probability
+CatBoost,2,72,1,1,0.9999878923229022,malignant_probability
+CatBoost,2,226,0,0,5.664191127799656e-05,malignant_probability
+CatBoost,2,421,0,0,0.4750768978973658,malignant_probability
+CatBoost,2,312,0,0,3.171906772841374e-05,malignant_probability
+CatBoost,2,331,0,0,0.0006341353686370503,malignant_probability
+CatBoost,2,515,0,0,0.0001926953851079912,malignant_probability
+CatBoost,2,493,0,0,0.00020208912515384006,malignant_probability
+CatBoost,2,163,0,0,0.0004269627403484961,malignant_probability
+CatBoost,2,203,1,1,0.9998521754475156,malignant_probability
+CatBoost,2,6,1,1,0.9999106668616983,malignant_probability
+CatBoost,2,376,0,0,0.0018146665483219546,malignant_probability
+CatBoost,2,267,0,0,0.000306928810467499,malignant_probability
+CatBoost,2,204,0,0,0.003063826547905012,malignant_probability
+CatBoost,2,96,0,0,0.00031694020558912617,malignant_probability
+CatBoost,2,0,1,1,0.9993820179266433,malignant_probability
+CatBoost,2,140,0,0,7.734536147188274e-05,malignant_probability
+CatBoost,2,322,0,0,0.00010044865137513943,malignant_probability
+CatBoost,2,119,1,1,0.9897319136661243,malignant_probability
+CatBoost,2,69,0,0,0.0003236332467261889,malignant_probability
+CatBoost,2,431,0,0,5.7907099656591234e-05,malignant_probability
+CatBoost,2,17,1,1,0.9999720116091434,malignant_probability
+CatBoost,2,342,0,0,0.00011513144680485058,malignant_probability
+CatBoost,2,467,0,0,0.00010565026430642128,malignant_probability
+CatBoost,2,254,1,1,0.9997840600990332,malignant_probability
+CatBoost,2,145,0,0,0.00013112943290842995,malignant_probability
+CatBoost,2,1,1,1,0.9951091572764791,malignant_probability
+CatBoost,2,95,1,1,0.9999808882434378,malignant_probability
+CatBoost,2,401,0,0,0.00015002546998304025,malignant_probability
+CatBoost,2,235,0,0,0.0017138610978005985,malignant_probability
+CatBoost,2,213,1,1,0.9982599349709381,malignant_probability
+CatBoost,2,313,0,0,4.6215604516335905e-05,malignant_probability
+CatBoost,2,32,1,1,0.9999879251107906,malignant_probability
+CatBoost,2,31,1,1,0.9991000708037885,malignant_probability
+CatBoost,2,409,0,0,0.00021338292608469035,malignant_probability
+CatBoost,2,181,1,1,0.9999902794832894,malignant_probability
+CatBoost,2,508,0,0,0.010510435354223885,malignant_probability
+CatBoost,2,87,1,1,0.9998826463834964,malignant_probability
+CatBoost,2,174,0,0,0.00028437688399511667,malignant_probability
+CatBoost,2,535,1,1,0.9999703217543211,malignant_probability
+CatBoost,2,24,1,1,0.9999612012012306,malignant_probability
+CatBoost,2,57,1,1,0.9999363485613313,malignant_probability
+CatBoost,2,146,1,0,0.08546189165666498,malignant_probability
+CatBoost,2,541,0,1,0.8443440117332035,malignant_probability
+CatBoost,2,80,0,0,0.0003755751343062648,malignant_probability
+CatBoost,2,29,1,1,0.9927594104683132,malignant_probability
+CatBoost,2,82,1,1,0.9999865456478135,malignant_probability
+CatBoost,2,530,0,0,0.001828599113666796,malignant_probability
+CatBoost,2,350,0,0,0.00017564357110638222,malignant_probability
+CatBoost,2,50,0,0,0.0011807280738848774,malignant_probability
+CatBoost,2,35,1,1,0.999987109047058,malignant_probability
+CatBoost,2,453,0,0,0.000735821827970723,malignant_probability
+CatBoost,2,320,0,0,2.5051898722657036e-05,malignant_probability
+CatBoost,2,336,0,0,3.0673887889463276e-05,malignant_probability
+CatBoost,2,444,1,1,0.9827713063485739,malignant_probability
+CatBoost,2,559,0,0,0.0069683478931073855,malignant_probability
+CatBoost,2,379,1,1,0.9292305678685983,malignant_probability
+CatBoost,2,266,0,0,0.0003105425144037273,malignant_probability
+CatBoost,2,149,0,0,0.0004118253577693266,malignant_probability
+CatBoost,2,9,1,1,0.992131255169554,malignant_probability
+CatBoost,2,161,1,1,0.996167857296063,malignant_probability
+CatBoost,2,509,1,1,0.9996868843816499,malignant_probability
+CatBoost,2,56,1,1,0.9999606303329622,malignant_probability
+CatBoost,2,395,0,0,0.00020727671001488082,malignant_probability
+CatBoost,2,256,1,1,0.9999812376092716,malignant_probability
+CatBoost,2,562,1,1,0.9999274208359136,malignant_probability
+CatBoost,2,191,0,0,0.01821775251727479,malignant_probability
+CatBoost,2,136,0,0,0.004029424063297462,malignant_probability
+CatBoost,2,457,0,0,0.002896076311749226,malignant_probability
+CatBoost,2,427,0,0,0.0013053998832813895,malignant_probability
+CatBoost,2,527,0,0,0.0003451484651431514,malignant_probability
+CatBoost,2,37,0,0,0.0005626607959762069,malignant_probability
+CatBoost,3,84,0,0,0.000545711015980887,malignant_probability
+CatBoost,3,315,0,0,0.000285788776678194,malignant_probability
+CatBoost,3,526,0,0,0.02057759607122552,malignant_probability
+CatBoost,3,504,0,0,0.0013727650124321982,malignant_probability
+CatBoost,3,236,1,1,0.9999785159852768,malignant_probability
+CatBoost,3,3,1,1,0.9849381889799167,malignant_probability
+CatBoost,3,110,0,0,4.853155424900228e-05,malignant_probability
+CatBoost,3,330,1,1,0.9817246833340644,malignant_probability
+CatBoost,3,425,0,0,0.0003578846727341949,malignant_probability
+CatBoost,3,176,0,0,0.00019075972021790144,malignant_probability
+CatBoost,3,326,0,0,0.00015471796038125484,malignant_probability
+CatBoost,3,113,0,0,3.106213737734099e-05,malignant_probability
+CatBoost,3,16,1,1,0.999799424815567,malignant_probability
+CatBoost,3,105,1,1,0.7963308698818685,malignant_probability
+CatBoost,3,328,1,1,0.9999464892969626,malignant_probability
+CatBoost,3,404,0,0,0.0001475743180881352,malignant_probability
+CatBoost,3,450,0,0,0.00039530336295890914,malignant_probability
+CatBoost,3,252,1,1,0.9998017003977628,malignant_probability
+CatBoost,3,289,0,0,0.00018200903405809937,malignant_probability
+CatBoost,3,417,1,1,0.999918165771227,malignant_probability
+CatBoost,3,244,1,1,0.9999132615296359,malignant_probability
+CatBoost,3,257,1,1,0.998586660457609,malignant_probability
+CatBoost,3,288,0,0,0.0003079534097513696,malignant_probability
+CatBoost,3,369,1,1,0.9999063009718158,malignant_probability
+CatBoost,3,482,0,0,0.00010683056142086386,malignant_probability
+CatBoost,3,489,1,1,0.6126996899277131,malignant_probability
+CatBoost,3,186,1,1,0.9980420655358914,malignant_probability
+CatBoost,3,241,0,0,0.0002449254753335008,malignant_probability
+CatBoost,3,243,0,0,0.0007439243769695171,malignant_probability
+CatBoost,3,258,1,1,0.9999089615039738,malignant_probability
+CatBoost,3,391,0,0,4.8781716311316854e-05,malignant_probability
+CatBoost,3,343,1,1,0.9999281916073993,malignant_probability
+CatBoost,3,79,0,0,5.3845976160208517e-05,malignant_probability
+CatBoost,3,279,0,0,3.838483457464476e-05,malignant_probability
+CatBoost,3,195,0,0,0.00010045842891858424,malignant_probability
+CatBoost,3,107,0,0,0.0015278389879589446,malignant_probability
+CatBoost,3,352,1,1,0.9999208262213442,malignant_probability
+CatBoost,3,172,1,1,0.9912116835410649,malignant_probability
+CatBoost,3,13,1,1,0.9666725791800218,malignant_probability
+CatBoost,3,61,0,0,0.00019590836437385255,malignant_probability
+CatBoost,3,434,0,0,0.00045118647565807604,malignant_probability
+CatBoost,3,484,0,0,0.1378119545156289,malignant_probability
+CatBoost,3,272,1,1,0.9999534361778447,malignant_probability
+CatBoost,3,41,1,0,0.11111302465546402,malignant_probability
+CatBoost,3,240,0,0,6.486178860009113e-05,malignant_probability
+CatBoost,3,217,0,0,0.00017314434971535045,malignant_probability
+CatBoost,3,271,0,0,3.134886664327371e-05,malignant_probability
+CatBoost,3,519,0,0,0.0005077073433344176,malignant_probability
+CatBoost,3,89,0,0,0.21203621079872412,malignant_probability
+CatBoost,3,300,1,1,0.9999630510450146,malignant_probability
+CatBoost,3,66,0,0,0.00027636663540315094,malignant_probability
+CatBoost,3,397,0,0,3.955145288629566e-05,malignant_probability
+CatBoost,3,332,0,0,0.0004506136499266459,malignant_probability
+CatBoost,3,19,0,0,0.0019366074578504133,malignant_probability
+CatBoost,3,465,0,0,0.03564111018658965,malignant_probability
+CatBoost,3,126,1,1,0.9056866291324747,malignant_probability
+CatBoost,3,492,1,1,0.9998339213190048,malignant_probability
+CatBoost,3,58,0,0,0.00022902800707840922,malignant_probability
+CatBoost,3,25,1,1,0.9985714628436105,malignant_probability
+CatBoost,3,155,0,0,0.0001827188012207842,malignant_probability
+CatBoost,3,435,1,1,0.9739270437792844,malignant_probability
+CatBoost,3,15,1,1,0.9998112189636116,malignant_probability
+CatBoost,3,536,1,0,0.38699135505692317,malignant_probability
+CatBoost,3,185,0,0,0.0005980114623086314,malignant_probability
+CatBoost,3,273,0,0,0.00020641199830850153,malignant_probability
+CatBoost,3,261,1,1,0.9767730853257384,malignant_probability
+CatBoost,3,103,0,0,0.0010592739621248786,malignant_probability
+CatBoost,3,101,0,0,6.148716568106636e-05,malignant_probability
+CatBoost,3,454,0,0,0.0011663068371138513,malignant_probability
+CatBoost,3,152,0,0,0.09957651511149465,malignant_probability
+CatBoost,3,287,0,0,4.1167297778309844e-05,malignant_probability
+CatBoost,3,225,0,0,0.06659060897023333,malignant_probability
+CatBoost,3,491,0,0,0.41508278594264214,malignant_probability
+CatBoost,3,78,1,1,0.9999282289750873,malignant_probability
+CatBoost,3,546,0,0,5.8734016351467445e-05,malignant_probability
+CatBoost,3,142,0,0,0.00014913312688418672,malignant_probability
+CatBoost,3,538,0,0,0.001464224919397355,malignant_probability
+CatBoost,3,567,1,1,0.9999786139150872,malignant_probability
+CatBoost,3,354,0,0,5.7307580287569805e-05,malignant_probability
+CatBoost,3,8,1,1,0.99872557981044,malignant_probability
+CatBoost,3,38,1,0,0.37592569178343593,malignant_probability
+CatBoost,3,446,1,1,0.999891617510726,malignant_probability
+CatBoost,3,539,0,0,0.0005637918668571648,malignant_probability
+CatBoost,3,422,0,0,0.0008190080156850657,malignant_probability
+CatBoost,3,513,0,0,0.04197007488700913,malignant_probability
+CatBoost,3,153,0,0,0.00018732736166143283,malignant_probability
+CatBoost,3,93,0,0,0.0002950878570867824,malignant_probability
+CatBoost,3,59,0,0,0.00021372242132647573,malignant_probability
+CatBoost,3,229,1,1,0.9953909466167371,malignant_probability
+CatBoost,3,324,0,0,1.9364903341596786e-05,malignant_probability
+CatBoost,3,476,0,0,0.030193153802047464,malignant_probability
+CatBoost,4,27,1,1,0.9995215075001482,malignant_probability
+CatBoost,4,180,1,1,0.99999209030764,malignant_probability
+CatBoost,4,292,0,0,0.0005040223794690468,malignant_probability
+CatBoost,4,52,0,0,3.4532123796013656e-05,malignant_probability
+CatBoost,4,43,1,1,0.99859415006012,malignant_probability
+CatBoost,4,566,1,1,0.9991851669052425,malignant_probability
+CatBoost,4,253,1,1,0.999023218014134,malignant_probability
+CatBoost,4,173,0,0,2.956165242121958e-05,malignant_probability
+CatBoost,4,306,0,0,9.080998625415856e-05,malignant_probability
+CatBoost,4,263,1,1,0.9492341462583079,malignant_probability
+CatBoost,4,160,0,0,0.00051608092097979,malignant_probability
+CatBoost,4,339,1,1,0.9999556063417117,malignant_probability
+CatBoost,4,150,0,0,0.0008709881298388741,malignant_probability
+CatBoost,4,378,0,0,0.000159307807911637,malignant_probability
+CatBoost,4,211,0,0,9.671308790418236e-06,malignant_probability
+CatBoost,4,532,0,0,0.0008803628610463888,malignant_probability
+CatBoost,4,551,0,0,0.0005410414063221011,malignant_probability
+CatBoost,4,26,1,1,0.9999586669515198,malignant_probability
+CatBoost,4,565,1,1,0.9998732004551326,malignant_probability
+CatBoost,4,104,0,0,1.698809046889924e-05,malignant_probability
+CatBoost,4,486,0,0,0.0035701492344083407,malignant_probability
+CatBoost,4,443,0,0,1.5003216369854967e-05,malignant_probability
+CatBoost,4,439,0,0,8.561228876696045e-05,malignant_probability
+CatBoost,4,558,0,0,0.0029706913338871945,malignant_probability
+CatBoost,4,227,0,0,0.0033807410979992906,malignant_probability
+CatBoost,4,305,0,0,0.00016653573859356436,malignant_probability
+CatBoost,4,182,1,1,0.9982448451658027,malignant_probability
+CatBoost,4,121,1,1,0.9998424928780391,malignant_probability
+CatBoost,4,501,1,1,0.9992940740312761,malignant_probability
+CatBoost,4,297,1,0,0.0001329570996411197,malignant_probability
+CatBoost,4,437,0,0,0.00035496916845599797,malignant_probability
+CatBoost,4,124,0,0,0.00015056606125716192,malignant_probability
+CatBoost,4,164,1,1,0.9999571666846416,malignant_probability
+CatBoost,4,65,1,1,0.9998021386959259,malignant_probability
+CatBoost,4,166,0,0,8.521346409953999e-05,malignant_probability
+CatBoost,4,389,1,1,0.9997731500773712,malignant_probability
+CatBoost,4,298,0,0,0.002014677533487011,malignant_probability
+CatBoost,4,132,1,1,0.9998926327138207,malignant_probability
+CatBoost,4,494,0,0,0.00047462791240569286,malignant_probability
+CatBoost,4,259,1,1,0.9999458952233281,malignant_probability
+CatBoost,4,357,0,0,0.00028388128001565865,malignant_probability
+CatBoost,4,157,0,1,0.9353103404628738,malignant_probability
+CatBoost,4,561,0,0,0.001992478181826762,malignant_probability
+CatBoost,4,134,1,1,0.9997091442686442,malignant_probability
+CatBoost,4,223,1,1,0.9998448120002448,malignant_probability
+CatBoost,4,477,0,0,0.0003595188173586303,malignant_probability
+CatBoost,4,175,0,0,1.4244518097451266e-05,malignant_probability
+CatBoost,4,543,0,0,0.00229422464789204,malignant_probability
+CatBoost,4,307,0,0,2.485517689994352e-05,malignant_probability
+CatBoost,4,368,1,1,0.9992552095212144,malignant_probability
+CatBoost,4,249,0,0,1.6783386107336436e-05,malignant_probability
+CatBoost,4,151,0,0,0.00462284366388569,malignant_probability
+CatBoost,4,356,0,0,0.03352065492192382,malignant_probability
+CatBoost,4,472,0,0,0.007291432235758321,malignant_probability
+CatBoost,4,521,1,1,0.9999760894361246,malignant_probability
+CatBoost,4,518,0,0,0.0032854731964152392,malignant_probability
+CatBoost,4,303,0,0,3.609787886019113e-05,malignant_probability
+CatBoost,4,91,1,1,0.548134467549835,malignant_probability
+CatBoost,4,220,0,0,2.582145222383778e-05,malignant_probability
+CatBoost,4,523,0,0,0.0038162527324040415,malignant_probability
+CatBoost,4,516,1,1,0.9999135362127781,malignant_probability
+CatBoost,4,301,0,0,3.848028514265044e-05,malignant_probability
+CatBoost,4,537,0,0,0.01499682986762766,malignant_probability
+CatBoost,4,525,0,0,4.820032061221237e-05,malignant_probability
+CatBoost,4,405,0,0,2.503126386019144e-05,malignant_probability
+CatBoost,4,202,1,1,0.9999783379426797,malignant_probability
+CatBoost,4,497,0,0,0.0004952396299860793,malignant_probability
+CatBoost,4,54,1,1,0.9936114719098322,malignant_probability
+CatBoost,4,165,0,0,0.0021649311069383255,malignant_probability
+CatBoost,4,133,0,0,0.04982499587809568,malignant_probability
+CatBoost,4,360,0,0,0.00014678569884947327,malignant_probability
+CatBoost,4,414,1,1,0.8502358805956556,malignant_probability
+CatBoost,4,419,0,0,0.0005100483561766226,malignant_probability
+CatBoost,4,545,0,0,0.0011167252092661659,malignant_probability
+CatBoost,4,274,1,1,0.995217056468829,malignant_probability
+CatBoost,4,374,0,0,0.00018298536252298902,malignant_probability
+CatBoost,4,199,1,1,0.9993085053578974,malignant_probability
+CatBoost,4,276,0,0,3.56740475355456e-05,malignant_probability
+CatBoost,4,337,1,1,0.9999780685506336,malignant_probability
+CatBoost,4,148,0,0,0.00889394962529265,malignant_probability
+CatBoost,4,197,1,1,0.9805417804414124,malignant_probability
+CatBoost,4,432,1,1,0.9999220226590774,malignant_probability
+CatBoost,4,81,0,1,0.9256067786324417,malignant_probability
+CatBoost,4,21,0,0,5.328458056477923e-06,malignant_probability
+CatBoost,4,63,0,0,2.08713533218268e-05,malignant_probability
+CatBoost,4,159,0,0,3.578249053834973e-05,malignant_probability
+CatBoost,4,392,1,1,0.9999717964835271,malignant_probability
+CatBoost,4,112,0,0,0.06138638035766059,malignant_probability
+CatBoost,4,549,0,0,0.0007027106388044943,malignant_probability
+CatBoost,4,92,0,0,0.003386242317413522,malignant_probability
+CatBoost,4,335,1,1,0.9998907649201839,malignant_probability
+CatBoost,5,10,1,1,0.9830180629085654,malignant_probability
+CatBoost,5,36,1,1,0.9622737916721766,malignant_probability
+CatBoost,5,171,1,1,0.9277251612113527,malignant_probability
+CatBoost,5,237,1,1,0.9996475781212979,malignant_probability
+CatBoost,5,461,1,1,0.999974859544893,malignant_probability
+CatBoost,5,488,0,0,0.00022289397825253626,malignant_probability
+CatBoost,5,390,0,0,4.416627207106163e-05,malignant_probability
+CatBoost,5,311,0,0,0.001873863088302563,malignant_probability
+CatBoost,5,473,0,0,0.0024973955133059437,malignant_probability
+CatBoost,5,466,0,0,0.0008871033253045327,malignant_probability
+CatBoost,5,28,1,1,0.9999728442364556,malignant_probability
+CatBoost,5,46,0,0,5.3921822476550626e-05,malignant_probability
+CatBoost,5,384,0,0,1.4646815576200057e-05,malignant_probability
+CatBoost,5,552,0,0,0.0005957134372054474,malignant_probability
+CatBoost,5,97,0,0,0.0003173865324893718,malignant_probability
+CatBoost,5,122,1,1,0.999745405543682,malignant_probability
+CatBoost,5,555,0,0,0.000475103007995242,malignant_probability
+CatBoost,5,2,1,1,0.9999693792052059,malignant_probability
+CatBoost,5,540,0,0,4.732393192854232e-05,malignant_probability
+CatBoost,5,44,1,1,0.9580998410885101,malignant_probability
+CatBoost,5,359,0,0,0.0003212571796775962,malignant_probability
+CatBoost,5,53,1,1,0.999399105344625,malignant_probability
+CatBoost,5,42,1,1,0.9999599694756294,malignant_probability
+CatBoost,5,358,0,0,4.30275850846856e-05,malignant_probability
+CatBoost,5,143,0,0,0.00011508886719953457,malignant_probability
+CatBoost,5,242,0,0,0.006526231106290864,malignant_probability
+CatBoost,5,85,1,1,0.999956508363076,malignant_probability
+CatBoost,5,127,1,1,0.9931748815318179,malignant_probability
+CatBoost,5,398,0,0,3.253639072217601e-05,malignant_probability
+CatBoost,5,106,0,0,0.0044539615548535765,malignant_probability
+CatBoost,5,367,0,0,0.00023617390375228325,malignant_probability
+CatBoost,5,48,0,0,9.07206242454339e-05,malignant_probability
+CatBoost,5,30,1,1,0.9999796423111563,malignant_probability
+CatBoost,5,278,0,0,0.0011314498011419857,malignant_probability
+CatBoost,5,247,0,0,0.001165806156292903,malignant_probability
+CatBoost,5,338,0,0,0.0004940266959771998,malignant_probability
+CatBoost,5,117,1,1,0.9999643585810727,malignant_probability
+CatBoost,5,400,1,1,0.9999792167988111,malignant_probability
+CatBoost,5,531,0,0,0.0010594887407442471,malignant_probability
+CatBoost,5,498,1,1,0.9998026962575702,malignant_probability
+CatBoost,5,319,0,0,0.002142220270977051,malignant_probability
+CatBoost,5,399,0,0,0.00011032629720813076,malignant_probability
+CatBoost,5,408,1,1,0.999834081805036,malignant_probability
+CatBoost,5,469,0,0,0.08501209906413415,malignant_probability
+CatBoost,5,441,1,1,0.9999049194643465,malignant_probability
+CatBoost,5,380,0,0,0.00132307545729897,malignant_probability
+CatBoost,5,206,0,0,0.00015045759020637813,malignant_probability
+CatBoost,5,490,0,0,0.0005766227500368035,malignant_probability
+CatBoost,5,260,1,1,0.9999612974857018,malignant_probability
+CatBoost,5,416,0,0,0.0005121205095589645,malignant_probability
+CatBoost,5,290,0,0,0.1141250051306455,malignant_probability
+CatBoost,5,302,1,1,0.9999772901433613,malignant_probability
+CatBoost,5,194,1,1,0.9909278985438305,malignant_probability
+CatBoost,5,108,1,1,0.9999681476329118,malignant_probability
+CatBoost,5,507,0,0,6.064733182773228e-05,malignant_probability
+CatBoost,5,499,1,1,0.999960076184391,malignant_probability
+CatBoost,5,403,0,0,0.000816924720963826,malignant_probability
+CatBoost,5,475,0,0,3.5659278366947886e-05,malignant_probability
+CatBoost,5,295,0,0,3.0198018259843742e-05,malignant_probability
+CatBoost,5,239,1,1,0.9999754740272827,malignant_probability
+CatBoost,5,323,1,1,0.9999846643990618,malignant_probability
+CatBoost,5,137,0,0,6.0359981683507605e-05,malignant_probability
+CatBoost,5,77,1,1,0.9994866177687024,malignant_probability
+CatBoost,5,370,1,1,0.9999727215676275,malignant_probability
+CatBoost,5,462,0,0,0.006126643144183023,malignant_probability
+CatBoost,5,394,0,0,0.00028236093388089086,malignant_probability
+CatBoost,5,341,0,0,0.00016788853831674441,malignant_probability
+CatBoost,5,135,1,0,0.0011797319024571748,malignant_probability
+CatBoost,5,68,0,0,0.0542402509608605,malignant_probability
+CatBoost,5,265,1,1,0.99997288390455,malignant_probability
+CatBoost,5,412,0,0,4.92853718526598e-05,malignant_probability
+CatBoost,5,238,0,0,0.09453624532660315,malignant_probability
+CatBoost,5,62,1,1,0.9998504476950346,malignant_probability
+CatBoost,5,344,0,0,6.145898235371323e-05,malignant_probability
+CatBoost,5,334,0,0,0.00016058509808627728,malignant_probability
+CatBoost,5,284,0,0,9.219087751434107e-05,malignant_probability
+CatBoost,5,131,1,1,0.9998471869036198,malignant_probability
+CatBoost,5,406,0,0,0.016010103492220897,malignant_probability
+CatBoost,5,500,0,0,0.05126810950921214,malignant_probability
+CatBoost,5,366,1,1,0.999975381306418,malignant_probability
+CatBoost,5,178,0,0,0.0008364430877408729,malignant_probability
+CatBoost,5,233,1,1,0.9999449564280394,malignant_probability
+CatBoost,5,480,0,0,0.00015568812482052806,malignant_probability
+CatBoost,5,495,0,0,0.033147219684413726,malignant_probability
+CatBoost,5,270,0,0,0.0002845842485934908,malignant_probability
+CatBoost,5,109,0,0,0.0006335359212570592,malignant_probability
+CatBoost,5,189,0,0,1.6913012191888953e-05,malignant_probability
+CatBoost,5,291,0,0,0.3170216587238324,malignant_probability
+CatBoost,5,49,0,0,0.007415004755962218,malignant_probability
+CatBoost,5,333,0,0,5.01861777010859e-05,malignant_probability
+CatBoost,5,458,0,0,0.004918648501039875,malignant_probability

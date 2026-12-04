@@ -1,0 +1,11 @@
+﻿run,normalizer_before_split,interpretation
+Auto_20,False,no upstream Normalizer node observed; not a general leakage-free certificate
+Auto_21,True,potential preprocessing leakage: learned normalization is upstream of train/test split
+Auto_22,True,potential preprocessing leakage: learned normalization is upstream of train/test split
+Auto_23,True,potential preprocessing leakage: learned normalization is upstream of train/test split
+Auto_24,True,potential preprocessing leakage: learned normalization is upstream of train/test split
+Auto_25,True,potential preprocessing leakage: learned normalization is upstream of train/test split
+Auto_26,True,potential preprocessing leakage: learned normalization is upstream of train/test split
+Auto_27,True,potential preprocessing leakage: learned normalization is upstream of train/test split
+Auto_28,True,potential preprocessing leakage: learned normalization is upstream of train/test split
+Auto_29,True,potential preprocessing leakage: learned normalization is upstream of train/test split

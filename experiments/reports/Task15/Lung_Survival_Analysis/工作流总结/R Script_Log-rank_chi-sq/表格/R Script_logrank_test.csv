@@ -1,0 +1,2 @@
+test,chisq,df,p_value,groups
+Log-rank (Mantel-Haenszel),10.0082,1,0.00155847,"df$sex=Female (N=90, O=53, E=73); df$sex=Male (N=137, O=111, E=91)"

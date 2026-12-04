@@ -1,0 +1,226 @@
+{
+  "configuration": {
+    "seed": 42,
+    "test_size": 0.2,
+    "cv_folds": 5,
+    "search_iterations": 24,
+    "n_jobs": 4,
+    "selection_metric": "roc_auc",
+    "nested_cv": false
+  },
+  "dataset": {
+    "name": "Breast Cancer Wisconsin (Diagnostic)",
+    "features": [
+      "mean radius",
+      "mean texture",
+      "mean perimeter",
+      "mean area",
+      "mean smoothness",
+      "mean compactness",
+      "mean concavity",
+      "mean concave points",
+      "mean symmetry",
+      "mean fractal dimension",
+      "radius error",
+      "texture error",
+      "perimeter error",
+      "area error",
+      "smoothness error",
+      "compactness error",
+      "concavity error",
+      "concave points error",
+      "symmetry error",
+      "fractal dimension error",
+      "worst radius",
+      "worst texture",
+      "worst perimeter",
+      "worst area",
+      "worst smoothness",
+      "worst compactness",
+      "worst concavity",
+      "worst concave points",
+      "worst symmetry",
+      "worst fractal dimension"
+    ],
+    "samples": 569,
+    "feature_count": 30,
+    "target_mapping": {
+      "0": "benign",
+      "1": "malignant"
+    },
+    "missing_values": 0,
+    "train_samples": 455,
+    "test_samples": 114,
+    "train_class_counts": {
+      "0": 285,
+      "1": 170
+    },
+    "test_class_counts": {
+      "0": 72,
+      "1": 42
+    }
+  },
+  "selected_model": "SVM",
+  "best_parameters": {
+    "RF": {
+      "classifier__n_estimators": 150,
+      "classifier__min_samples_split": 5,
+      "classifier__min_samples_leaf": 4,
+      "classifier__max_features": "sqrt",
+      "classifier__max_depth": null,
+      "classifier__class_weight": "balanced"
+    },
+    "SVM": {
+      "classifier__C": 897.9855655182433,
+      "classifier__class_weight": null,
+      "classifier__gamma": 0.00016480446427978953,
+      "classifier__kernel": "rbf"
+    },
+    "LR": {
+      "classifier__C": 1.55099139875943,
+      "classifier__class_weight": null
+    },
+    "CatBoost": {
+      "classifier__auto_class_weights": "Balanced",
+      "classifier__depth": 3,
+      "classifier__iterations": 400,
+      "classifier__l2_leaf_reg": 0.17232267493084022,
+      "classifier__learning_rate": 0.054594149008481016,
+      "classifier__random_strength": 0.5
+    }
+  },
+  "comparison": [
+    {
+      "model": "SVM",
+      "search_seconds": 0.45614050002768636,
+      "mean_cv_roc_auc": 0.9957688338493291,
+      "std_cv_roc_auc": 0.00406819470473206,
+      "mean_cv_average_precision": 0.9946539363598987,
+      "std_cv_average_precision": 0.0039650292278267186,
+      "mean_cv_accuracy": 0.9670329670329669,
+      "std_cv_accuracy": 0.013900121583157732,
+      "mean_cv_balanced_accuracy": 0.9606295149638804,
+      "std_cv_balanced_accuracy": 0.019489075969639426,
+      "mean_cv_precision": 0.9771428571428572,
+      "std_cv_precision": 0.027994168488950616,
+      "mean_cv_recall": 0.9352941176470587,
+      "std_cv_recall": 0.04705882352941178,
+      "mean_cv_f1": 0.9545198359215231,
+      "std_cv_f1": 0.020446279926065885
+    },
+    {
+      "model": "LR",
+      "search_seconds": 0.4244530000141822,
+      "mean_cv_roc_auc": 0.9956656346749228,
+      "std_cv_roc_auc": 0.004679374220332173,
+      "mean_cv_average_precision": 0.9947607732288983,
+      "std_cv_average_precision": 0.00468609198416092,
+      "mean_cv_accuracy": 0.9736263736263737,
+      "std_cv_accuracy": 0.014906219743132443,
+      "mean_cv_balanced_accuracy": 0.9694530443756448,
+      "std_cv_balanced_accuracy": 0.018653518404787583,
+      "mean_cv_precision": 0.9771428571428572,
+      "std_cv_precision": 0.027994168488950616,
+      "mean_cv_recall": 0.9529411764705882,
+      "std_cv_recall": 0.03989605872426629,
+      "mean_cv_f1": 0.9640480895915677,
+      "std_cv_f1": 0.020700447685741707
+    },
+    {
+      "model": "CatBoost",
+      "search_seconds": 143.73274479998508,
+      "mean_cv_roc_auc": 0.9942208462332303,
+      "std_cv_roc_auc": 0.005484140456382399,
+      "mean_cv_average_precision": 0.9932775479644903,
+      "std_cv_average_precision": 0.005419939445066907,
+      "mean_cv_accuracy": 0.9714285714285715,
+      "std_cv_accuracy": 0.008791208791208803,
+      "mean_cv_balanced_accuracy": 0.9665118679050568,
+      "std_cv_balanced_accuracy": 0.01078715256358168,
+      "mean_cv_precision": 0.9771428571428572,
+      "std_cv_precision": 0.027994168488950616,
+      "mean_cv_recall": 0.9470588235294117,
+      "std_cv_recall": 0.028817526385684453,
+      "mean_cv_f1": 0.9611620825637697,
+      "std_cv_f1": 0.012015997464642547
+    },
+    {
+      "model": "RF",
+      "search_seconds": 13.547550099960063,
+      "mean_cv_roc_auc": 0.9886480908152736,
+      "std_cv_roc_auc": 0.005499654321764356,
+      "mean_cv_average_precision": 0.9866586229675722,
+      "std_cv_average_precision": 0.0051327392438338644,
+      "mean_cv_accuracy": 0.9538461538461538,
+      "std_cv_accuracy": 0.014578570507056694,
+      "mean_cv_balanced_accuracy": 0.9536635706914345,
+      "std_cv_balanced_accuracy": 0.015124577511449437,
+      "mean_cv_precision": 0.926417594064653,
+      "std_cv_precision": 0.02709495086021166,
+      "mean_cv_recall": 0.9529411764705882,
+      "std_cv_recall": 0.02352941176470589,
+      "mean_cv_f1": 0.9391928038821161,
+      "std_cv_f1": 0.019223895198611153
+    }
+  ],
+  "test_evaluation": {
+    "roc_auc": 0.9930555555555556,
+    "average_precision": 0.9901919663401486,
+    "accuracy": 0.9736842105263158,
+    "balanced_accuracy": 0.9642857142857143,
+    "precision": 1.0,
+    "recall_sensitivity": 0.9285714285714286,
+    "specificity": 1.0,
+    "f1": 0.9629629629629629,
+    "confusion_matrix": [
+      [
+        72,
+        0
+      ],
+      [
+        3,
+        39
+      ]
+    ],
+    "score_kind": "malignant_decision_score",
+    "default_decision_threshold": 0.0,
+    "classification_report": {
+      "benign": {
+        "precision": 0.96,
+        "recall": 1.0,
+        "f1-score": 0.9795918367346939,
+        "support": 72.0
+      },
+      "malignant": {
+        "precision": 1.0,
+        "recall": 0.9285714285714286,
+        "f1-score": 0.9629629629629629,
+        "support": 42.0
+      },
+      "accuracy": 0.9736842105263158,
+      "macro avg": {
+        "precision": 0.98,
+        "recall": 0.9642857142857143,
+        "f1-score": 0.9712773998488284,
+        "support": 114.0
+      },
+      "weighted avg": {
+        "precision": 0.9747368421052632,
+        "recall": 0.9736842105263158,
+        "f1-score": 0.9734654095556351,
+        "support": 114.0
+      }
+    }
+  },
+  "versions": {
+    "python": "3.12.14",
+    "scikit-learn": "1.9.1",
+    "catboost": "1.2.10",
+    "numpy": "2.5.4",
+    "pandas": "3.0.6",
+    "scipy": "1.18.1",
+    "matplotlib": "3.11.2",
+    "joblib": "1.6.0"
+  },
+  "total_seconds": 158.19481059996178
+}

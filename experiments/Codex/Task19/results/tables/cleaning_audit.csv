@@ -1,0 +1,5 @@
+"stage","n"
+"Original observations",228
+"Removed: missing retained variables",1
+"Removed: invalid/nonfinite values after complete cases",0
+"Cleaned observations",227

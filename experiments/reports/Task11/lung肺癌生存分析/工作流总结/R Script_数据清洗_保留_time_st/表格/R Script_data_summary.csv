@@ -1,0 +1,14 @@
+Metric,Value
+Raw rows,228
+Complete cases (time/status/age/sex/ph.ecog),227
+Excluded: missing values,1
+Excluded: invalid time/status/sex codes,0
+Final sample size,227
+Events (death),164
+Censored,63
+Event proportion,0.7225
+Male n (events),137 (111)
+Female n (events),90 (53)
+Median follow-up time (days),259.0
+Age mean (SD),62.46 (9.09)
+ph.ecog mean (SD),0.95 (0.72)

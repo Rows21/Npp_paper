@@ -1,0 +1,5 @@
+"step","n"
+"Original dataset",228
+"Removed: missing required variable(s)",1
+"Removed: invalid time/status/sex after complete-case filtering",0
+"Cleaned analysis cohort",227

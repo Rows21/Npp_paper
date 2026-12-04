@@ -1,0 +1,17 @@
+{
+  "status": "passed",
+  "checks": [
+    "target inversion and reproducible stratified split",
+    "development/test disjointness",
+    "all four classifiers and shared outer folds",
+    "exactly one OOF prediction per development row per classifier",
+    "outer metrics independently recomputed",
+    "search candidate counts and best inner scores",
+    "CV means and sample standard deviations",
+    "winner chosen solely by development CV",
+    "saved imputer/scaler fitted on development data",
+    "serialized pipeline predictions and positive-class scores",
+    "test metrics independently recomputed",
+    "bootstrap interval bounds"
+  ]
+}

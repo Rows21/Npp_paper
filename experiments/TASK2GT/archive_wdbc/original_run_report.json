@@ -1,0 +1,25 @@
+{
+  "dataset": "sklearn Wisconsin Diagnostic Breast Cancer",
+  "positive_class": "malignant",
+  "n_samples": 569,
+  "n_features": 30,
+  "train_size": 455,
+  "test_size": 114,
+  "random_seed": 42,
+  "test_fraction": 0.2,
+  "cross_validation": "StratifiedKFold(5, shuffle=True, random_state=42)",
+  "tuning_metric": "ROC-AUC",
+  "selection_rule": "highest mean 5-fold CV ROC-AUC on training set only",
+  "selected_classifier": "LogisticRegression",
+  "selected_cv_auc": 0.9958720330237357,
+  "selected_params": {
+    "model__C": 1.0,
+    "model__class_weight": null
+  },
+  "library_versions": {
+    "scikit-learn": "1.9.1",
+    "catboost": "1.2.10",
+    "numpy": "2.5.4",
+    "pandas": "3.0.6"
+  }
+}

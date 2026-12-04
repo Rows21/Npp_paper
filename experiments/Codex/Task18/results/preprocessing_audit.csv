@@ -1,0 +1,7 @@
+"stage","excluded","remaining"
+"Original records",0,228
+"Remove missing values in selected variables",1,227
+"Remove non-finite values",0,227
+"Remove non-positive/invalid times",0,227
+"Remove invalid original status codes",0,227
+"Remove invalid sex codes",0,227

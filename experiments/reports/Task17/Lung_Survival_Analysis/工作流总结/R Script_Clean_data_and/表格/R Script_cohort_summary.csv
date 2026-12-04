@@ -1,0 +1,15 @@
+metric,value
+n_source_rows,228
+n_complete_cases,227
+n_analysed,227
+n_events_death,164
+n_censored,63
+event_rate_percent,72.25
+n_female,90
+n_male,137
+age_mean_years,62.46
+age_sd_years,9.09
+followup_median_days,259
+followup_min_days,5
+followup_max_days,1022
+ecog_mean,0.95

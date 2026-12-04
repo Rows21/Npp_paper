@@ -1,0 +1,152 @@
+[
+  {
+    "model": "RF",
+    "fold": 1,
+    "parameters": {
+      "model__n_estimators": 400,
+      "model__min_samples_split": 2,
+      "model__min_samples_leaf": 2,
+      "model__max_features": "log2",
+      "model__max_depth": 10,
+      "model__class_weight": "balanced"
+    }
+  },
+  {
+    "model": "RF",
+    "fold": 2,
+    "parameters": {
+      "model__n_estimators": 400,
+      "model__min_samples_split": 2,
+      "model__min_samples_leaf": 2,
+      "model__max_features": "log2",
+      "model__max_depth": 10,
+      "model__class_weight": "balanced"
+    }
+  },
+  {
+    "model": "RF",
+    "fold": 3,
+    "parameters": {
+      "model__n_estimators": 250,
+      "model__min_samples_split": 10,
+      "model__min_samples_leaf": 2,
+      "model__max_features": "log2",
+      "model__max_depth": 16,
+      "model__class_weight": null
+    }
+  },
+  {
+    "model": "RF",
+    "fold": 4,
+    "parameters": {
+      "model__n_estimators": 150,
+      "model__min_samples_split": 10,
+      "model__min_samples_leaf": 8,
+      "model__max_features": 1.0,
+      "model__max_depth": null,
+      "model__class_weight": null
+    }
+  },
+  {
+    "model": "RF",
+    "fold": 5,
+    "parameters": {
+      "model__n_estimators": 400,
+      "model__min_samples_split": 2,
+      "model__min_samples_leaf": 2,
+      "model__max_features": "log2",
+      "model__max_depth": 10,
+      "model__class_weight": "balanced"
+    }
+  },
+  {
+    "model": "SVM",
+    "fold": 1,
+    "parameters": {
+      "model__C": 695.8780103230359,
+      "model__class_weight": null,
+      "model__gamma": 0.0006672367170464204
+    }
+  },
+  {
+    "model": "SVM",
+    "fold": 2,
+    "parameters": {
+      "model__C": 427.87435167598187,
+      "model__class_weight": "balanced",
+      "model__gamma": 5.3370327626039544e-05
+    }
+  },
+  {
+    "model": "SVM",
+    "fold": 3,
+    "parameters": {
+      "model__C": 51.41096648805744,
+      "model__class_weight": null,
+      "model__gamma": 0.00033872555658521483
+    }
+  },
+  {
+    "model": "SVM",
+    "fold": 4,
+    "parameters": {
+      "model__C": 427.87435167598187,
+      "model__class_weight": "balanced",
+      "model__gamma": 5.3370327626039544e-05
+    }
+  },
+  {
+    "model": "SVM",
+    "fold": 5,
+    "parameters": {
+      "model__C": 427.87435167598187,
+      "model__class_weight": "balanced",
+      "model__gamma": 5.3370327626039544e-05
+    }
+  },
+  {
+    "model": "LR",
+    "fold": 1,
+    "parameters": {
+      "model__C": 1.918537370384187,
+      "model__class_weight": "balanced",
+      "model__penalty": "l2"
+    }
+  },
+  {
+    "model": "LR",
+    "fold": 2,
+    "parameters": {
+      "model__C": 1.4024971326600353,
+      "model__class_weight": null,
+      "model__penalty": "l1"
+    }
+  },
+  {
+    "model": "LR",
+    "fold": 3,
+    "parameters": {
+      "model__C": 0.10558813779064824,
+      "model__class_weight": null,
+      "model__penalty": "l1"
+    }
+  },
+  {
+    "model": "LR",
+    "fold": 4,
+    "parameters": {
+      "model__C": 1.918537370384187,
+      "model__class_weight": "balanced",
+      "model__penalty": "l2"
+    }
+  },
+  {
+    "model": "LR",
+    "fold": 5,
+    "parameters": {
+      "model__C": 0.15577217702693022,
+      "model__class_weight": null,
+      "model__penalty": "l2"
+    }
+  }
+]

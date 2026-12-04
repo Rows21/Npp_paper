@@ -1,0 +1,482 @@
+{
+  "models": [
+    {
+      "model": "SVM",
+      "tag": "svm",
+      "n": 143,
+      "tn": 88,
+      "fp": 2,
+      "fn": 4,
+      "tp": 49,
+      "cv_auc": 0.9959,
+      "best_params": {
+        "C": 100,
+        "gamma": 0.01
+      },
+      "search_space": {
+        "C": [
+          0.1,
+          1,
+          10,
+          100
+        ],
+        "gamma": [
+          "scale",
+          0.001,
+          0.01
+        ]
+      },
+      "cv_folds": 5,
+      "cv_scoring": "roc_auc",
+      "search_method": "grid_search",
+      "auc": 0.990776,
+      "acc": 0.958042,
+      "bacc": 0.951153,
+      "f1_macro": 0.95467,
+      "prec_macro": 0.958653,
+      "rec_macro": 0.951153,
+      "logloss": 0.119031,
+      "brier": 0.03628,
+      "mcc": 0.909775,
+      "kappa": 0.90936,
+      "sens": 0.9245283018867925,
+      "spec": 0.9777777777777777,
+      "ppv": 0.9607843137254902,
+      "npv": 0.9565217391304348,
+      "f1": 0.9423076923076923,
+      "auc_ci": [
+        0.9787826505898591,
+        0.9982274169466219
+      ],
+      "cv_rank": 1
+    },
+    {
+      "model": "Logistic Regression",
+      "tag": "lr",
+      "n": 143,
+      "tn": 89,
+      "fp": 1,
+      "fn": 4,
+      "tp": 49,
+      "cv_auc": 0.9952,
+      "best_params": {
+        "penalty": "l2",
+        "solver": "lbfgs",
+        "max_iter": 500,
+        "fit_intercept": true,
+        "C": 1
+      },
+      "search_space": {
+        "C": [
+          0.01,
+          0.1,
+          1,
+          10
+        ]
+      },
+      "cv_folds": 5,
+      "cv_scoring": "roc_auc",
+      "search_method": "grid_search",
+      "auc": 0.996226,
+      "acc": 0.965035,
+      "bacc": 0.956709,
+      "f1_macro": 0.962067,
+      "prec_macro": 0.968495,
+      "rec_macro": 0.956709,
+      "logloss": 0.077328,
+      "brier": 0.022412,
+      "mcc": 0.925128,
+      "kappa": 0.92417,
+      "sens": 0.9245283018867925,
+      "spec": 0.9888888888888889,
+      "ppv": 0.98,
+      "npv": 0.956989247311828,
+      "f1": 0.9514563106796117,
+      "auc_ci": [
+        0.9887258686214185,
+        1.0
+      ],
+      "cv_rank": 2
+    },
+    {
+      "model": "CatBoost",
+      "tag": "cb",
+      "n": 143,
+      "tn": 90,
+      "fp": 0,
+      "fn": 4,
+      "tp": 49,
+      "cv_auc": 0.9949,
+      "best_params": {
+        "depth": 4,
+        "iterations": 500,
+        "learning_rate": 0.03
+      },
+      "search_space": {
+        "iterations": [
+          300,
+          500
+        ],
+        "depth": [
+          4,
+          6
+        ],
+        "learning_rate": [
+          0.03,
+          0.1
+        ]
+      },
+      "cv_folds": 5,
+      "cv_scoring": "roc_auc",
+      "search_method": "grid_search",
+      "auc": 0.998113,
+      "acc": 0.972028,
+      "bacc": 0.962264,
+      "f1_macro": 0.969523,
+      "prec_macro": 0.978723,
+      "rec_macro": 0.962264,
+      "logloss": 0.073414,
+      "brier": 0.020561,
+      "mcc": 0.940844,
+      "kappa": 0.939097,
+      "sens": 0.9245283018867925,
+      "spec": 1.0,
+      "ppv": 1.0,
+      "npv": 0.9574468085106383,
+      "f1": 0.9607843137254902,
+      "auc_ci": [
+        0.9933726980330813,
+        1.0
+      ],
+      "cv_rank": 3
+    },
+    {
+      "model": "Random Forest",
+      "tag": "rf",
+      "n": 143,
+      "tn": 90,
+      "fp": 0,
+      "fn": 5,
+      "tp": 48,
+      "cv_auc": 0.9909,
+      "best_params": {
+        "max_depth": 10,
+        "max_features": "log2",
+        "n_estimators": 300
+      },
+      "search_space": {
+        "n_estimators": [
+          100,
+          300
+        ],
+        "max_depth": [
+          5,
+          10,
+          null
+        ],
+        "max_features": [
+          "sqrt",
+          "log2"
+        ]
+      },
+      "cv_folds": 5,
+      "cv_scoring": "roc_auc",
+      "search_method": "grid_search",
+      "auc": 0.996226,
+      "acc": 0.965035,
+      "bacc": 0.95283,
+      "f1_macro": 0.961734,
+      "prec_macro": 0.973684,
+      "rec_macro": 0.95283,
+      "logloss": 0.109168,
+      "brier": 0.030167,
+      "mcc": 0.92628,
+      "kappa": 0.92357,
+      "sens": 0.9056603773584906,
+      "spec": 1.0,
+      "ppv": 1.0,
+      "npv": 0.9473684210526315,
+      "f1": 0.9504950495049505,
+      "auc_ci": [
+        0.9893571643601526,
+        1.0
+      ],
+      "cv_rank": 4
+    }
+  ],
+  "ranking": [
+    {
+      "model": "CatBoost",
+      "accuracy": 0.972028,
+      "balanced_accuracy": 0.962264,
+      "brier": 0.020561,
+      "f1_macro": 0.969523,
+      "kappa": 0.939097,
+      "log_loss": 0.073414,
+      "mcc": 0.940844,
+      "precision_macro": 0.978723,
+      "recall_macro": 0.962264,
+      "roc_auc_macro": 0.998113
+    },
+    {
+      "model": "Logistic Regression",
+      "accuracy": 0.965035,
+      "balanced_accuracy": 0.956709,
+      "brier": 0.022412,
+      "f1_macro": 0.962067,
+      "kappa": 0.92417,
+      "log_loss": 0.077328,
+      "mcc": 0.925128,
+      "precision_macro": 0.968495,
+      "recall_macro": 0.956709,
+      "roc_auc_macro": 0.996226
+    },
+    {
+      "model": "Random Forest",
+      "accuracy": 0.965035,
+      "balanced_accuracy": 0.95283,
+      "brier": 0.030167,
+      "f1_macro": 0.961734,
+      "kappa": 0.92357,
+      "log_loss": 0.109168,
+      "mcc": 0.92628,
+      "precision_macro": 0.973684,
+      "recall_macro": 0.95283,
+      "roc_auc_macro": 0.996226
+    },
+    {
+      "model": "SVM",
+      "accuracy": 0.958042,
+      "balanced_accuracy": 0.951153,
+      "brier": 0.03628,
+      "f1_macro": 0.95467,
+      "kappa": 0.90936,
+      "log_loss": 0.119031,
+      "mcc": 0.909775,
+      "precision_macro": 0.958653,
+      "recall_macro": 0.951153,
+      "roc_auc_macro": 0.990776
+    }
+  ],
+  "canvas_best_by_test_auc": {
+    "model": "CatBoost",
+    "accuracy": 0.972028,
+    "balanced_accuracy": 0.962264,
+    "brier": 0.020561,
+    "f1_macro": 0.969523,
+    "kappa": 0.939097,
+    "log_loss": 0.073414,
+    "mcc": 0.940844,
+    "precision_macro": 0.978723,
+    "recall_macro": 0.962264,
+    "roc_auc_macro": 0.998113
+  },
+  "test_set": {
+    "n_total": 143
+  },
+  "models_test_sorted": [
+    {
+      "model": "CatBoost",
+      "tag": "cb",
+      "n": 143,
+      "tn": 90,
+      "fp": 0,
+      "fn": 4,
+      "tp": 49,
+      "cv_auc": 0.9949,
+      "best_params": {
+        "depth": 4,
+        "iterations": 500,
+        "learning_rate": 0.03
+      },
+      "search_space": {
+        "iterations": [
+          300,
+          500
+        ],
+        "depth": [
+          4,
+          6
+        ],
+        "learning_rate": [
+          0.03,
+          0.1
+        ]
+      },
+      "cv_folds": 5,
+      "cv_scoring": "roc_auc",
+      "search_method": "grid_search",
+      "auc": 0.998113,
+      "acc": 0.972028,
+      "bacc": 0.962264,
+      "f1_macro": 0.969523,
+      "prec_macro": 0.978723,
+      "rec_macro": 0.962264,
+      "logloss": 0.073414,
+      "brier": 0.020561,
+      "mcc": 0.940844,
+      "kappa": 0.939097,
+      "sens": 0.9245283018867925,
+      "spec": 1.0,
+      "ppv": 1.0,
+      "npv": 0.9574468085106383,
+      "f1": 0.9607843137254902,
+      "auc_ci": [
+        0.9933726980330813,
+        1.0
+      ],
+      "cv_rank": 3
+    },
+    {
+      "model": "Logistic Regression",
+      "tag": "lr",
+      "n": 143,
+      "tn": 89,
+      "fp": 1,
+      "fn": 4,
+      "tp": 49,
+      "cv_auc": 0.9952,
+      "best_params": {
+        "penalty": "l2",
+        "solver": "lbfgs",
+        "max_iter": 500,
+        "fit_intercept": true,
+        "C": 1
+      },
+      "search_space": {
+        "C": [
+          0.01,
+          0.1,
+          1,
+          10
+        ]
+      },
+      "cv_folds": 5,
+      "cv_scoring": "roc_auc",
+      "search_method": "grid_search",
+      "auc": 0.996226,
+      "acc": 0.965035,
+      "bacc": 0.956709,
+      "f1_macro": 0.962067,
+      "prec_macro": 0.968495,
+      "rec_macro": 0.956709,
+      "logloss": 0.077328,
+      "brier": 0.022412,
+      "mcc": 0.925128,
+      "kappa": 0.92417,
+      "sens": 0.9245283018867925,
+      "spec": 0.9888888888888889,
+      "ppv": 0.98,
+      "npv": 0.956989247311828,
+      "f1": 0.9514563106796117,
+      "auc_ci": [
+        0.9887258686214185,
+        1.0
+      ],
+      "cv_rank": 2
+    },
+    {
+      "model": "Random Forest",
+      "tag": "rf",
+      "n": 143,
+      "tn": 90,
+      "fp": 0,
+      "fn": 5,
+      "tp": 48,
+      "cv_auc": 0.9909,
+      "best_params": {
+        "max_depth": 10,
+        "max_features": "log2",
+        "n_estimators": 300
+      },
+      "search_space": {
+        "n_estimators": [
+          100,
+          300
+        ],
+        "max_depth": [
+          5,
+          10,
+          null
+        ],
+        "max_features": [
+          "sqrt",
+          "log2"
+        ]
+      },
+      "cv_folds": 5,
+      "cv_scoring": "roc_auc",
+      "search_method": "grid_search",
+      "auc": 0.996226,
+      "acc": 0.965035,
+      "bacc": 0.95283,
+      "f1_macro": 0.961734,
+      "prec_macro": 0.973684,
+      "rec_macro": 0.95283,
+      "logloss": 0.109168,
+      "brier": 0.030167,
+      "mcc": 0.92628,
+      "kappa": 0.92357,
+      "sens": 0.9056603773584906,
+      "spec": 1.0,
+      "ppv": 1.0,
+      "npv": 0.9473684210526315,
+      "f1": 0.9504950495049505,
+      "auc_ci": [
+        0.9893571643601526,
+        1.0
+      ],
+      "cv_rank": 4
+    },
+    {
+      "model": "SVM",
+      "tag": "svm",
+      "n": 143,
+      "tn": 88,
+      "fp": 2,
+      "fn": 4,
+      "tp": 49,
+      "cv_auc": 0.9959,
+      "best_params": {
+        "C": 100,
+        "gamma": 0.01
+      },
+      "search_space": {
+        "C": [
+          0.1,
+          1,
+          10,
+          100
+        ],
+        "gamma": [
+          "scale",
+          0.001,
+          0.01
+        ]
+      },
+      "cv_folds": 5,
+      "cv_scoring": "roc_auc",
+      "search_method": "grid_search",
+      "auc": 0.990776,
+      "acc": 0.958042,
+      "bacc": 0.951153,
+      "f1_macro": 0.95467,
+      "prec_macro": 0.958653,
+      "rec_macro": 0.951153,
+      "logloss": 0.119031,
+      "brier": 0.03628,
+      "mcc": 0.909775,
+      "kappa": 0.90936,
+      "sens": 0.9245283018867925,
+      "spec": 0.9777777777777777,
+      "ppv": 0.9607843137254902,
+      "npv": 0.9565217391304348,
+      "f1": 0.9423076923076923,
+      "auc_ci": [
+        0.9787826505898591,
+        0.9982274169466219
+      ],
+      "cv_rank": 1
+    }
+  ]
+}

@@ -1,0 +1,801 @@
+{
+  "WorkflowFile": "C:\\Users\\RW\\NPP\\SessionHistory\\2026-10-27_20_26_48_6c3694\\\u591A\u5206\u7C7B\u5668\u57FA\u51C6\u4E0E\u8C03\u4F18\\\u591A\u5206\u7C7B\u5668\u57FA\u51C6\u4E0E\u8C03\u4F18.npp",
+  "CollectedAt": "2026-10-28T00:41:55.0545348Z",
+  "TotalNodes": 37,
+  "TotalFiles": 1,
+  "Nodes": [
+    {
+      "NodeId": "4:1",
+      "NodeName": "CSV Reader",
+      "Remark": "",
+      "Directory": "C:\\Users\\RW\\NPP\\SessionHistory\\2026-10-27_20_26_48_6c3694\\\u591A\u5206\u7C7B\u5668\u57FA\u51C6\u4E0E\u8C03\u4F18\\\u5DE5\u4F5C\u6D41\u603B\u7ED3\\CSV Reader_4_1",
+      "Files": [],
+      "Ports": [
+        {
+          "PortName": "Variable Outport",
+          "PortType": "Flow Variable",
+          "FileName": ""
+        },
+        {
+          "PortName": "resource:Npp.Core.Example.NodeFields.CSVReader_OutputPort_OutputTable",
+          "PortType": "DataTable",
+          "FileName": ""
+        }
+      ]
+    },
+    {
+      "NodeId": "4:2",
+      "NodeName": "Normalizer",
+      "Remark": "",
+      "Directory": "C:\\Users\\RW\\NPP\\SessionHistory\\2026-10-27_20_26_48_6c3694\\\u591A\u5206\u7C7B\u5668\u57FA\u51C6\u4E0E\u8C03\u4F18\\\u5DE5\u4F5C\u6D41\u603B\u7ED3\\Normalizer_4_2",
+      "Files": [],
+      "Ports": [
+        {
+          "PortName": "Variable Outport",
+          "PortType": "Flow Variable",
+          "FileName": ""
+        },
+        {
+          "PortName": "resource:Npp.Node.Compatibility.NodeFields.Normalizer_OutputTable_Title",
+          "PortType": "DataTable",
+          "FileName": ""
+        }
+      ]
+    },
+    {
+      "NodeId": "4:3",
+      "NodeName": "ML Task Configuration",
+      "Remark": "",
+      "Directory": "C:\\Users\\RW\\NPP\\SessionHistory\\2026-10-27_20_26_48_6c3694\\\u591A\u5206\u7C7B\u5668\u57FA\u51C6\u4E0E\u8C03\u4F18\\\u5DE5\u4F5C\u6D41\u603B\u7ED3\\ML Task Configuration_4",
+      "Files": [],
+      "Ports": [
+        {
+          "PortName": "Variable Outport",
+          "PortType": "Flow Variable",
+          "FileName": ""
+        },
+        {
+          "PortName": "Training Data",
+          "PortType": "DataTable",
+          "FileName": ""
+        },
+        {
+          "PortName": "Validation Data",
+          "PortType": "DataTable",
+          "FileName": ""
+        },
+        {
+          "PortName": "ML Task Info",
+          "PortType": "Json",
+          "FileName": ""
+        }
+      ]
+    },
+    {
+      "NodeId": "4:4",
+      "NodeName": "Random Forest Classifier",
+      "Remark": "",
+      "Directory": "C:\\Users\\RW\\NPP\\SessionHistory\\2026-10-27_20_26_48_6c3694\\\u591A\u5206\u7C7B\u5668\u57FA\u51C6\u4E0E\u8C03\u4F18\\\u5DE5\u4F5C\u6D41\u603B\u7ED3\\Random Forest Classifier",
+      "Files": [
+        "\u6A21\u578B/Random Forest Classifier_Model.pkl"
+      ],
+      "Ports": [
+        {
+          "PortName": "Variable Outport",
+          "PortType": "Flow Variable",
+          "FileName": ""
+        },
+        {
+          "PortName": "Model",
+          "PortType": "ModelPklURI",
+          "FileName": "Random Forest Classifier_Model.pkl"
+        },
+        {
+          "PortName": "ML Task Info",
+          "PortType": "Json",
+          "FileName": ""
+        }
+      ]
+    },
+    {
+      "NodeId": "4:5",
+      "NodeName": "SVM Classifier",
+      "Remark": "",
+      "Directory": "C:\\Users\\RW\\NPP\\SessionHistory\\2026-10-27_20_26_48_6c3694\\\u591A\u5206\u7C7B\u5668\u57FA\u51C6\u4E0E\u8C03\u4F18\\\u5DE5\u4F5C\u6D41\u603B\u7ED3\\SVM Classifier_4_5",
+      "Files": [
+        "\u6A21\u578B/SVM Classifier_Model.pkl"
+      ],
+      "Ports": [
+        {
+          "PortName": "Variable Outport",
+          "PortType": "Flow Variable",
+          "FileName": ""
+        },
+        {
+          "PortName": "Model",
+          "PortType": "ModelPklURI",
+          "FileName": "SVM Classifier_Model.pkl"
+        },
+        {
+          "PortName": "ML Task Info",
+          "PortType": "Json",
+          "FileName": ""
+        }
+      ]
+    },
+    {
+      "NodeId": "4:6",
+      "NodeName": "Logistic Regression",
+      "Remark": "",
+      "Directory": "C:\\Users\\RW\\NPP\\SessionHistory\\2026-10-27_20_26_48_6c3694\\\u591A\u5206\u7C7B\u5668\u57FA\u51C6\u4E0E\u8C03\u4F18\\\u5DE5\u4F5C\u6D41\u603B\u7ED3\\Logistic Regression_4_6",
+      "Files": [
+        "\u6A21\u578B/Logistic Regression_Model.pkl"
+      ],
+      "Ports": [
+        {
+          "PortName": "Variable Outport",
+          "PortType": "Flow Variable",
+          "FileName": ""
+        },
+        {
+          "PortName": "Model",
+          "PortType": "ModelPklURI",
+          "FileName": "Logistic Regression_Model.pkl"
+        },
+        {
+          "PortName": "ML Task Info",
+          "PortType": "Json",
+          "FileName": ""
+        }
+      ]
+    },
+    {
+      "NodeId": "4:7",
+      "NodeName": "CatBoost Classifier",
+      "Remark": "",
+      "Directory": "C:\\Users\\RW\\NPP\\SessionHistory\\2026-10-27_20_26_48_6c3694\\\u591A\u5206\u7C7B\u5668\u57FA\u51C6\u4E0E\u8C03\u4F18\\\u5DE5\u4F5C\u6D41\u603B\u7ED3\\CatBoost Classifier_4_7",
+      "Files": [
+        "\u6A21\u578B/CatBoost Classifier_Model.pkl"
+      ],
+      "Ports": [
+        {
+          "PortName": "Variable Outport",
+          "PortType": "Flow Variable",
+          "FileName": ""
+        },
+        {
+          "PortName": "Model",
+          "PortType": "ModelPklURI",
+          "FileName": "CatBoost Classifier_Model.pkl"
+        },
+        {
+          "PortName": "ML Task Info",
+          "PortType": "Json",
+          "FileName": ""
+        }
+      ]
+    },
+    {
+      "NodeId": "4:8",
+      "NodeName": "ML Prediction",
+      "Remark": "",
+      "Directory": "C:\\Users\\RW\\NPP\\SessionHistory\\2026-10-27_20_26_48_6c3694\\\u591A\u5206\u7C7B\u5668\u57FA\u51C6\u4E0E\u8C03\u4F18\\\u5DE5\u4F5C\u6D41\u603B\u7ED3\\ML Prediction_4_8",
+      "Files": [],
+      "Ports": [
+        {
+          "PortName": "Variable Outport",
+          "PortType": "Flow Variable",
+          "FileName": ""
+        },
+        {
+          "PortName": "Predictions",
+          "PortType": "DataTable",
+          "FileName": ""
+        },
+        {
+          "PortName": "Predict Info",
+          "PortType": "Json",
+          "FileName": ""
+        }
+      ]
+    },
+    {
+      "NodeId": "4:9",
+      "NodeName": "ML Prediction",
+      "Remark": "",
+      "Directory": "C:\\Users\\RW\\NPP\\SessionHistory\\2026-10-27_20_26_48_6c3694\\\u591A\u5206\u7C7B\u5668\u57FA\u51C6\u4E0E\u8C03\u4F18\\\u5DE5\u4F5C\u6D41\u603B\u7ED3\\ML Prediction_4_9",
+      "Files": [],
+      "Ports": [
+        {
+          "PortName": "Variable Outport",
+          "PortType": "Flow Variable",
+          "FileName": ""
+        },
+        {
+          "PortName": "Predictions",
+          "PortType": "DataTable",
+          "FileName": ""
+        },
+        {
+          "PortName": "Predict Info",
+          "PortType": "Json",
+          "FileName": ""
+        }
+      ]
+    },
+    {
+      "NodeId": "4:10",
+      "NodeName": "ML Prediction",
+      "Remark": "",
+      "Directory": "C:\\Users\\RW\\NPP\\SessionHistory\\2026-10-27_20_26_48_6c3694\\\u591A\u5206\u7C7B\u5668\u57FA\u51C6\u4E0E\u8C03\u4F18\\\u5DE5\u4F5C\u6D41\u603B\u7ED3\\ML Prediction_4_10",
+      "Files": [],
+      "Ports": [
+        {
+          "PortName": "Variable Outport",
+          "PortType": "Flow Variable",
+          "FileName": ""
+        },
+        {
+          "PortName": "Predictions",
+          "PortType": "DataTable",
+          "FileName": ""
+        },
+        {
+          "PortName": "Predict Info",
+          "PortType": "Json",
+          "FileName": ""
+        }
+      ]
+    },
+    {
+      "NodeId": "4:11",
+      "NodeName": "ML Prediction",
+      "Remark": "",
+      "Directory": "C:\\Users\\RW\\NPP\\SessionHistory\\2026-10-27_20_26_48_6c3694\\\u591A\u5206\u7C7B\u5668\u57FA\u51C6\u4E0E\u8C03\u4F18\\\u5DE5\u4F5C\u6D41\u603B\u7ED3\\ML Prediction_4_11",
+      "Files": [],
+      "Ports": [
+        {
+          "PortName": "Variable Outport",
+          "PortType": "Flow Variable",
+          "FileName": ""
+        },
+        {
+          "PortName": "Predictions",
+          "PortType": "DataTable",
+          "FileName": ""
+        },
+        {
+          "PortName": "Predict Info",
+          "PortType": "Json",
+          "FileName": ""
+        }
+      ]
+    },
+    {
+      "NodeId": "4:12",
+      "NodeName": "ML Evaluation",
+      "Remark": "",
+      "Directory": "C:\\Users\\RW\\NPP\\SessionHistory\\2026-10-27_20_26_48_6c3694\\\u591A\u5206\u7C7B\u5668\u57FA\u51C6\u4E0E\u8C03\u4F18\\\u5DE5\u4F5C\u6D41\u603B\u7ED3\\ML Evaluation_4_12",
+      "Files": [],
+      "Ports": [
+        {
+          "PortName": "Variable Outport",
+          "PortType": "Flow Variable",
+          "FileName": ""
+        },
+        {
+          "PortName": "Scores",
+          "PortType": "DataTable",
+          "FileName": ""
+        }
+      ]
+    },
+    {
+      "NodeId": "4:13",
+      "NodeName": "ML Evaluation",
+      "Remark": "",
+      "Directory": "C:\\Users\\RW\\NPP\\SessionHistory\\2026-10-27_20_26_48_6c3694\\\u591A\u5206\u7C7B\u5668\u57FA\u51C6\u4E0E\u8C03\u4F18\\\u5DE5\u4F5C\u6D41\u603B\u7ED3\\ML Evaluation_4_13",
+      "Files": [],
+      "Ports": [
+        {
+          "PortName": "Variable Outport",
+          "PortType": "Flow Variable",
+          "FileName": ""
+        },
+        {
+          "PortName": "Scores",
+          "PortType": "DataTable",
+          "FileName": ""
+        }
+      ]
+    },
+    {
+      "NodeId": "4:14",
+      "NodeName": "ML Evaluation",
+      "Remark": "",
+      "Directory": "C:\\Users\\RW\\NPP\\SessionHistory\\2026-10-27_20_26_48_6c3694\\\u591A\u5206\u7C7B\u5668\u57FA\u51C6\u4E0E\u8C03\u4F18\\\u5DE5\u4F5C\u6D41\u603B\u7ED3\\ML Evaluation_4_14",
+      "Files": [],
+      "Ports": [
+        {
+          "PortName": "Variable Outport",
+          "PortType": "Flow Variable",
+          "FileName": ""
+        },
+        {
+          "PortName": "Scores",
+          "PortType": "DataTable",
+          "FileName": ""
+        }
+      ]
+    },
+    {
+      "NodeId": "4:15",
+      "NodeName": "ML Evaluation",
+      "Remark": "",
+      "Directory": "C:\\Users\\RW\\NPP\\SessionHistory\\2026-10-27_20_26_48_6c3694\\\u591A\u5206\u7C7B\u5668\u57FA\u51C6\u4E0E\u8C03\u4F18\\\u5DE5\u4F5C\u6D41\u603B\u7ED3\\ML Evaluation_4_15",
+      "Files": [],
+      "Ports": [
+        {
+          "PortName": "Variable Outport",
+          "PortType": "Flow Variable",
+          "FileName": ""
+        },
+        {
+          "PortName": "Scores",
+          "PortType": "DataTable",
+          "FileName": ""
+        }
+      ]
+    },
+    {
+      "NodeId": "4:16",
+      "NodeName": "ML Confusion Matrix",
+      "Remark": "",
+      "Directory": "C:\\Users\\RW\\NPP\\SessionHistory\\2026-10-27_20_26_48_6c3694\\\u591A\u5206\u7C7B\u5668\u57FA\u51C6\u4E0E\u8C03\u4F18\\\u5DE5\u4F5C\u6D41\u603B\u7ED3\\ML Confusion Matrix_4_16",
+      "Files": [],
+      "Ports": [
+        {
+          "PortName": "Variable Outport",
+          "PortType": "Flow Variable",
+          "FileName": ""
+        },
+        {
+          "PortName": "Confusion Matrix",
+          "PortType": "DataTable",
+          "FileName": ""
+        }
+      ]
+    },
+    {
+      "NodeId": "4:17",
+      "NodeName": "ML Confusion Matrix",
+      "Remark": "",
+      "Directory": "C:\\Users\\RW\\NPP\\SessionHistory\\2026-10-27_20_26_48_6c3694\\\u591A\u5206\u7C7B\u5668\u57FA\u51C6\u4E0E\u8C03\u4F18\\\u5DE5\u4F5C\u6D41\u603B\u7ED3\\ML Confusion Matrix_4_17",
+      "Files": [],
+      "Ports": [
+        {
+          "PortName": "Variable Outport",
+          "PortType": "Flow Variable",
+          "FileName": ""
+        },
+        {
+          "PortName": "Confusion Matrix",
+          "PortType": "DataTable",
+          "FileName": ""
+        }
+      ]
+    },
+    {
+      "NodeId": "4:18",
+      "NodeName": "ML Confusion Matrix",
+      "Remark": "",
+      "Directory": "C:\\Users\\RW\\NPP\\SessionHistory\\2026-10-27_20_26_48_6c3694\\\u591A\u5206\u7C7B\u5668\u57FA\u51C6\u4E0E\u8C03\u4F18\\\u5DE5\u4F5C\u6D41\u603B\u7ED3\\ML Confusion Matrix_4_18",
+      "Files": [],
+      "Ports": [
+        {
+          "PortName": "Variable Outport",
+          "PortType": "Flow Variable",
+          "FileName": ""
+        },
+        {
+          "PortName": "Confusion Matrix",
+          "PortType": "DataTable",
+          "FileName": ""
+        }
+      ]
+    },
+    {
+      "NodeId": "4:19",
+      "NodeName": "ML Confusion Matrix",
+      "Remark": "",
+      "Directory": "C:\\Users\\RW\\NPP\\SessionHistory\\2026-10-27_20_26_48_6c3694\\\u591A\u5206\u7C7B\u5668\u57FA\u51C6\u4E0E\u8C03\u4F18\\\u5DE5\u4F5C\u6D41\u603B\u7ED3\\ML Confusion Matrix_4_19",
+      "Files": [],
+      "Ports": [
+        {
+          "PortName": "Variable Outport",
+          "PortType": "Flow Variable",
+          "FileName": ""
+        },
+        {
+          "PortName": "Confusion Matrix",
+          "PortType": "DataTable",
+          "FileName": ""
+        }
+      ]
+    },
+    {
+      "NodeId": "4:20",
+      "NodeName": "CSV Writer",
+      "Remark": "",
+      "Directory": "C:\\Users\\RW\\NPP\\SessionHistory\\2026-10-27_20_26_48_6c3694\\\u591A\u5206\u7C7B\u5668\u57FA\u51C6\u4E0E\u8C03\u4F18\\\u5DE5\u4F5C\u6D41\u603B\u7ED3\\CSV Writer_4_20",
+      "Files": [],
+      "Ports": [
+        {
+          "PortName": "Variable Outport",
+          "PortType": "Flow Variable",
+          "FileName": ""
+        },
+        {
+          "PortName": "resource:Npp.Core.Example.NodeFields.CSVWriter_OutputArtifacts",
+          "PortType": "ArtifactGroup",
+          "FileName": ""
+        }
+      ]
+    },
+    {
+      "NodeId": "4:21",
+      "NodeName": "CSV Writer",
+      "Remark": "",
+      "Directory": "C:\\Users\\RW\\NPP\\SessionHistory\\2026-10-27_20_26_48_6c3694\\\u591A\u5206\u7C7B\u5668\u57FA\u51C6\u4E0E\u8C03\u4F18\\\u5DE5\u4F5C\u6D41\u603B\u7ED3\\CSV Writer_4_21",
+      "Files": [],
+      "Ports": [
+        {
+          "PortName": "Variable Outport",
+          "PortType": "Flow Variable",
+          "FileName": ""
+        },
+        {
+          "PortName": "resource:Npp.Core.Example.NodeFields.CSVWriter_OutputArtifacts",
+          "PortType": "ArtifactGroup",
+          "FileName": ""
+        }
+      ]
+    },
+    {
+      "NodeId": "4:22",
+      "NodeName": "CSV Writer",
+      "Remark": "",
+      "Directory": "C:\\Users\\RW\\NPP\\SessionHistory\\2026-10-27_20_26_48_6c3694\\\u591A\u5206\u7C7B\u5668\u57FA\u51C6\u4E0E\u8C03\u4F18\\\u5DE5\u4F5C\u6D41\u603B\u7ED3\\CSV Writer_4_22",
+      "Files": [],
+      "Ports": [
+        {
+          "PortName": "Variable Outport",
+          "PortType": "Flow Variable",
+          "FileName": ""
+        },
+        {
+          "PortName": "resource:Npp.Core.Example.NodeFields.CSVWriter_OutputArtifacts",
+          "PortType": "ArtifactGroup",
+          "FileName": ""
+        }
+      ]
+    },
+    {
+      "NodeId": "4:23",
+      "NodeName": "CSV Writer",
+      "Remark": "",
+      "Directory": "C:\\Users\\RW\\NPP\\SessionHistory\\2026-10-27_20_26_48_6c3694\\\u591A\u5206\u7C7B\u5668\u57FA\u51C6\u4E0E\u8C03\u4F18\\\u5DE5\u4F5C\u6D41\u603B\u7ED3\\CSV Writer_4_23",
+      "Files": [],
+      "Ports": [
+        {
+          "PortName": "Variable Outport",
+          "PortType": "Flow Variable",
+          "FileName": ""
+        },
+        {
+          "PortName": "resource:Npp.Core.Example.NodeFields.CSVWriter_OutputArtifacts",
+          "PortType": "ArtifactGroup",
+          "FileName": ""
+        }
+      ]
+    },
+    {
+      "NodeId": "4:24",
+      "NodeName": "CSV Writer",
+      "Remark": "",
+      "Directory": "C:\\Users\\RW\\NPP\\SessionHistory\\2026-10-27_20_26_48_6c3694\\\u591A\u5206\u7C7B\u5668\u57FA\u51C6\u4E0E\u8C03\u4F18\\\u5DE5\u4F5C\u6D41\u603B\u7ED3\\CSV Writer_4_24",
+      "Files": [],
+      "Ports": [
+        {
+          "PortName": "Variable Outport",
+          "PortType": "Flow Variable",
+          "FileName": ""
+        },
+        {
+          "PortName": "resource:Npp.Core.Example.NodeFields.CSVWriter_OutputArtifacts",
+          "PortType": "ArtifactGroup",
+          "FileName": ""
+        }
+      ]
+    },
+    {
+      "NodeId": "4:25",
+      "NodeName": "CSV Writer",
+      "Remark": "",
+      "Directory": "C:\\Users\\RW\\NPP\\SessionHistory\\2026-10-27_20_26_48_6c3694\\\u591A\u5206\u7C7B\u5668\u57FA\u51C6\u4E0E\u8C03\u4F18\\\u5DE5\u4F5C\u6D41\u603B\u7ED3\\CSV Writer_4_25",
+      "Files": [],
+      "Ports": [
+        {
+          "PortName": "Variable Outport",
+          "PortType": "Flow Variable",
+          "FileName": ""
+        },
+        {
+          "PortName": "resource:Npp.Core.Example.NodeFields.CSVWriter_OutputArtifacts",
+          "PortType": "ArtifactGroup",
+          "FileName": ""
+        }
+      ]
+    },
+    {
+      "NodeId": "4:26",
+      "NodeName": "CSV Writer",
+      "Remark": "",
+      "Directory": "C:\\Users\\RW\\NPP\\SessionHistory\\2026-10-27_20_26_48_6c3694\\\u591A\u5206\u7C7B\u5668\u57FA\u51C6\u4E0E\u8C03\u4F18\\\u5DE5\u4F5C\u6D41\u603B\u7ED3\\CSV Writer_4_26",
+      "Files": [],
+      "Ports": [
+        {
+          "PortName": "Variable Outport",
+          "PortType": "Flow Variable",
+          "FileName": ""
+        },
+        {
+          "PortName": "resource:Npp.Core.Example.NodeFields.CSVWriter_OutputArtifacts",
+          "PortType": "ArtifactGroup",
+          "FileName": ""
+        }
+      ]
+    },
+    {
+      "NodeId": "4:27",
+      "NodeName": "CSV Writer",
+      "Remark": "",
+      "Directory": "C:\\Users\\RW\\NPP\\SessionHistory\\2026-10-27_20_26_48_6c3694\\\u591A\u5206\u7C7B\u5668\u57FA\u51C6\u4E0E\u8C03\u4F18\\\u5DE5\u4F5C\u6D41\u603B\u7ED3\\CSV Writer_4_27",
+      "Files": [],
+      "Ports": [
+        {
+          "PortName": "Variable Outport",
+          "PortType": "Flow Variable",
+          "FileName": ""
+        },
+        {
+          "PortName": "resource:Npp.Core.Example.NodeFields.CSVWriter_OutputArtifacts",
+          "PortType": "ArtifactGroup",
+          "FileName": ""
+        }
+      ]
+    },
+    {
+      "NodeId": "4:28",
+      "NodeName": "Joiner",
+      "Remark": "",
+      "Directory": "C:\\Users\\RW\\NPP\\SessionHistory\\2026-10-27_20_26_48_6c3694\\\u591A\u5206\u7C7B\u5668\u57FA\u51C6\u4E0E\u8C03\u4F18\\\u5DE5\u4F5C\u6D41\u603B\u7ED3\\Joiner_4_28",
+      "Files": [],
+      "Ports": [
+        {
+          "PortName": "Variable Outport",
+          "PortType": "Flow Variable",
+          "FileName": ""
+        },
+        {
+          "PortName": "resource:Npp.Base.NodeFields.Joiner3Node_OutputJoinResult",
+          "PortType": "DataTable",
+          "FileName": ""
+        },
+        {
+          "PortName": "resource:Npp.Base.NodeFields.Joiner3Node_OutputLeftUnmatched",
+          "PortType": "DataTable",
+          "FileName": ""
+        },
+        {
+          "PortName": "resource:Npp.Base.NodeFields.Joiner3Node_OutputRightUnmatched",
+          "PortType": "DataTable",
+          "FileName": ""
+        }
+      ]
+    },
+    {
+      "NodeId": "4:29",
+      "NodeName": "Joiner",
+      "Remark": "",
+      "Directory": "C:\\Users\\RW\\NPP\\SessionHistory\\2026-10-27_20_26_48_6c3694\\\u591A\u5206\u7C7B\u5668\u57FA\u51C6\u4E0E\u8C03\u4F18\\\u5DE5\u4F5C\u6D41\u603B\u7ED3\\Joiner_4_29",
+      "Files": [],
+      "Ports": [
+        {
+          "PortName": "Variable Outport",
+          "PortType": "Flow Variable",
+          "FileName": ""
+        },
+        {
+          "PortName": "resource:Npp.Base.NodeFields.Joiner3Node_OutputJoinResult",
+          "PortType": "DataTable",
+          "FileName": ""
+        },
+        {
+          "PortName": "resource:Npp.Base.NodeFields.Joiner3Node_OutputLeftUnmatched",
+          "PortType": "DataTable",
+          "FileName": ""
+        },
+        {
+          "PortName": "resource:Npp.Base.NodeFields.Joiner3Node_OutputRightUnmatched",
+          "PortType": "DataTable",
+          "FileName": ""
+        }
+      ]
+    },
+    {
+      "NodeId": "4:30",
+      "NodeName": "Joiner",
+      "Remark": "",
+      "Directory": "C:\\Users\\RW\\NPP\\SessionHistory\\2026-10-27_20_26_48_6c3694\\\u591A\u5206\u7C7B\u5668\u57FA\u51C6\u4E0E\u8C03\u4F18\\\u5DE5\u4F5C\u6D41\u603B\u7ED3\\Joiner_4_30",
+      "Files": [],
+      "Ports": [
+        {
+          "PortName": "Variable Outport",
+          "PortType": "Flow Variable",
+          "FileName": ""
+        },
+        {
+          "PortName": "resource:Npp.Base.NodeFields.Joiner3Node_OutputJoinResult",
+          "PortType": "DataTable",
+          "FileName": ""
+        },
+        {
+          "PortName": "resource:Npp.Base.NodeFields.Joiner3Node_OutputLeftUnmatched",
+          "PortType": "DataTable",
+          "FileName": ""
+        },
+        {
+          "PortName": "resource:Npp.Base.NodeFields.Joiner3Node_OutputRightUnmatched",
+          "PortType": "DataTable",
+          "FileName": ""
+        }
+      ]
+    },
+    {
+      "NodeId": "4:31",
+      "NodeName": "CSV Writer",
+      "Remark": "",
+      "Directory": "C:\\Users\\RW\\NPP\\SessionHistory\\2026-10-27_20_26_48_6c3694\\\u591A\u5206\u7C7B\u5668\u57FA\u51C6\u4E0E\u8C03\u4F18\\\u5DE5\u4F5C\u6D41\u603B\u7ED3\\CSV Writer_4_31",
+      "Files": [],
+      "Ports": [
+        {
+          "PortName": "Variable Outport",
+          "PortType": "Flow Variable",
+          "FileName": ""
+        },
+        {
+          "PortName": "resource:Npp.Core.Example.NodeFields.CSVWriter_OutputArtifacts",
+          "PortType": "ArtifactGroup",
+          "FileName": ""
+        }
+      ]
+    },
+    {
+      "NodeId": "4:32",
+      "NodeName": "Reshape Table",
+      "Remark": "",
+      "Directory": "C:\\Users\\RW\\NPP\\SessionHistory\\2026-10-27_20_26_48_6c3694\\\u591A\u5206\u7C7B\u5668\u57FA\u51C6\u4E0E\u8C03\u4F18\\\u5DE5\u4F5C\u6D41\u603B\u7ED3\\Reshape Table_4_32",
+      "Files": [],
+      "Ports": [
+        {
+          "PortName": "Variable Outport",
+          "PortType": "Flow Variable",
+          "FileName": ""
+        },
+        {
+          "PortName": "resource:Npp.Node.Algorithm.DataProcessing.NodeFields.ReshapeTable_OutputTable",
+          "PortType": "DataTable",
+          "FileName": ""
+        }
+      ]
+    },
+    {
+      "NodeId": "4:33",
+      "NodeName": "Reshape Table",
+      "Remark": "",
+      "Directory": "C:\\Users\\RW\\NPP\\SessionHistory\\2026-10-27_20_26_48_6c3694\\\u591A\u5206\u7C7B\u5668\u57FA\u51C6\u4E0E\u8C03\u4F18\\\u5DE5\u4F5C\u6D41\u603B\u7ED3\\Reshape Table_4_33",
+      "Files": [],
+      "Ports": [
+        {
+          "PortName": "Variable Outport",
+          "PortType": "Flow Variable",
+          "FileName": ""
+        },
+        {
+          "PortName": "resource:Npp.Node.Algorithm.DataProcessing.NodeFields.ReshapeTable_OutputTable",
+          "PortType": "DataTable",
+          "FileName": ""
+        }
+      ]
+    },
+    {
+      "NodeId": "4:34",
+      "NodeName": "Sorter",
+      "Remark": "",
+      "Directory": "C:\\Users\\RW\\NPP\\SessionHistory\\2026-10-27_20_26_48_6c3694\\\u591A\u5206\u7C7B\u5668\u57FA\u51C6\u4E0E\u8C03\u4F18\\\u5DE5\u4F5C\u6D41\u603B\u7ED3\\Sorter_4_34",
+      "Files": [],
+      "Ports": [
+        {
+          "PortName": "Variable Outport",
+          "PortType": "Flow Variable",
+          "FileName": ""
+        },
+        {
+          "PortName": "resource:Npp.Core.Example.NodeFields.Sorter_OutputPort_OutputTable",
+          "PortType": "DataTable",
+          "FileName": ""
+        }
+      ]
+    },
+    {
+      "NodeId": "4:35",
+      "NodeName": "Table Cropper",
+      "Remark": "",
+      "Directory": "C:\\Users\\RW\\NPP\\SessionHistory\\2026-10-27_20_26_48_6c3694\\\u591A\u5206\u7C7B\u5668\u57FA\u51C6\u4E0E\u8C03\u4F18\\\u5DE5\u4F5C\u6D41\u603B\u7ED3\\Table Cropper_4_35",
+      "Files": [],
+      "Ports": [
+        {
+          "PortName": "Variable Outport",
+          "PortType": "Flow Variable",
+          "FileName": ""
+        },
+        {
+          "PortName": "resource:Npp.Base.NodeFields.TableCropperNode_OutputTable",
+          "PortType": "DataTable",
+          "FileName": ""
+        }
+      ]
+    },
+    {
+      "NodeId": "4:36",
+      "NodeName": "CSV Writer",
+      "Remark": "",
+      "Directory": "C:\\Users\\RW\\NPP\\SessionHistory\\2026-10-27_20_26_48_6c3694\\\u591A\u5206\u7C7B\u5668\u57FA\u51C6\u4E0E\u8C03\u4F18\\\u5DE5\u4F5C\u6D41\u603B\u7ED3\\CSV Writer_4_36",
+      "Files": [],
+      "Ports": [
+        {
+          "PortName": "Variable Outport",
+          "PortType": "Flow Variable",
+          "FileName": ""
+        },
+        {
+          "PortName": "resource:Npp.Core.Example.NodeFields.CSVWriter_OutputArtifacts",
+          "PortType": "ArtifactGroup",
+          "FileName": ""
+        }
+      ]
+    },
+    {
+      "NodeId": "4:37",
+      "NodeName": "CSV Writer",
+      "Remark": "",
+      "Directory": "C:\\Users\\RW\\NPP\\SessionHistory\\2026-10-27_20_26_48_6c3694\\\u591A\u5206\u7C7B\u5668\u57FA\u51C6\u4E0E\u8C03\u4F18\\\u5DE5\u4F5C\u6D41\u603B\u7ED3\\CSV Writer_4_37",
+      "Files": [],
+      "Ports": [
+        {
+          "PortName": "Variable Outport",
+          "PortType": "Flow Variable",
+          "FileName": ""
+        },
+        {
+          "PortName": "resource:Npp.Core.Example.NodeFields.CSVWriter_OutputArtifacts",
+          "PortType": "ArtifactGroup",
+          "FileName": ""
+        }
+      ]
+    }
+  ],
+  "SkippedLargeFiles": [],
+  "Failed": []
+}

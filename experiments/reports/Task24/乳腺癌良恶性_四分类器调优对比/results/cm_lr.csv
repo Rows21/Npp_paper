@@ -1,0 +1,5 @@
+"estimator","true_class","pred_class","count"
+"Logistic Regression","0","0",89
+"Logistic Regression","0","1",1
+"Logistic Regression","1","0",4
+"Logistic Regression","1","1",49

@@ -1,0 +1,5 @@
+        chisq df    p
+age     0.188  1 0.66
+sex     2.305  1 0.13
+ph.ecog 2.054  1 0.15
+GLOBAL  4.464  3 0.22

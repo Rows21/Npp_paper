@@ -1,0 +1,89 @@
+LUNG SURVIVAL ANALYSIS
+
+Data cleaning
+                                              stage   n
+                                   Original dataset 228
+               Removed: missing requested variables   1
+ Removed: invalid time/status/sex after missingness   0
+                                    Cleaned dataset 227
+
+Sample summary
+   group   n events censored age_mean   age_sd age_median time_min_days time_median_days time_max_days
+ Overall 227    164       63 62.45815 9.092045         63             5            259.0          1022
+    Male 137    111       26 63.36496 9.168260         64            11            225.0          1022
+  Female  90     53       37 61.07778 8.847304         61             5            292.5           965
+
+ECOG counts
+    sex ph.ecog  n
+   Male       0 36
+ Female       0 27
+   Male       1 71
+ Female       1 42
+   Male       2 29
+ Female       2 21
+   Male       3  1
+ Female       3  0
+
+Kaplan-Meier summary
+  group records n.max n.start events    rmean se(rmean) median 0.95LCL 0.95UCL
+   Male     137   137     137    111 327.9460  23.00302    270     212     310
+ Female      90    90      90     53 460.6473  34.68985    426     345     524
+
+Two-sided log-rank test
+               test chi_square df    p_value
+ Two-sided log-rank   10.00817  1 0.00155847
+
+Cox regression: age + sex + ph.ecog; Efron ties; Male reference
+      term       comparison coefficient standard_error hazard_ratio  lower_95  upper_95         z
+       age   Age (per year)  0.01106676    0.009267411    1.0111282 0.9929281 1.0296620  1.194159
+ sexFemale   Female vs Male -0.55261240    0.167739054    0.5754446 0.4142130 0.7994351 -3.294477
+   ph.ecog ECOG (per point)  0.46372848    0.113577266    1.5899912 1.2726752 1.9864236  4.082934
+      p_value
+ 2.324157e-01
+ 9.860514e-04
+ 4.447067e-05
+
+Proportional hazards tests (KM transform)
+    term chi_square df   p_value
+     age  0.1879877  1 0.6645968
+     sex  2.3054372  1 0.1289220
+ ph.ecog  2.0542488  1 0.1517821
+  GLOBAL  4.4636576  3 0.2155549
+
+The global test does not detect a proportional hazards violation at the 5% level. This does not establish that hazards are proportional; consider the smooth coefficient curves and uncertainty bands as well.
+No individual term has a Schoenfeld test p-value below 0.05.
+
+Full Cox model summary
+Call:
+coxph(formula = Surv(time, status) ~ age + sex + ph.ecog, data = clean, 
+    na.action = na.fail, ties = "efron", model = TRUE, x = TRUE, 
+    y = TRUE)
+
+  n= 227, number of events= 164 
+
+               coef exp(coef)  se(coef)      z Pr(>|z|)    
+age        0.011067  1.011128  0.009267  1.194 0.232416    
+sexFemale -0.552612  0.575445  0.167739 -3.294 0.000986 ***
+ph.ecog    0.463728  1.589991  0.113577  4.083 4.45e-05 ***
+---
+Signif. codes:  0 '***' 0.001 '**' 0.01 '*' 0.05 '.' 0.1 ' ' 1
+
+          exp(coef) exp(-coef) lower .95 upper .95
+age          1.0111     0.9890    0.9929    1.0297
+sexFemale    0.5754     1.7378    0.4142    0.7994
+ph.ecog      1.5900     0.6289    1.2727    1.9864
+
+Concordance= 0.637  (se = 0.025 )
+Likelihood ratio test= 30.5  on 3 df,   p=1e-06
+Wald test            = 29.93  on 3 df,   p=1e-06
+Score (logrank) test = 30.5  on 3 df,   p=1e-06
+
+
+Cleaned variable summary
+      time            status            age            sex         ph.ecog      
+ Min.   :   5.0   Min.   :0.0000   Min.   :39.00   Male  :137   Min.   :0.0000  
+ 1st Qu.: 168.5   1st Qu.:0.0000   1st Qu.:56.00   Female: 90   1st Qu.:0.0000  
+ Median : 259.0   Median :1.0000   Median :63.00                Median :1.0000  
+ Mean   : 306.3   Mean   :0.7225   Mean   :62.46                Mean   :0.9515  
+ 3rd Qu.: 399.0   3rd Qu.:1.0000   3rd Qu.:69.00                3rd Qu.:1.0000  
+ Max.   :1022.0   Max.   :1.0000   Max.   :82.00                Max.   :3.0000  

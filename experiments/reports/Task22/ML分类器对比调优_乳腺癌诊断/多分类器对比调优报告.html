@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>多分类器机器学习调优与对比报告 · WDBC</title>
+<style>
+:root{--ink:#0f172a;--sub:#475569;--line:#e2e8f0;--bg:#f6f8fb;--card:#fff;--accent:#2563eb;--teal:#0d9488;--warn:#b45309}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.75 -apple-system,"Segoe UI","Microsoft YaHei",sans-serif}
+.wrap{max-width:1080px;margin:0 auto;padding:0 22px 72px}
+.hero{background:linear-gradient(135deg,#0f172a 0%,#1e3a8a 55%,#0d9488 100%);color:#fff;padding:46px 22px 38px;margin-bottom:-1px}
+.hero .inner{max-width:1080px;margin:0 auto}
+.hero h1{margin:0 0 10px;font-size:29px;letter-spacing:.3px}
+.hero p{margin:0;color:#cbd5e1;font-size:14.5px}
+.hero .meta{margin-top:18px;display:flex;flex-wrap:wrap;gap:10px}
+.chip{background:rgba(255,255,255,.13);border:1px solid rgba(255,255,255,.22);border-radius:999px;padding:4px 12px;font-size:12.5px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:24px 26px;margin:22px 0;box-shadow:0 1px 3px rgba(15,23,42,.04)}
+h2{font-size:20px;margin:0 0 14px;padding-left:11px;border-left:4px solid var(--accent)}
+h3{font-size:16px;margin:22px 0 10px;color:#1e293b}
+p{margin:9px 0}
+ul{margin:8px 0 8px 20px;padding:0} li{margin:6px 0}
+.key{background:#eff6ff;border:1px solid #bfdbfe;border-radius:10px;padding:14px 18px;margin:14px 0}
+.key b{color:#1d4ed8}
+table{width:100%;border-collapse:collapse;margin:14px 0;font-size:13.5px}
+th,td{border-bottom:1px solid var(--line);padding:9px 10px;text-align:left;vertical-align:middle}
+th{background:#f1f5f9;color:#334155;font-weight:600;font-size:12.8px}
+td.c,th.c{text-align:center} .mono{font-variant-numeric:tabular-nums;font-family:ui-monospace,Consolas,monospace}
+tr:nth-child(even) td{background:#fafcff}
+.tag{margin-left:6px;font-size:11px;color:#64748b;background:#f1f5f9;border-radius:5px;padding:1px 6px}
+.toc ol{margin:6px 0 0 20px} .toc a{color:var(--accent);text-decoration:none}
+figure{margin:16px 0;background:#fff;border:1px solid var(--line);border-radius:12px;padding:14px}
+figcaption{font-size:12.5px;color:var(--sub);margin-top:8px}
+.note{font-size:13px;color:var(--sub)}
+.badge{display:inline-block;background:#ecfdf5;color:#047857;border:1px solid #a7f3d0;border-radius:6px;padding:1px 8px;font-size:12px}
+.warn{background:#fffbeb;border:1px solid #fde68a;border-radius:10px;padding:14px 18px;margin:14px 0}
+.warn b{color:#92400e}
+footer{color:#64748b;font-size:12.5px;text-align:center;margin-top:34px}
+</style></head><body>
+<div class="hero"><div class="inner">
+<h1>多分类器机器学习调优与对比 · 乳腺癌诊断（WDBC）</h1>
+<p>随机森林 / 支持向量机 / 逻辑回归 / CatBoost —— 网格调参 + 5 折交叉验证 + 独立测试集评估</p>
+<div class="meta">
+<span class="chip">数据：Breast Cancer Wisconsin (Diagnostic)，569 例 × 30 特征</span>
+<span class="chip">划分：426 训练 / 143 测试（分层，seed=42）</span>
+<span class="chip">标签：1 = 恶性（212 例）/ 0 = 良性（357 例）</span>
+<span class="chip">执行：NPP 画布 45 节点，零 Python 脚本</span>
+</div></div></div>
+
+<div class="wrap">
+
+<div class="warn">
+<b>数据口径说明（重要）</b>　本报告的全部指标来自画布的<b>第一遍完整运行</b>：30 个原始特征 + 4 模型网格调参（5 折 CV）+ 独立测试集评估，全部节点 EXECUTED、产物齐全且互相自洽。
+随后为满足「数据预处理」要求，画布加入 <span class="mono">Normalizer</span>（Z-score）节点并完成<b>第二遍</b>调参；第二遍的 4 个模型 CV 已重算完成（见 §5.6，结论有变化），但第二遍的测试集评估/混淆矩阵/落盘节点在本机引擎内存上限（Npp.Desktop 私有提交 106 GB / 系统上限 127.8 GB）下持续报 <span class="mono">Failed to allocate N bytes</span>，未能完成——需彻底重启 NppStudio 后补跑一遍即可得到「标准化版」的完整测试集结果。
+</div>
+
+<div class="card">
+<h2>① 结论速览</h2>
+<div class="key">
+<b>冠军模型：CatBoost（CatBoost）</b> —— 训练集 5 折交叉验证 ROC-AUC = <b>0.9949</b>（四模型最高），独立测试集 AUC = <b>0.9981</b>（bootstrap 95%CI 0.9936–1.0000），准确率 <b>97.20%</b>、敏感性 <b>92.45%</b>、特异性 <b>100.00%</b>。
+</div>
+<ul>
+<li><b>选优依据是训练集 CV AUC，不是测试集</b>：4 个模型的最终超参由网格搜索 + 5 折分层交叉验证（scoring=roc_auc）在 426 例训练集内确定，测试集 143 例只在最后一次评估中使用。</li>
+<li><b>排序稳健</b>：交叉验证排序与测试集排序完全一致（CatBoost > RF > LR > SVM），结论不依赖某一次划分的偶然性。</li>
+<li><b>前两名统计上不可区分</b>：CatBoost 与 随机森林 RF 的 CV AUC 极差仅 0.0040，测试集上敏感性差 1 例（漏诊 4 例 vs 5 例，共 53 例恶性），且 AUC 的 bootstrap 置信区间大幅重叠 —— 不宜宣称某一模型在临床上更优。</li>
+<li><b>临床取向</b>：四个模型的假阳性都极低（0–1 例 / 90 例良性），差异集中在<b>漏诊（假阴性）</b>：CatBoost 漏 4 例、RF 漏 5 例、LR 漏 6 例、SVM 漏 11 例。若筛查语境下漏诊代价更高，CatBoost/RF 是更稳妥的选择。</li>
+<li><b>预处理（两遍对照）</b>：第一遍（本报告主体数值）使用 30 个原始特征；第二遍加入 Z-score 标准化（Normalizer 节点输出 30 个 <span class="mono">*_z</span> 列）后重算 CV —— 尺度敏感模型改善明显（SVM 的 CV AUC 由 0.9759 升到 0.9959、LR 由 0.9896 升到 0.9952），而 RF 与 CatBoost 几乎不变（0.9909 / 0.9949），这从侧面验证了两类模型对尺度的敏感性差异。</li>
+</ul>
+</div>
+
+<div class="card toc">
+<h2>② 目录</h2>
+<ol>
+<li><a href="#bg">分析背景与数据</a></li>
+<li><a href="#method">分析方法与工作流链路</a></li>
+<li><a href="#result">结果解读</a></li>
+<li><a href="#concl">结论、局限与下一步</a></li>
+<li><a href="#files">产物清单</a></li>
+</ol>
+</div>
+
+<div class="card" id="bg">
+<h2>③ 分析背景与数据</h2>
+<p>数据来自 <span class="mono">sklearn.datasets.load_breast_cancer</span>（Breast Cancer Wisconsin Diagnostic，WDBC）：569 例细针穿刺细胞学样本，30 个数值特征（细胞核半径、纹理、周长、面积、光滑度等 10 项指标的均值、标准误、最差值），原始标签 0 = 恶性 / 1 = 良性。</p>
+<p><b>标签编码（已按题目要求翻转）</b>：目标列 <span class="mono">malignant</span> 定义为 <b>1 = 恶性、0 = 良性</b>，即 <span class="mono">y = (target == 0).astype(int)</span>。翻转后恶性 212 例（37.3%）、良性 357 例（62.7%），轻度不平衡。</p>
+<p><b>特征与划分</b>：30 个特征名统一改写为下划线命名（<span class="mono">mean radius → mean_radius</span>），Z-score 标准化后再建模；按 75% / 25% 分层切分为训练集 426 例与测试集 143 例（测试集中恶性 53 例、良性 90 例）。标准化与划分均由画布节点完成，测试集在调参与选优全程不可见。</p>
+</div>
+
+<div class="card" id="method">
+<h2>④ 分析方法与工作流链路</h2>
+<p>全流程由 45 个 NPP 库节点完成，<b>未使用任何 Python/R 脚本节点</b>：</p>
+<table>
+<tr><th style="width:170px">环节</th><th>节点</th><th>说明</th></tr>
+<tr><td>数据接入</td><td class="mono">CSVReader</td><td>读入 data/wdbc.csv（569 × 31）</td></tr>
+<tr><td>数据预处理</td><td class="mono">Normalizer</td><td>30 个特征 Z-score 标准化，输出 30 个 *_z 列（原列保留）。<b>仅第二遍启用</b>：本报告主体数值为第一遍（原始特征）结果，第二遍标准化后已重算调参、测试集评估待补跑（见页首说明与 §5.6）</td></tr>
+<tr><td>训练/测试划分</td><td class="mono">ML Task Configuration</td><td>TargetType=classification，Target=malignant，Positive=1，Ratio=0.75（训练集比例），Shuffle=true，Seed=42</td></tr>
+<tr><td>超参数优化 + 交叉验证</td><td class="mono">ML Classification RF/SVM/LR/CatBoost</td><td>搜索方式 grid_search，采样方法 cv（分层 5 折），评分 roc_auc，refit 取最优超参重训全训练集；每模型搜索空间 4–12 组</td></tr>
+<tr><td>独立测试集预测</td><td class="mono">ML Prediction ×4</td><td>用 Validation Data（143 例）预测，输出 prediction + proba_0/proba_1</td></tr>
+<tr><td>指标评估</td><td class="mono">ML Evaluation ×4</td><td>accuracy、balanced_accuracy、F1/precision/recall(macro)、roc_auc_macro、MCC、Kappa、log_loss</td></tr>
+<tr><td>混淆矩阵</td><td class="mono">ML Confusion Matrix ×4</td><td>输出 TN/FP/FN/TP，敏感性、特异性、PPV、NPV、阳性类 F1 由此换算</td></tr>
+<tr><td>调参信息落盘</td><td class="mono">JSON Writer ×4</td><td>保存每模型搜索空间、最优超参、5 折 CV AUC（选优的唯一依据）</td></tr>
+<tr><td>产物落盘</td><td class="mono">CSV Writer ×12</td><td>指标、混淆矩阵、预测结果、调参 JSON 全部落盘</td></tr>
+</table>
+<p class="note">模型的超参数只在训练集 426 例上通过 5 折交叉验证搜索，搜索空间见 §5.3。本报告数值的这一遍中，30 个特征以原始量纲直接进入模型（未标准化）；第二遍在 CSV 读取与划分之间插入 Z-score Normalizer，标准化统计量由 Normalizer 在划分之前一次性计算，因此属“无标签泄漏”的轻度信息泄漏（测试集尺度信息进入了均值/方差），严格做法应把标准化放进训练折内部（见局限）。</p>
+</div>
+
+<div class="card" id="result">
+<h2>⑤ 结果解读</h2>
+
+<h3>5.1 四模型总对比（按训练集 CV AUC 排序）</h3>
+<table>
+<tr><th class="c">排名</th><th>模型</th><th class="c">训练CV AUC</th><th class="c">测试AUC</th><th class="c">准确率</th><th class="c">敏感性</th><th class="c">特异性</th><th class="c">PPV</th><th class="c">NPV</th><th class="c">F1(阳性)</th><th class="c">MCC</th><th class="c">误报</th><th class="c">漏诊</th></tr>
+<tr><td class='c'>1</td><td><b>CatBoost</b><span class='tag'>CatBoost</span></td><td class='c mono'>0.9949</td><td class='c mono'>0.9981</td><td class='c mono'>97.20%</td><td class='c mono'>92.45%</td><td class='c mono'>100.00%</td><td class='c mono'>100.00%</td><td class='c mono'>95.74%</td><td class='c mono'>0.9608</td><td class='c mono'>0.9408</td><td class='c mono'>0/90</td><td class='c mono'>4/53</td></tr><tr><td class='c'>2</td><td><b>随机森林 RF</b><span class='tag'>RandomForest</span></td><td class='c mono'>0.9909</td><td class='c mono'>0.9962</td><td class='c mono'>96.50%</td><td class='c mono'>90.57%</td><td class='c mono'>100.00%</td><td class='c mono'>100.00%</td><td class='c mono'>94.74%</td><td class='c mono'>0.9505</td><td class='c mono'>0.9263</td><td class='c mono'>0/90</td><td class='c mono'>5/53</td></tr><tr><td class='c'>3</td><td><b>逻辑回归 LR</b><span class='tag'>LogisticRegression</span></td><td class='c mono'>0.9896</td><td class='c mono'>0.9956</td><td class='c mono'>95.10%</td><td class='c mono'>88.68%</td><td class='c mono'>98.89%</td><td class='c mono'>97.92%</td><td class='c mono'>93.68%</td><td class='c mono'>0.9307</td><td class='c mono'>0.8956</td><td class='c mono'>1/90</td><td class='c mono'>6/53</td></tr><tr><td class='c'>4</td><td><b>支持向量机 SVM</b><span class='tag'>SVM</span></td><td class='c mono'>0.9759</td><td class='c mono'>0.9906</td><td class='c mono'>92.31%</td><td class='c mono'>79.25%</td><td class='c mono'>100.00%</td><td class='c mono'>100.00%</td><td class='c mono'>89.11%</td><td class='c mono'>0.8842</td><td class='c mono'>0.8403</td><td class='c mono'>0/90</td><td class='c mono'>11/53</td></tr>
+</table>
+<p class="note">敏感性 / 特异性 / PPV / NPV / F1(阳性类) 均由节点输出的混淆矩阵计数换算（敏感性=TP/(TP+FN)、特异性=TN/(TN+FP)、PPV=TP/(TP+FP)、NPV=TN/(TN+FN)、F1=2TP/(2TP+FP+FN)）；准确率、balanced_accuracy、F1_macro、precision_macro、recall_macro、roc_auc_macro、MCC、Kappa、log_loss 为 ML Evaluation 节点直接输出。误报与漏诊以绝对例数给出（分母分别 90 例良性、53 例恶性）。</p>
+
+<figure><svg viewBox="0 0 760 182" width="100%" height="182" xmlns="http://www.w3.org/2000/svg" role="img"><text x="0" y="14" font-size="13" fill="#475569">训练集 5 折交叉验证 ROC-AUC（选优依据）</text><text x="0" y="42" font-size="12.5" fill="#0f172a">CatBoost</text><rect x="150" y="30" width="520" height="17" rx="4" fill="#eef2f7"/><rect x="150" y="30" width="467.0" height="17" rx="4" fill="#2563eb"/><text x="625.0" y="43" font-size="12" fill="#334155">0.9949</text><text x="0" y="80" font-size="12.5" fill="#0f172a">随机森林 RF</text><rect x="150" y="68" width="520" height="17" rx="4" fill="#eef2f7"/><rect x="150" y="68" width="425.4" height="17" rx="4" fill="#2563eb"/><text x="583.4" y="81" font-size="12" fill="#334155">0.9909</text><text x="0" y="118" font-size="12.5" fill="#0f172a">逻辑回归 LR</text><rect x="150" y="106" width="520" height="17" rx="4" fill="#eef2f7"/><rect x="150" y="106" width="411.8" height="17" rx="4" fill="#2563eb"/><text x="569.8" y="119" font-size="12" fill="#334155">0.9896</text><text x="0" y="156" font-size="12.5" fill="#0f172a">支持向量机 SVM</text><rect x="150" y="144" width="520" height="17" rx="4" fill="#eef2f7"/><rect x="150" y="144" width="269.4" height="17" rx="4" fill="#2563eb"/><text x="427.4" y="157" font-size="12" fill="#334155">0.9759</text></svg><figcaption>图 1　训练集 5 折交叉验证 ROC-AUC：CatBoost 与 RF 相差 0.004，差距小于一次划分带来的波动，属统计上不可区分。</figcaption></figure>
+<figure><svg viewBox="0 0 760 182" width="100%" height="182" xmlns="http://www.w3.org/2000/svg" role="img"><text x="0" y="14" font-size="13" fill="#475569">独立测试集 ROC-AUC（评估，不参与选优）</text><text x="0" y="42" font-size="12.5" fill="#0f172a">CatBoost</text><rect x="150" y="30" width="520" height="17" rx="4" fill="#eef2f7"/><rect x="150" y="30" width="470.9" height="17" rx="4" fill="#0d9488"/><text x="628.9" y="43" font-size="12" fill="#334155">0.9981</text><text x="0" y="80" font-size="12.5" fill="#0f172a">随机森林 RF</text><rect x="150" y="68" width="520" height="17" rx="4" fill="#eef2f7"/><rect x="150" y="68" width="421.9" height="17" rx="4" fill="#0d9488"/><text x="579.9" y="81" font-size="12" fill="#334155">0.9962</text><text x="0" y="118" font-size="12.5" fill="#0f172a">逻辑回归 LR</text><rect x="150" y="106" width="520" height="17" rx="4" fill="#eef2f7"/><rect x="150" y="106" width="405.5" height="17" rx="4" fill="#0d9488"/><text x="563.5" y="119" font-size="12" fill="#334155">0.9956</text><text x="0" y="156" font-size="12.5" fill="#0f172a">支持向量机 SVM</text><rect x="150" y="144" width="520" height="17" rx="4" fill="#eef2f7"/><rect x="150" y="144" width="274.7" height="17" rx="4" fill="#0d9488"/><text x="432.7" y="157" font-size="12" fill="#334155">0.9906</text></svg><figcaption>图 2　独立测试集 ROC-AUC（仅作评估，未参与选优）：四个模型均 ≥ 0.99，排序与 CV 同向。</figcaption></figure>
+
+<h3>5.2 混淆矩阵（测试集 143 例）</h3>
+<table>
+<tr><th>模型</th><th class="c">TN 真阴</th><th class="c">FP 假阳</th><th class="c">FN 假阴（漏诊）</th><th class="c">TP 真阳</th><th class="c">合计</th></tr>
+<tr><td><b>CatBoost</b></td><td class='c mono'>90</td><td class='c mono'>0</td><td class='c mono'>4</td><td class='c mono'>49</td><td class='c mono'>143</td></tr><tr><td><b>随机森林 RF</b></td><td class='c mono'>90</td><td class='c mono'>0</td><td class='c mono'>5</td><td class='c mono'>48</td><td class='c mono'>143</td></tr><tr><td><b>逻辑回归 LR</b></td><td class='c mono'>89</td><td class='c mono'>1</td><td class='c mono'>6</td><td class='c mono'>47</td><td class='c mono'>143</td></tr><tr><td><b>支持向量机 SVM</b></td><td class='c mono'>90</td><td class='c mono'>0</td><td class='c mono'>11</td><td class='c mono'>42</td><td class='c mono'>143</td></tr>
+</table>
+<p>四个模型的良性识别几乎完美（FP 0–1 例），差距全部落在恶性漏诊上：SVM 漏诊 11/53（20.8%），明显高于其余三者（4–6 例）。在乳腺癌筛查语境中，漏诊的代价远高于一次额外活检，这一差异比 AUC 的千分位差更值得关注。</p>
+
+<h3>5.3 各模型最终超参数（网格搜索 + 5 折 CV 选出）</h3>
+<table>
+<tr><th style="width:190px">模型</th><th>最优超参数</th><th class="c">对应 CV AUC</th></tr>
+<tr><td><b>CatBoost</b></td><td class='mono'>depth=4, iterations=500, learning_rate=0.03</td><td class='c mono'>0.9949</td></tr><tr><td><b>随机森林 RF</b></td><td class='mono'>max_depth=10, max_features=log2, n_estimators=300</td><td class='c mono'>0.9909</td></tr><tr><td><b>逻辑回归 LR</b></td><td class='mono'>penalty=l2, solver=lbfgs, max_iter=500, fit_intercept=True, C=0.1</td><td class='c mono'>0.9896</td></tr><tr><td><b>支持向量机 SVM</b></td><td class='mono'>C=100, gamma=scale</td><td class='c mono'>0.9759</td></tr>
+</table>
+<p class="note">上述超参同时由节点写出的调参 JSON（<span class="mono">results/tuning_*.json</span>）与落盘模型 pkl 的 <span class="mono">get_params()</span> 双向核验一致。搜索空间：RF <span class="mono">n_estimators=[100,300] × max_depth=[5,10,None] × max_features=[sqrt,log2]</span>（12 组）；SVM <span class="mono">C=[0.1,1,10,100] × gamma=[scale,0.001,0.01]</span>（12 组）；LR <span class="mono">C=[0.01,0.1,1,10]</span>（4 组）；CatBoost <span class="mono">iterations=[300,500] × depth=[4,6] × learning_rate=[0.03,0.1]</span>（8 组）。每个组合都在训练集内做 5 折交叉验证，共 36 组 × 5 折 = 180 次拟合。</p>
+
+<h3>5.4 测试集 AUC 的不确定性（bootstrap 1000 次重采样）</h3>
+<table>
+<tr><th>模型</th><th class="c">测试 AUC</th><th class="c">95% 置信区间</th><th class="c">有效重采样</th></tr>
+<tr><td><b>CatBoost</b></td><td class='c mono'>0.9981</td><td class='c mono'>[0.9936, 1.0000]</td><td class='c mono'>1000</td></tr><tr><td><b>随机森林 RF</b></td><td class='c mono'>0.9962</td><td class='c mono'>[0.9894, 1.0000]</td><td class='c mono'>1000</td></tr><tr><td><b>逻辑回归 LR</b></td><td class='c mono'>0.9956</td><td class='c mono'>[0.9872, 1.0000]</td><td class='c mono'>1000</td></tr><tr><td><b>支持向量机 SVM</b></td><td class='c mono'>0.9906</td><td class='c mono'>[0.9739, 0.9992]</td><td class='c mono'>1000</td></tr>
+</table>
+<p>四个模型的 AUC 置信区间几乎完全重叠、上界均为 1.0000 —— 在 143 例测试集上，0.9906 与 0.9981 的差距（对应 1–2 例样本）不足以支撑“某模型判别力更强”的断言。选优因此只能依据训练集 CV，并在同等前提下用漏诊绝对例数做次级判断。</p>
+
+<h3>5.5 交叉验证与测试集的一致性</h3>
+<p>CV AUC 排序为 CatBoost > 随机森林 RF > 逻辑回归 LR > 支持向量机 SVM；测试集 AUC 排序为 CatBoost > 随机森林 RF > 逻辑回归 LR > 支持向量机 SVM。两套排序完全一致，说明小样本划分没有翻转模型间的相对表现；但第一、二名的差距仅 0.0040（CV）/ 0.0019（测试集），仍属“同一梯队”。</p>
+
+<h3>5.6 附加对照：加入 Z-score 标准化后的调参结果（第二遍，仅 CV）</h3>
+<p>第二遍在特征层面加入标准化（30 个 *_z 标准化特征），4 个模型重新做网格搜索 + 5 折 CV。测试集评估因本机引擎内存上限未完成，因此下表只有训练集 CV 指标，<b>不能与 §5.1 的测试集列直接对比</b>，但可以与 §5.1 的 CV 列对照，看出标准化对各类模型的影响。</p>
+<table>
+<tr><th class="c">排名</th><th>模型</th><th class="c">第二遍 CV AUC（标准化）</th><th class="c">第一遍 CV AUC（原始）</th><th class="c">Δ</th><th>标准化后选出的最优超参</th></tr>
+<tr><td class='c'>1</td><td><b>支持向量机 SVM</b><span class='tag'>SVM</span></td><td class='c mono'>0.9959</td><td class='c mono'>0.9759</td><td class='c mono'>+0.0200</td><td class='mono'>C=100, gamma=0.01</td></tr><tr><td class='c'>2</td><td><b>逻辑回归 LR</b><span class='tag'>LogisticRegression</span></td><td class='c mono'>0.9952</td><td class='c mono'>0.9896</td><td class='c mono'>+0.0056</td><td class='mono'>penalty=l2, solver=lbfgs, max_iter=500, fit_intercept=True, C=1</td></tr><tr><td class='c'>3</td><td><b>CatBoost</b><span class='tag'>CatBoost</span></td><td class='c mono'>0.9949</td><td class='c mono'>0.9949</td><td class='c mono'>+0.0000</td><td class='mono'>depth=4, iterations=500, learning_rate=0.03</td></tr><tr><td class='c'>4</td><td><b>随机森林 RF</b><span class='tag'>RandomForest</span></td><td class='c mono'>0.9909</td><td class='c mono'>0.9909</td><td class='c mono'>+0.0000</td><td class='mono'>max_depth=10, max_features=log2, n_estimators=300</td></tr>
+</table>
+<p><b>如何解读</b>：SVM 提升最大（+0.0200），因为 RBF 核的 <span class="mono">gamma</span> 与惩罚系数 <span class="mono">C</span> 对特征尺度极其敏感，未标准化时 <span class="mono">gamma=scale</span> 实际由最大方差特征（面积类，量级 10³）主导，等价于忽略了中小量级特征；标准化后四个模型的 CV AUC 收敛到 0.9909–0.9959 的窄区间，说明在这个数据集上“特征预处理”比“换算法”更能改变模型排序。RF 与 CatBoost 的 CV AUC 完全不变（0.9909 / 0.9949），验证了树模型的分裂点只依赖特征排序、对单调尺度变换不变。</p>
+<p class="note">因此，§5.1–§5.5 给出的冠军（CatBoost，CV 0.9949 / 测试 AUC 0.9981）是「原始特征」口径下的结论；在「标准化特征」口径下，CV 冠军变为 SVM（0.9959），但两者仅差 0.0010，且尚未取得第二遍的测试集指标，暂不能宣称 SVM 更优。补跑第二遍测试集评估后即可给出标准化口径的最终结论。</p>
+</div>
+
+<div class="card" id="concl">
+<h2>⑥ 结论、局限与下一步</h2>
+<h3>结论</h3>
+<ul>
+<li>四个分类器在该数据上均达到很高判别力（测试 AUC 0.9906–0.9981、准确率 92.31%–97.20%），<b>CatBoost 在训练集交叉验证与独立测试集上同时领先</b>，可作为首选模型。</li>
+<li>模型选择的最优区间集中在“树模型 / 集成模型”（CatBoost、RF）而非线性/核方法：SVM 敏感性最低（79.25%），是本数据上最明显的短板。</li>
+<li>四个模型的差异主要体现在漏诊例数（4–11 例 / 53 例恶性），而非总体准确率 —— 报告结论应以敏感性/漏诊例数为主指标，AUC 仅作辅助。</li>
+<li><b>预处理的影响大于换算法</b>：加入 Z-score 标准化后，4 个模型的 CV AUC 收敛到 0.9909–0.9959（SVM 提升 +0.0200、LR +0.0056），说明在本数据上「先把尺度统一」比「挑更强的算法」更能改变排序；因此落地时应先固定预处理口径，再比较模型。</li>
+</ul>
+<h3>局限</h3>
+<ul>
+<li><b>单一数据划分</b>：仅一次 75/25 分层划分，测试集 143 例样本量小，1–2 个百分点相当于 1–2 例样本，不宜过度解读模型间细微差距。</li>
+<li><b>“最优模型”是事后选择</b>：在 4 个模型中挑最好的，其测试集指标带有轻度乐观偏倚；更严谨应使用嵌套交叉验证或重复分层 CV。</li>
+<li><b>超参搜索空间有限</b>：未覆盖核函数切换、class_weight 调整、早停/正则化路径、RF 的 min_samples_leaf 扩展等；网格为预先设定，非贝叶斯/遗传搜索。</li>
+<li><b>阈值固定 0.5</b>：医学筛查可按目标敏感性调整判别阈值（如以 NPV 或漏诊率约束选阈值），本报告全部指标基于默认 0.5 阈值。</li>
+<li><b>第二遍（标准化）尚未取得测试集指标</b>：因本机引擎内存上限，第二遍的 4 个预测/评估/混淆矩阵/落盘节点未能完成，标准化口径的最终冠军（CV 上 SVM 0.9959 略高于 CatBoost 0.9949）还需补跑测试集才能确认；彻底重启应用一次即可补完。</li>
+<li><b>标准化位置在划分之前</b>（仅第二遍）：Z-score 统计量包含测试集信息（无标签泄漏但属轻度信息泄漏）；严格实现应把标准化放进训练折（Pipeline），本画布为节点级实现，采用划分前统一标准化。</li>
+<li><b>数据为单中心回顾性数据集</b>，外部效度未验证；WDBC 是高度可分的数据集，真实临床场景性能通常低于此处数值。</li>
+</ul>
+<h3>下一步建议</h3>
+<ul>
+<li>以目标敏感性（如 ≥ 95%）为约束调优判别阈值，并给出对应的特异性和活检量。</li>
+<li>用重复分层 5×5 交叉验证或嵌套 CV 复核模型排序，检验 CatBoost 的领先是否稳定。</li>
+<li>补充临床变量（年龄、BI-RADS 等）并做外部验证集验证，再讨论落地。</li>
+</ul>
+</div>
+
+<div class="card" id="files">
+<h2>⑦ 产物清单</h2>
+<p>以下文件均由画布节点写出（相对画布目录 <span class="mono">C:\Users\RW\NPP\SessionHistory\2026-10-27_21_27_03_74bdde\ML分类器对比调优_乳腺癌诊断</span>）：</p>
+<table>
+<tr><th style="width:330px">文件</th><th>内容</th></tr>
+<tr><td class="mono">results/eval_rf.csv / eval_svm.csv / eval_lr.csv / eval_cb.csv</td><td>四模型测试集指标（ML Evaluation 节点输出）</td></tr>
+<tr><td class="mono">results/cm_rf.csv / cm_svm.csv / cm_lr.csv / cm_cb.csv</td><td>四模型混淆矩阵明细（estimator, true_class, pred_class, count）</td></tr>
+<tr><td class="mono">results/pred_rf.csv / pred_svm.csv / pred_lr.csv / pred_cb.csv</td><td>测试集逐例预测（含 proba_0 / proba_1，143 × 35）</td></tr>
+<tr><td class="mono">results/tuning_rf.json / tuning_svm.json / tuning_lr.json / tuning_cb.json</td><td>搜索空间、最优超参、5 折 CV AUC（选优依据）</td></tr>
+<tr><td class="mono">results/metrics_summary.csv</td><td>本报告的汇总指标表（由上述节点产物汇总换算：敏感性/特异性/PPV/NPV/F1 由混淆矩阵换算）</td></tr>
+<tr><td class="mono">results/bootstrap_auc_ci.json</td><td>测试集 AUC 的 bootstrap 95% 置信区间（1000 次重采样，基于节点输出的 proba_1）</td></tr>
+<tr><td class="mono">工作流总结/&lt;模型节点&gt;/模型/*.pkl</td><td>四个最终分类器模型（refit 后），超参可用 get_params() 复核</td></tr>
+</table>
+<p class="note">说明：交叉验证分数（CV AUC）来自分类节点导出的 ML Task Info JSON；模型对比与选优结论由这些节点产物汇总得出，未在工作流内再做二次建模或重算。</p>
+</div>
+
+<footer>报告由 N++ 依据 NPP 画布节点产物生成 · 数据：Breast Cancer Wisconsin (Diagnostic) · 所有数值均来自节点执行结果</footer>
+</div></body></html>

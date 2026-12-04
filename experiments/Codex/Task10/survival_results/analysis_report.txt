@@ -1,0 +1,39 @@
+Cleaned lung dataset summary
+=============================
+Sample size: 227
+Events (deaths): 164
+Censored observations: 63
+Male: 137
+Female: 90
+Median follow-up time: 259.0 days
+
+Variables retained: time, event, age, sex, ph.ecog
+
+Two-sided log-rank test
+========================
+Chi-square statistic: 10.0082
+Degrees of freedom: 1
+P-value: 0.00155847
+
+Cox model formula: Surv(time, event) ~ age + sex + ph.ecog
+Concordance: 0.6371
+
+Schoenfeld residual proportional hazards tests
+===============================================
+        chisq df      p
+age     0.188  1 0.6646
+sex     2.305  1 0.1289
+ph.ecog 2.054  1 0.1518
+GLOBAL  4.464  3 0.2156
+
+Output files:
+ - cleaned_data_summary.txt
+ - cleaned_lung.csv
+ - cox_forest_plot.png
+ - cox_regression_results.csv
+ - cox_regression_summary.txt
+ - kaplan_meier_by_sex.png
+ - log_rank_test.txt
+ - proportional_hazards_tests.csv
+ - proportional_hazards_tests.txt
+ - schoenfeld_residual_diagnostics.png

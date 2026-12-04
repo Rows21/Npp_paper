@@ -1,0 +1,10 @@
+"metric","LogisticRegression"
+"accuracy",0.965035
+"balanced_accuracy",0.956709
+"kappa",0.92417
+"mcc",0.925128
+"f1_macro",0.962067
+"precision_macro",0.968495
+"recall_macro",0.956709
+"log_loss",0.077328
+"roc_auc_macro",0.996226

@@ -1,0 +1,231 @@
+{
+  "created_utc": "2026-10-21T00:21:26.976597+00:00",
+  "configuration": {
+    "output": "results",
+    "seed": 42,
+    "test_size": 0.2,
+    "outer_folds": 5,
+    "inner_folds": 3,
+    "n_iter": 12,
+    "jobs": 4
+  },
+  "data": {
+    "samples": 569,
+    "features": 30,
+    "malignant": 212,
+    "benign": 357,
+    "development_samples": 455,
+    "test_samples": 114,
+    "development_malignant": 170,
+    "test_malignant": 42,
+    "missing_values": 0,
+    "feature_names": [
+      "mean radius",
+      "mean texture",
+      "mean perimeter",
+      "mean area",
+      "mean smoothness",
+      "mean compactness",
+      "mean concavity",
+      "mean concave points",
+      "mean symmetry",
+      "mean fractal dimension",
+      "radius error",
+      "texture error",
+      "perimeter error",
+      "area error",
+      "smoothness error",
+      "compactness error",
+      "concavity error",
+      "concave points error",
+      "symmetry error",
+      "fractal dimension error",
+      "worst radius",
+      "worst texture",
+      "worst perimeter",
+      "worst area",
+      "worst smoothness",
+      "worst compactness",
+      "worst concavity",
+      "worst concave points",
+      "worst symmetry",
+      "worst fractal dimension"
+    ],
+    "target_mapping": {
+      "0": "benign",
+      "1": "malignant"
+    }
+  },
+  "selection_metric": "mean outer-fold ROC AUC; alphabetical model name breaks exact ties",
+  "selected_model": "SVM",
+  "final_best_parameters": {
+    "model__C": 0.25070663643916685,
+    "model__class_weight": "balanced",
+    "model__kernel": "linear"
+  },
+  "final_search_best_inner_auc": 0.9954535461460668,
+  "test_evaluation": {
+    "roc_auc": 0.996031746031746,
+    "average_precision": 0.9944915072947418,
+    "accuracy": 0.9736842105263158,
+    "balanced_accuracy": 0.9692460317460317,
+    "precision": 0.975609756097561,
+    "sensitivity": 0.9523809523809523,
+    "specificity": 0.9861111111111112,
+    "f1": 0.963855421686747,
+    "tn": 71,
+    "fp": 1,
+    "fn": 2,
+    "tp": 40
+  },
+  "test_bootstrap_95_percent_intervals": {
+    "roc_auc": [
+      0.986111111111111,
+      1.0
+    ],
+    "average_precision": [
+      0.9818011257035648,
+      1.0
+    ],
+    "accuracy": [
+      0.9385964912280702,
+      1.0
+    ],
+    "balanced_accuracy": [
+      0.931498015873016,
+      1.0
+    ],
+    "precision": [
+      0.9285714285714286,
+      1.0
+    ],
+    "sensitivity": [
+      0.8809523809523809,
+      1.0
+    ],
+    "specificity": [
+      0.9583333333333334,
+      1.0
+    ],
+    "f1": [
+      0.9156626506024096,
+      1.0
+    ]
+  },
+  "test_classification_report": {
+    "benign": {
+      "precision": 0.9726027397260274,
+      "recall": 0.9861111111111112,
+      "f1-score": 0.9793103448275862,
+      "support": 72.0
+    },
+    "malignant": {
+      "precision": 0.975609756097561,
+      "recall": 0.9523809523809523,
+      "f1-score": 0.963855421686747,
+      "support": 42.0
+    },
+    "accuracy": 0.9736842105263158,
+    "macro avg": {
+      "precision": 0.9741062479117941,
+      "recall": 0.9692460317460317,
+      "f1-score": 0.9715828832571666,
+      "support": 114.0
+    },
+    "weighted avg": {
+      "precision": 0.9737105878629081,
+      "recall": 0.9736842105263158,
+      "f1-score": 0.9736164257756981,
+      "support": 114.0
+    }
+  },
+  "model_comparison": [
+    {
+      "model": "SVM",
+      "roc_auc_mean": 0.9949432404540763,
+      "roc_auc_std": 0.004692442742782046,
+      "average_precision_mean": 0.9937757192772564,
+      "average_precision_std": 0.004825525072930236,
+      "accuracy_mean": 0.9736263736263737,
+      "accuracy_std": 0.012529400275814699,
+      "balanced_accuracy_mean": 0.968266253869969,
+      "balanced_accuracy_std": 0.01656519542568839,
+      "precision_mean": 0.982638888888889,
+      "precision_std": 0.025278159337779615,
+      "sensitivity_mean": 0.9470588235294117,
+      "sensitivity_std": 0.03834824944236854,
+      "specificity_mean": 0.9894736842105264,
+      "specificity_std": 0.01569170510526171,
+      "f1_mean": 0.9638880522462612,
+      "f1_std": 0.01760877042479207
+    },
+    {
+      "model": "CatBoost",
+      "roc_auc_mean": 0.9939112487100104,
+      "roc_auc_std": 0.003816277004561549,
+      "average_precision_mean": 0.9925477235067011,
+      "average_precision_std": 0.00363900461370328,
+      "accuracy_mean": 0.9758241758241759,
+      "accuracy_std": 0.009194066225649195,
+      "balanced_accuracy_mean": 0.9712074303405572,
+      "balanced_accuracy_std": 0.010884333314127762,
+      "precision_mean": 0.9826890756302522,
+      "precision_std": 0.02565159601704888,
+      "sensitivity_mean": 0.9529411764705882,
+      "sensitivity_std": 0.026306682088232836,
+      "specificity_mean": 0.9894736842105264,
+      "specificity_std": 0.01569170510526168,
+      "f1_mean": 0.9671455449666695,
+      "f1_std": 0.012545446556506882
+    },
+    {
+      "model": "LR",
+      "roc_auc_mean": 0.9906088751289989,
+      "roc_auc_std": 0.004606545742139486,
+      "average_precision_mean": 0.9894996964817533,
+      "average_precision_std": 0.0036079629283529823,
+      "accuracy_mean": 0.9692307692307691,
+      "accuracy_std": 0.021137784683155383,
+      "balanced_accuracy_mean": 0.9635706914344684,
+      "balanced_accuracy_std": 0.024807008013024698,
+      "precision_mean": 0.9757352941176471,
+      "precision_std": 0.025944527594672553,
+      "sensitivity_mean": 0.9411764705882353,
+      "sensitivity_std": 0.04159451654038513,
+      "specificity_mean": 0.9859649122807017,
+      "specificity_std": 0.014678246079545222,
+      "f1_mean": 0.9578376320781941,
+      "f1_std": 0.02940741637014747
+    },
+    {
+      "model": "RF",
+      "roc_auc_mean": 0.9886480908152734,
+      "roc_auc_std": 0.005917102652827466,
+      "average_precision_mean": 0.986363765762561,
+      "average_precision_std": 0.006346732923104814,
+      "accuracy_mean": 0.956043956043956,
+      "accuracy_std": 0.017375151978947123,
+      "balanced_accuracy_mean": 0.951857585139319,
+      "balanced_accuracy_std": 0.020842497034119434,
+      "precision_mean": 0.9467962184873949,
+      "precision_std": 0.02348881364005162,
+      "sensitivity_mean": 0.9352941176470588,
+      "sensitivity_std": 0.038348249442368545,
+      "specificity_mean": 0.968421052631579,
+      "specificity_std": 0.014678246079545161,
+      "f1_mean": 0.9406262109586917,
+      "f1_std": 0.024071414724789013
+    }
+  ],
+  "environment": {
+    "python": "3.12.12",
+    "scikit-learn": "1.5.2",
+    "catboost": "1.2.8",
+    "numpy": "2.1.3",
+    "pandas": "2.2.3",
+    "scipy": "1.13.1",
+    "matplotlib": "3.10.8",
+    "joblib": "1.5.3"
+  },
+  "elapsed_seconds": 106.12221590004629
+}

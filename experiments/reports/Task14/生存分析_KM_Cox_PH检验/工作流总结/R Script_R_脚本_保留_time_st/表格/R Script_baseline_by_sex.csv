@@ -1,0 +1,4 @@
+Group,N,Events,Censored,Mean_age,Mean_ph_ecog,Median_time_days
+Female,90,53,37,61.08,0.93,292.5
+Male,137,111,26,63.36,0.96,225
+Overall,227,164,63,62.46,0.95,259

@@ -1,0 +1,24 @@
+{
+  "scope": "Full Manual graphs: 13 nodes/18 port connections for survival; 31/62 for classification. Every reference node and edge retained.",
+  "node_identity": "fully qualified factory class; version, ID and canvas layout excluded; no automatic functional aliasing",
+  "edge_identity": "directed individual port connections; parallel connections retained",
+  "edit_costs": {
+    "node_insert": 1,
+    "node_delete": 1,
+    "node_factory_substitute_different": 1,
+    "same_factory": 0,
+    "port_edge_insert": 1,
+    "port_edge_delete": 1,
+    "port_pair_substitute_different": 1,
+    "same_port_pair": 0
+  },
+  "solver": "scipy.optimize.milp / HiGHS; joint one-to-one node and edge matching; aggregated endpoint implications",
+  "proof": "integer lower bound equals feasible edit upper bound for all 20 workflow comparisons",
+  "limits": "GED substitution does not certify functional equivalence; no parameter/input-data/output correctness or runtime claim",
+  "statistics": "per task n=10; sample SD/sqrt(10); same graph classes reused only after exact factory/port isomorphism",
+  "sources": [
+    "https://kodu.ut.ee/~dumas/pubs/BetaWPSimilarity.pdf",
+    "https://networkx.org/documentation/stable/reference/algorithms/generated/networkx.algorithms.similarity.graph_edit_distance.html",
+    "https://docs.scipy.org/doc/scipy/reference/generated/scipy.optimize.milp.html"
+  ]
+}

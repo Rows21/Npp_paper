@@ -1,0 +1,5 @@
+"estimator","true_class","pred_class","count"
+"SVM","0","0",88
+"SVM","0","1",2
+"SVM","1","0",4
+"SVM","1","1",49

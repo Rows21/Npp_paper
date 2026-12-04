@@ -1,0 +1,12 @@
+{
+  "path": "analysis\\End_to_end_time_template.xlsx",
+  "source_sha256": "c63943ebe0777e50c9504f214fe2fb9a72e625522b28bff16563d4a4a1defcc6",
+  "records": 40,
+  "unit": "seconds entered by user; summarized in minutes",
+  "scope": "user-confirmed end-to-end duration",
+  "source_modified_by_analysis": false,
+  "formula_handling": "strict arithmetic AST only; no formula functions, names, cell links or code execution",
+  "qualification": "not inferred from time; blank status remains unknown",
+  "pairing": "not inferred from matching task IDs",
+  "manual_time": "not supplied in the analyzed time sheets"
+}

@@ -1,0 +1,9 @@
+metric,value
+raw_rows,228
+complete_cases,227
+final_sample_size,227
+events_death,164
+censored,63
+male,137
+female,90
+median_followup_days,259

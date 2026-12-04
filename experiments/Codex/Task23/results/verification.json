@@ -1,0 +1,22 @@
+{
+  "status": "passed",
+  "models": 4,
+  "outer_folds_per_model": 5,
+  "searches": 21,
+  "candidate_configurations_per_search": 12,
+  "out_of_fold_predictions": 1820,
+  "independent_test_predictions": 114,
+  "checks": [
+    "target and dataset identity",
+    "disjoint exhaustive partitions",
+    "outer-fold coverage",
+    "all saved fold metrics recomputed",
+    "comparison means and SDs recomputed",
+    "training-only classifier selection",
+    "all candidate fold scores finite",
+    "selected parameters match saved model",
+    "saved preprocessing matches training statistics",
+    "test metrics recomputed",
+    "report and chart artifacts present"
+  ]
+}

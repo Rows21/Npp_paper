@@ -1,0 +1,3 @@
+"check","chi_square","df","p_value"
+"Age: natural spline (3 df) vs linear",2.48860975581761,2,0.288141131798856
+"ECOG: categorical vs linear score",0.366053348417609,2,0.832745942601679

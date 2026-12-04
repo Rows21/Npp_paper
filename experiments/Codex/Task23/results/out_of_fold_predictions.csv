@@ -1,0 +1,1821 @@
+model,fold,sample_id,y_true,y_pred,score,score_kind
+Random Forest,1,407,0,0,0.048640617603513396,probability
+Random Forest,1,430,1,1,0.8571213682322808,probability
+Random Forest,1,212,1,1,0.8625061359628754,probability
+Random Forest,1,90,0,0,0.08704659576449933,probability
+Random Forest,1,67,0,0,0.001349181904874174,probability
+Random Forest,1,262,1,1,0.9812543894828419,probability
+Random Forest,1,209,0,0,0.2615717198016159,probability
+Random Forest,1,373,1,1,0.9911750244034769,probability
+Random Forest,1,361,0,0,0.005866388928586435,probability
+Random Forest,1,372,1,1,0.9599535161688763,probability
+Random Forest,1,76,0,0,0.07968554192506717,probability
+Random Forest,1,317,1,1,0.9968893101177626,probability
+Random Forest,1,514,1,1,0.6138106756237184,probability
+Random Forest,1,264,1,1,0.9521479861688668,probability
+Random Forest,1,138,1,1,0.9360288693870866,probability
+Random Forest,1,215,1,1,0.549804237093616,probability
+Random Forest,1,436,0,0,0.001187819027093861,probability
+Random Forest,1,524,0,0,0.013988958629759666,probability
+Random Forest,1,246,0,0,0.04221176734390684,probability
+Random Forest,1,224,0,0,0.01861836524495191,probability
+Random Forest,1,231,0,0,0.032286127154955525,probability
+Random Forest,1,114,0,0,0.013493653857108911,probability
+Random Forest,1,304,0,0,0.003893380974034461,probability
+Random Forest,1,423,0,0,0.10476360399507964,probability
+Random Forest,1,283,1,1,0.9651877555639791,probability
+Random Forest,1,550,0,0,0.0015175757372692044,probability
+Random Forest,1,158,0,0,0.0016966917074525043,probability
+Random Forest,1,340,0,0,0.20629793402598104,probability
+Random Forest,1,382,0,0,0.0326947094468721,probability
+Random Forest,1,281,0,0,0.056377486075710435,probability
+Random Forest,1,364,0,0,0.0036729231489134677,probability
+Random Forest,1,187,0,0,0.003717985100570689,probability
+Random Forest,1,210,1,1,0.9199535161688763,probability
+Random Forest,1,542,0,0,0.10227880250876668,probability
+Random Forest,1,424,0,0,0.15481958778605936,probability
+Random Forest,1,460,1,1,0.992665675705516,probability
+Random Forest,1,510,0,0,0.007550579719071848,probability
+Random Forest,1,47,1,1,0.7524171009095546,probability
+Random Forest,1,481,0,0,0.038454735558302464,probability
+Random Forest,1,214,1,1,0.8603089393225728,probability
+Random Forest,1,355,0,0,0.014436480306775005,probability
+Random Forest,1,12,1,1,0.9199708013747735,probability
+Random Forest,1,426,0,0,0.0026998208683094247,probability
+Random Forest,1,564,1,1,0.9885249447403048,probability
+Random Forest,1,388,0,0,0.014735068904464065,probability
+Random Forest,1,471,0,0,0.2238657302627214,probability
+Random Forest,1,23,1,1,0.9771428571428571,probability
+Random Forest,1,442,0,0,0.010170791257878177,probability
+Random Forest,1,386,0,0,0.0021589882521653365,probability
+Random Forest,1,11,1,1,0.992665675705516,probability
+Random Forest,1,463,0,0,0.004112899055328866,probability
+Random Forest,1,234,0,0,0.0031365228855510744,probability
+Random Forest,1,285,0,0,0.0018901905712960052,probability
+Random Forest,1,141,1,1,0.9443512904570392,probability
+Random Forest,1,115,0,0,0.011479644185191436,probability
+Random Forest,1,33,1,1,0.9997464529749055,probability
+Random Forest,1,452,0,0,0.035014242811441415,probability
+Random Forest,1,147,0,0,0.1538406977300769,probability
+Random Forest,1,402,0,0,0.0042267035280848545,probability
+Random Forest,1,193,1,0,0.4463685993609388,probability
+Random Forest,1,255,1,0,0.24074749985061208,probability
+Random Forest,1,496,0,0,0.15994077783697394,probability
+Random Forest,1,396,0,0,0.23100798645286394,probability
+Random Forest,1,144,0,0,0.0006878176908281553,probability
+Random Forest,1,40,1,0,0.04611872124480586,probability
+Random Forest,1,293,0,0,0.0006487698766142144,probability
+Random Forest,1,478,0,0,0.0025057122355833907,probability
+Random Forest,1,512,1,1,0.8261566629848099,probability
+Random Forest,1,557,0,0,0.04439926268117556,probability
+Random Forest,1,365,1,1,0.9997291677690082,probability
+Random Forest,1,168,1,1,0.9885249447403048,probability
+Random Forest,1,377,0,0,0.08986311319605268,probability
+Random Forest,1,88,0,0,0.014785726153209196,probability
+Random Forest,1,248,0,0,0.0763392004604015,probability
+Random Forest,1,167,1,1,0.969290843311724,probability
+Random Forest,1,232,0,0,0.03243556578905792,probability
+Random Forest,1,449,1,1,0.9856815907912021,probability
+Random Forest,1,129,1,1,0.9999535161688763,probability
+Random Forest,1,544,0,0,0.002750345937301193,probability
+Random Forest,1,200,0,0,0.011652731098018678,probability
+Random Forest,1,474,0,0,0.03419516123145477,probability
+Random Forest,1,156,1,1,0.9970963733117334,probability
+Random Forest,1,184,1,1,0.6049789718005346,probability
+Random Forest,1,445,0,0,0.03793944001391834,probability
+Random Forest,1,547,0,0,0.0018784171409216522,probability
+Random Forest,1,55,0,0,0.0007469642957151181,probability
+Random Forest,1,351,1,1,0.9865116212762043,probability
+Random Forest,1,363,0,1,0.7045102304147466,probability
+Random Forest,1,230,1,1,0.9911750244034769,probability
+Random Forest,1,192,0,0,0.05152539906280681,probability
+Random Forest,1,415,0,0,0.0012545618706241409,probability
+Random Forest,2,170,0,0,0.018087856177132728,probability
+Random Forest,2,353,1,1,0.9798148872162625,probability
+Random Forest,2,470,0,0,0.0037019544058093834,probability
+Random Forest,2,45,1,1,0.9907309210718771,probability
+Random Forest,2,251,0,0,0.005921595108104438,probability
+Random Forest,2,286,0,0,0.038579234128569596,probability
+Random Forest,2,299,0,0,0.011183495392744327,probability
+Random Forest,2,18,1,1,0.9998747830759149,probability
+Random Forest,2,485,0,0,0.13009912502364612,probability
+Random Forest,2,413,0,0,0.43764277546617103,probability
+Random Forest,2,51,0,0,0.01616173295398351,probability
+Random Forest,2,327,0,0,0.002299645889301659,probability
+Random Forest,2,316,0,0,0.01183944169308442,probability
+Random Forest,2,520,0,0,0.07770136195506074,probability
+Random Forest,2,310,0,0,0.009862117277225817,probability
+Random Forest,2,201,1,1,0.9797274242646005,probability
+Random Forest,2,228,0,0,0.13525437230767393,probability
+Random Forest,2,268,0,0,0.038023967368152736,probability
+Random Forest,2,517,1,1,0.9954478041831893,probability
+Random Forest,2,102,0,0,0.03130679583385393,probability
+Random Forest,2,72,1,1,0.9941449470403322,probability
+Random Forest,2,226,0,0,0.0031057081473978977,probability
+Random Forest,2,421,0,0,0.4951333931800231,probability
+Random Forest,2,312,0,0,0.0021633470083063386,probability
+Random Forest,2,331,0,0,0.0707596628632041,probability
+Random Forest,2,515,0,0,0.02244409092836093,probability
+Random Forest,2,493,0,0,0.0019141331744307053,probability
+Random Forest,2,163,0,0,0.025322980348986203,probability
+Random Forest,2,203,1,1,0.9705634022964844,probability
+Random Forest,2,6,1,1,0.9912878041831893,probability
+Random Forest,2,376,0,0,0.18497022836434862,probability
+Random Forest,2,267,0,0,0.03879585255451299,probability
+Random Forest,2,204,0,0,0.06701477785284356,probability
+Random Forest,2,96,0,0,0.031155294446190283,probability
+Random Forest,2,0,1,1,0.9027266123580174,probability
+Random Forest,2,140,0,0,0.004200252650431618,probability
+Random Forest,2,322,0,0,0.02053160463799727,probability
+Random Forest,2,119,1,1,0.7991979269012157,probability
+Random Forest,2,69,0,0,0.011493001886068688,probability
+Random Forest,2,431,0,0,0.005852096166797894,probability
+Random Forest,2,17,1,1,0.9998592327546179,probability
+Random Forest,2,342,0,0,0.009029538857878855,probability
+Random Forest,2,467,0,0,0.0007634830488344385,probability
+Random Forest,2,254,1,1,0.9994711469624071,probability
+Random Forest,2,145,0,0,0.006705551641965769,probability
+Random Forest,2,1,1,1,0.9175210055786706,probability
+Random Forest,2,95,1,1,0.9941449470403322,probability
+Random Forest,2,401,0,0,0.012437656459882505,probability
+Random Forest,2,235,0,0,0.05180279222505956,probability
+Random Forest,2,213,1,1,0.7817049525231885,probability
+Random Forest,2,313,0,0,0.0036216221869372063,probability
+Random Forest,2,32,1,1,0.9998592327546179,probability
+Random Forest,2,31,1,1,0.8662811130453322,probability
+Random Forest,2,409,0,0,0.02192165315308034,probability
+Random Forest,2,181,1,1,0.9912878041831893,probability
+Random Forest,2,508,0,0,0.23565797779242348,probability
+Random Forest,2,87,1,1,0.9908997183909786,probability
+Random Forest,2,174,0,0,0.014729197646040063,probability
+Random Forest,2,535,1,1,0.9998592327546179,probability
+Random Forest,2,24,1,1,0.9998592327546179,probability
+Random Forest,2,57,1,1,0.9696434182719703,probability
+Random Forest,2,146,1,0,0.47255063121265056,probability
+Random Forest,2,541,0,1,0.5228768197953012,probability
+Random Forest,2,80,0,0,0.02738290130310778,probability
+Random Forest,2,29,1,1,0.8622759087110361,probability
+Random Forest,2,82,1,1,0.9941449470403322,probability
+Random Forest,2,530,0,0,0.024142169697321702,probability
+Random Forest,2,350,0,0,0.0015382275858034388,probability
+Random Forest,2,50,0,0,0.0054776897531276765,probability
+Random Forest,2,35,1,1,0.9997899439834745,probability
+Random Forest,2,453,0,0,0.08953368542258729,probability
+Random Forest,2,320,0,0,0.0013966630845819211,probability
+Random Forest,2,336,0,0,0.0011429822219745601,probability
+Random Forest,2,444,1,1,0.9310965543121588,probability
+Random Forest,2,559,0,0,0.1137025515538549,probability
+Random Forest,2,379,1,1,0.540978071723771,probability
+Random Forest,2,266,0,0,0.003678321095280121,probability
+Random Forest,2,149,0,0,0.03245399737357827,probability
+Random Forest,2,9,1,1,0.6771413335645106,probability
+Random Forest,2,161,1,1,0.8882186413203126,probability
+Random Forest,2,509,1,1,0.9737500629707573,probability
+Random Forest,2,56,1,1,0.9996904354355164,probability
+Random Forest,2,395,0,0,0.016806723409864624,probability
+Random Forest,2,256,1,1,0.997002089897475,probability
+Random Forest,2,562,1,1,0.967284108712179,probability
+Random Forest,2,191,0,0,0.25750542540296695,probability
+Random Forest,2,136,0,0,0.06967633439595648,probability
+Random Forest,2,457,0,0,0.051916098363131595,probability
+Random Forest,2,427,0,0,0.012728631789574278,probability
+Random Forest,2,527,0,0,0.027497373658286618,probability
+Random Forest,2,37,0,0,0.021471573416963968,probability
+Random Forest,3,84,0,0,0.005661920267066708,probability
+Random Forest,3,315,0,0,0.005318713450292397,probability
+Random Forest,3,526,0,0,0.12222336364519465,probability
+Random Forest,3,504,0,0,0.10989362586221224,probability
+Random Forest,3,236,1,1,1.0,probability
+Random Forest,3,3,1,1,0.7141666666666666,probability
+Random Forest,3,110,0,0,0.00015485993330547566,probability
+Random Forest,3,330,1,1,0.9483333333333333,probability
+Random Forest,3,425,0,0,0.0021548599333054757,probability
+Random Forest,3,176,0,0,0.007552356020942408,probability
+Random Forest,3,326,0,0,0.010205075361662487,probability
+Random Forest,3,113,0,0,0.010154859933305475,probability
+Random Forest,3,16,1,1,0.9073029556650245,probability
+Random Forest,3,105,1,1,0.7741488472490126,probability
+Random Forest,3,328,1,1,1.0,probability
+Random Forest,3,404,0,0,0.007918017828042318,probability
+Random Forest,3,450,0,0,0.025704402804568142,probability
+Random Forest,3,252,1,1,0.9975,probability
+Random Forest,3,289,0,0,0.00015485993330547566,probability
+Random Forest,3,417,1,1,1.0,probability
+Random Forest,3,244,1,1,0.995,probability
+Random Forest,3,257,1,1,0.9775000000000001,probability
+Random Forest,3,288,0,0,0.0499802567587023,probability
+Random Forest,3,369,1,1,0.995,probability
+Random Forest,3,482,0,0,0.039612938839647914,probability
+Random Forest,3,489,1,1,0.7090469483568075,probability
+Random Forest,3,186,1,1,0.8293571428571428,probability
+Random Forest,3,241,0,0,0.024862462272486764,probability
+Random Forest,3,243,0,0,0.09485698033737328,probability
+Random Forest,3,258,1,1,0.995,probability
+Random Forest,3,391,0,0,0.027432637711083254,probability
+Random Forest,3,343,1,1,1.0,probability
+Random Forest,3,79,0,0,0.0012948316594717712,probability
+Random Forest,3,279,0,0,0.02132127217298125,probability
+Random Forest,3,195,0,0,0.0012948316594717712,probability
+Random Forest,3,107,0,0,0.024828586933733375,probability
+Random Forest,3,352,1,1,1.0,probability
+Random Forest,3,172,1,1,0.9049999999999998,probability
+Random Forest,3,13,1,1,0.6956222222222224,probability
+Random Forest,3,61,0,0,0.00015485993330547566,probability
+Random Forest,3,434,0,0,0.023334537522538258,probability
+Random Forest,3,484,0,1,0.5651631578947369,probability
+Random Forest,3,272,1,1,1.0,probability
+Random Forest,3,41,1,0,0.19708616808875157,probability
+Random Forest,3,240,0,0,0.014702224553933631,probability
+Random Forest,3,217,0,0,0.010154859933305475,probability
+Random Forest,3,271,0,0,0.0021548599333054757,probability
+Random Forest,3,519,0,0,0.013280967886114325,probability
+Random Forest,3,89,0,0,0.38790686097223703,probability
+Random Forest,3,300,1,1,1.0,probability
+Random Forest,3,66,0,0,0.010012002790448333,probability
+Random Forest,3,397,0,0,0.03474247563852936,probability
+Random Forest,3,332,0,0,0.02432152659997214,probability
+Random Forest,3,19,0,0,0.07524930247601155,probability
+Random Forest,3,465,0,0,0.29019376591466517,probability
+Random Forest,3,126,1,0,0.45892275328214255,probability
+Random Forest,3,492,1,1,1.0,probability
+Random Forest,3,58,0,0,0.00950949433241429,probability
+Random Forest,3,25,1,1,0.9975,probability
+Random Forest,3,155,0,0,0.000661920267066708,probability
+Random Forest,3,435,1,1,0.8122869674185463,probability
+Random Forest,3,15,1,1,0.9846666666666667,probability
+Random Forest,3,536,1,0,0.30532224877572023,probability
+Random Forest,3,185,0,0,0.018099304377749918,probability
+Random Forest,3,273,0,0,0.02815485993330548,probability
+Random Forest,3,261,1,1,0.6478333333333333,probability
+Random Forest,3,103,0,0,0.011654859933305475,probability
+Random Forest,3,101,0,0,0.010154859933305473,probability
+Random Forest,3,454,0,0,0.03482858693373338,probability
+Random Forest,3,152,0,0,0.29688568935427584,probability
+Random Forest,3,287,0,0,0.0017655918933899,probability
+Random Forest,3,225,0,0,0.29752410235154736,probability
+Random Forest,3,491,0,1,0.5791666666666666,probability
+Random Forest,3,78,1,1,0.9883333333333333,probability
+Random Forest,3,546,0,0,0.00015485993330547566,probability
+Random Forest,3,142,0,0,0.0076548599333054745,probability
+Random Forest,3,538,0,0,0.029574703556447847,probability
+Random Forest,3,567,1,1,0.995,probability
+Random Forest,3,354,0,0,0.02348819326663881,probability
+Random Forest,3,8,1,1,0.8713802660753881,probability
+Random Forest,3,38,1,0,0.3228211382113822,probability
+Random Forest,3,446,1,1,1.0,probability
+Random Forest,3,539,0,0,0.05560918631506853,probability
+Random Forest,3,422,0,0,0.005988193266638808,probability
+Random Forest,3,513,0,0,0.24502727695472193,probability
+Random Forest,3,153,0,0,0.006821526599972141,probability
+Random Forest,3,93,0,0,0.007446126992958021,probability
+Random Forest,3,59,0,0,0.018154859933305473,probability
+Random Forest,3,229,1,1,0.7662195895148767,probability
+Random Forest,3,324,0,0,0.000661920267066708,probability
+Random Forest,3,476,0,0,0.18109333558721868,probability
+Random Forest,4,27,1,1,0.995,probability
+Random Forest,4,180,1,1,1.0,probability
+Random Forest,4,292,0,0,0.01836392584478045,probability
+Random Forest,4,52,0,0,0.0011558114643779977,probability
+Random Forest,4,43,1,1,0.8160103538976565,probability
+Random Forest,4,566,1,1,0.9241666666666666,probability
+Random Forest,4,253,1,1,0.9653333333333333,probability
+Random Forest,4,173,0,0,0.0005678698752228163,probability
+Random Forest,4,306,0,0,0.0017744012079677412,probability
+Random Forest,4,263,1,1,0.5935,probability
+Random Forest,4,160,0,0,0.0012201426024955435,probability
+Random Forest,4,339,1,1,1.0,probability
+Random Forest,4,150,0,0,0.013847319347319344,probability
+Random Forest,4,378,0,0,0.03844212793941416,probability
+Random Forest,4,211,0,0,0.0007562193897859231,probability
+Random Forest,4,532,0,0,0.08917117806436128,probability
+Random Forest,4,551,0,0,0.03510398098633393,probability
+Random Forest,4,26,1,1,0.9866666666666667,probability
+Random Forest,4,565,1,1,0.99,probability
+Random Forest,4,104,0,0,0.01455050505050505,probability
+Random Forest,4,486,0,0,0.17060997336515055,probability
+Random Forest,4,443,0,0,0.0038477272727272726,probability
+Random Forest,4,439,0,0,0.007867835818371978,probability
+Random Forest,4,558,0,0,0.14944249083002095,probability
+Random Forest,4,227,0,0,0.16258702270023023,probability
+Random Forest,4,305,0,0,0.006192330500897034,probability
+Random Forest,4,182,1,1,0.8845238095238095,probability
+Random Forest,4,121,1,1,0.995,probability
+Random Forest,4,501,1,1,0.8188608207510646,probability
+Random Forest,4,297,1,0,0.0385725124548654,probability
+Random Forest,4,437,0,0,0.013690923841460003,probability
+Random Forest,4,124,0,0,0.007048326918887408,probability
+Random Forest,4,164,1,1,1.0,probability
+Random Forest,4,65,1,1,0.8671484593837536,probability
+Random Forest,4,166,0,0,0.0013038129726736236,probability
+Random Forest,4,389,1,1,0.9778571428571428,probability
+Random Forest,4,298,0,0,0.11716872708396911,probability
+Random Forest,4,132,1,1,0.9595,probability
+Random Forest,4,494,0,0,0.008777502781191266,probability
+Random Forest,4,259,1,1,0.9326666666666666,probability
+Random Forest,4,357,0,0,0.005132182582718744,probability
+Random Forest,4,157,0,1,0.7282500000000001,probability
+Random Forest,4,561,0,0,0.028016417524984058,probability
+Random Forest,4,134,1,1,0.9845,probability
+Random Forest,4,223,1,1,0.9816666666666667,probability
+Random Forest,4,477,0,0,0.03198020955574572,probability
+Random Forest,4,175,0,0,0.0009757952831482242,probability
+Random Forest,4,543,0,0,0.06075495676352329,probability
+Random Forest,4,307,0,0,0.0013641447977113309,probability
+Random Forest,4,368,1,1,0.9633333333333333,probability
+Random Forest,4,249,0,0,0.0012995200433806944,probability
+Random Forest,4,151,0,0,0.12126624737945495,probability
+Random Forest,4,356,0,0,0.1123959362532892,probability
+Random Forest,4,472,0,0,0.27170358302837,probability
+Random Forest,4,521,1,1,1.0,probability
+Random Forest,4,518,0,0,0.10647466259230966,probability
+Random Forest,4,303,0,0,0.0009718737145207733,probability
+Random Forest,4,91,1,1,0.5837619047619047,probability
+Random Forest,4,220,0,0,0.012899257174793333,probability
+Random Forest,4,523,0,0,0.05461293847255516,probability
+Random Forest,4,516,1,1,1.0,probability
+Random Forest,4,301,0,0,0.00010903149138443255,probability
+Random Forest,4,537,0,0,0.10714658348187761,probability
+Random Forest,4,525,0,0,0.00015953654188948307,probability
+Random Forest,4,405,0,0,0.0005478860564525898,probability
+Random Forest,4,202,1,1,1.0,probability
+Random Forest,4,497,0,0,0.011311774945341477,probability
+Random Forest,4,54,1,1,0.8140555555555554,probability
+Random Forest,4,165,0,0,0.1609673433813718,probability
+Random Forest,4,133,0,0,0.4291507936507937,probability
+Random Forest,4,360,0,0,0.06212806801042095,probability
+Random Forest,4,414,1,0,0.46962452660695125,probability
+Random Forest,4,419,0,0,0.0009558114643779976,probability
+Random Forest,4,545,0,0,0.03501632066685682,probability
+Random Forest,4,274,1,1,0.9013571428571427,probability
+Random Forest,4,374,0,0,0.010744785630077889,probability
+Random Forest,4,199,1,1,0.9174999999999999,probability
+Random Forest,4,276,0,0,0.0011558114643779977,probability
+Random Forest,4,337,1,1,0.9845,probability
+Random Forest,4,148,0,0,0.32891820815522615,probability
+Random Forest,4,197,1,1,0.8561666666666664,probability
+Random Forest,4,432,1,1,1.0,probability
+Random Forest,4,81,0,1,0.7534285714285716,probability
+Random Forest,4,21,0,0,0.0005478860564525898,probability
+Random Forest,4,63,0,0,0.003439393939393939,probability
+Random Forest,4,159,0,0,0.0011558114643779977,probability
+Random Forest,4,392,1,1,1.0,probability
+Random Forest,4,112,0,1,0.5087619047619047,probability
+Random Forest,4,549,0,0,0.010492330500897035,probability
+Random Forest,4,92,0,0,0.15993258168430738,probability
+Random Forest,4,335,1,1,1.0,probability
+Random Forest,5,10,1,1,0.6846556906450523,probability
+Random Forest,5,36,1,1,0.7098613155369865,probability
+Random Forest,5,171,1,1,0.5367718936764989,probability
+Random Forest,5,237,1,1,0.9260952380952381,probability
+Random Forest,5,461,1,1,1.0,probability
+Random Forest,5,488,0,0,0.009270833333333332,probability
+Random Forest,5,390,0,0,0.008104166666666668,probability
+Random Forest,5,311,0,0,0.07603801294426296,probability
+Random Forest,5,473,0,0,0.03321694862155388,probability
+Random Forest,5,466,0,0,0.20552744045897545,probability
+Random Forest,5,28,1,1,1.0,probability
+Random Forest,5,46,0,0,0.001419956140350877,probability
+Random Forest,5,384,0,0,0.02124814289924416,probability
+Random Forest,5,552,0,0,0.0006724351639969489,probability
+Random Forest,5,97,0,0,0.015154891304347827,probability
+Random Forest,5,122,1,1,0.96,probability
+Random Forest,5,555,0,0,0.016005768497330285,probability
+Random Forest,5,2,1,1,1.0,probability
+Random Forest,5,540,0,0,0.00010416666666666666,probability
+Random Forest,5,44,1,1,0.5731862707039337,probability
+Random Forest,5,359,0,0,0.0016373474446987031,probability
+Random Forest,5,53,1,1,0.9725,probability
+Random Forest,5,42,1,1,0.995,probability
+Random Forest,5,358,0,0,0.0685411036036036,probability
+Random Forest,5,143,0,0,0.024909539473684208,probability
+Random Forest,5,242,0,0,0.19373832308042835,probability
+Random Forest,5,85,1,1,1.0,probability
+Random Forest,5,127,1,1,0.9264285714285714,probability
+Random Forest,5,398,0,0,0.009877807971014493,probability
+Random Forest,5,106,0,0,0.019321487706541008,probability
+Random Forest,5,367,0,0,0.005419956140350878,probability
+Random Forest,5,48,0,0,0.028242872807017542,probability
+Random Forest,5,30,1,1,1.0,probability
+Random Forest,5,278,0,0,0.075800663296275,probability
+Random Forest,5,247,0,0,0.23534121389949372,probability
+Random Forest,5,338,0,0,0.00045504385964912275,probability
+Random Forest,5,117,1,1,0.9777439024390244,probability
+Random Forest,5,400,1,1,1.0,probability
+Random Forest,5,531,0,0,0.009048295454545455,probability
+Random Forest,5,498,1,1,1.0,probability
+Random Forest,5,319,0,0,0.048803008365508355,probability
+Random Forest,5,399,0,0,0.00026041666666666666,probability
+Random Forest,5,408,1,1,1.0,probability
+Random Forest,5,469,0,0,0.28305610834905637,probability
+Random Forest,5,441,1,1,0.9741666666666666,probability
+Random Forest,5,380,0,0,0.06889337474120083,probability
+Random Forest,5,206,0,0,0.00010416666666666666,probability
+Random Forest,5,490,0,0,0.000828685163996949,probability
+Random Forest,5,260,1,1,0.9927777777777778,probability
+Random Forest,5,416,0,0,0.00331218671679198,probability
+Random Forest,5,290,0,0,0.32981966001478197,probability
+Random Forest,5,302,1,1,1.0,probability
+Random Forest,5,194,1,1,0.7701511706094506,probability
+Random Forest,5,108,1,1,0.99,probability
+Random Forest,5,507,0,0,0.017014735772357722,probability
+Random Forest,5,499,1,1,1.0,probability
+Random Forest,5,403,0,0,0.017472039473684208,probability
+Random Forest,5,475,0,0,0.010820108579375267,probability
+Random Forest,5,295,0,0,0.002331911314479538,probability
+Random Forest,5,239,1,1,0.995,probability
+Random Forest,5,323,1,1,0.995,probability
+Random Forest,5,137,0,0,0.001576206140350877,probability
+Random Forest,5,77,1,1,0.9558333333333333,probability
+Random Forest,5,370,1,1,1.0,probability
+Random Forest,5,462,0,0,0.04535621885183055,probability
+Random Forest,5,394,0,0,0.017604166666666664,probability
+Random Forest,5,341,0,0,0.06330113636363638,probability
+Random Forest,5,135,1,0,0.011988224637681162,probability
+Random Forest,5,68,0,0,0.36933333333333335,probability
+Random Forest,5,265,1,1,1.0,probability
+Random Forest,5,412,0,0,0.0010989554342672192,probability
+Random Forest,5,238,0,0,0.2808909923249325,probability
+Random Forest,5,62,1,1,0.9365131332082552,probability
+Random Forest,5,344,0,0,0.002604166666666667,probability
+Random Forest,5,334,0,0,0.008672435163996949,probability
+Random Forest,5,284,0,0,0.07373212707670555,probability
+Random Forest,5,131,1,1,1.0,probability
+Random Forest,5,406,0,0,0.48836031452358936,probability
+Random Forest,5,500,0,0,0.28350960295724453,probability
+Random Forest,5,366,1,1,1.0,probability
+Random Forest,5,178,0,0,0.03821489746325272,probability
+Random Forest,5,233,1,1,0.9783333333333334,probability
+Random Forest,5,480,0,0,0.0021444746376811596,probability
+Random Forest,5,495,0,0,0.10302762021084634,probability
+Random Forest,5,270,0,0,0.021789552185163888,probability
+Random Forest,5,109,0,0,0.023384057971014494,probability
+Random Forest,5,189,0,0,0.001419956140350877,probability
+Random Forest,5,291,0,0,0.2796870084129513,probability
+Random Forest,5,49,0,0,0.057504668600849955,probability
+Random Forest,5,333,0,0,0.00026041666666666666,probability
+Random Forest,5,458,0,0,0.04194861111111111,probability
+SVM,1,407,0,0,-3.2627669642308437,decision_function
+SVM,1,430,1,1,2.1760981389602345,decision_function
+SVM,1,212,1,1,18.499421319709313,decision_function
+SVM,1,90,0,0,-1.090319464794688,decision_function
+SVM,1,67,0,0,-2.867229705899078,decision_function
+SVM,1,262,1,1,3.017188219211499,decision_function
+SVM,1,209,0,0,-2.231834596014729,decision_function
+SVM,1,373,1,1,5.876280837866353,decision_function
+SVM,1,361,0,0,-2.0873035629419983,decision_function
+SVM,1,372,1,1,3.466192485618417,decision_function
+SVM,1,76,0,0,-3.0759235824102804,decision_function
+SVM,1,317,1,1,3.310434049922243,decision_function
+SVM,1,514,1,1,0.003031458740746014,decision_function
+SVM,1,264,1,1,4.240460152811107,decision_function
+SVM,1,138,1,1,4.531770319253539,decision_function
+SVM,1,215,1,0,-0.3461617694226883,decision_function
+SVM,1,436,0,0,-1.9738454765664428,decision_function
+SVM,1,524,0,0,-4.698542169113663,decision_function
+SVM,1,246,0,0,-2.9928150803614675,decision_function
+SVM,1,224,0,0,-1.9544882551796792,decision_function
+SVM,1,231,0,0,-2.9707782432213223,decision_function
+SVM,1,114,0,0,-4.389142384934852,decision_function
+SVM,1,304,0,0,-4.369571052281801,decision_function
+SVM,1,423,0,0,-1.4706344717085778,decision_function
+SVM,1,283,1,1,1.2662860169319174,decision_function
+SVM,1,550,0,0,-4.600398393906053,decision_function
+SVM,1,158,0,0,-4.311458719236125,decision_function
+SVM,1,340,0,0,-0.9403062998150471,decision_function
+SVM,1,382,0,0,-4.329590878919043,decision_function
+SVM,1,281,0,0,-2.6617328962887417,decision_function
+SVM,1,364,0,0,-3.150982073509787,decision_function
+SVM,1,187,0,0,-2.5933604608110388,decision_function
+SVM,1,210,1,1,6.894210885536334,decision_function
+SVM,1,542,0,1,0.016541353799163223,decision_function
+SVM,1,424,0,0,-2.6320931443593647,decision_function
+SVM,1,460,1,1,6.321847565721704,decision_function
+SVM,1,510,0,0,-5.172435478361192,decision_function
+SVM,1,47,1,1,1.7909441419813072,decision_function
+SVM,1,481,0,0,-1.7872100100796682,decision_function
+SVM,1,214,1,1,3.0197434137122827,decision_function
+SVM,1,355,0,0,-2.825703292124056,decision_function
+SVM,1,12,1,1,4.4610286959590635,decision_function
+SVM,1,426,0,0,-3.9098068095936536,decision_function
+SVM,1,564,1,1,9.816427144192064,decision_function
+SVM,1,388,0,0,-5.741123568256516,decision_function
+SVM,1,471,0,0,-0.9258337906600322,decision_function
+SVM,1,23,1,1,8.144389480391236,decision_function
+SVM,1,442,0,0,-4.121494039384078,decision_function
+SVM,1,386,0,0,-4.067479456077599,decision_function
+SVM,1,11,1,1,2.1876533340087545,decision_function
+SVM,1,463,0,0,-2.7575994312274665,decision_function
+SVM,1,234,0,0,-4.406822753293861,decision_function
+SVM,1,285,0,0,-4.127059016059708,decision_function
+SVM,1,141,1,1,1.9923155438175364,decision_function
+SVM,1,115,0,0,-2.4464496349197766,decision_function
+SVM,1,33,1,1,5.895375654668304,decision_function
+SVM,1,452,0,0,-1.7170142699624917,decision_function
+SVM,1,147,0,0,-2.3472894225098804,decision_function
+SVM,1,402,0,0,-3.341096511028107,decision_function
+SVM,1,193,1,1,1.557224242559415,decision_function
+SVM,1,255,1,0,-0.06483217182238815,decision_function
+SVM,1,496,0,0,-1.4897518859716277,decision_function
+SVM,1,396,0,0,-0.6578927120026039,decision_function
+SVM,1,144,0,0,-5.135529870639336,decision_function
+SVM,1,40,1,0,-0.9376799175767223,decision_function
+SVM,1,293,0,0,-2.44089586400103,decision_function
+SVM,1,478,0,0,-3.7186542013262316,decision_function
+SVM,1,512,1,1,2.233695661497746,decision_function
+SVM,1,557,0,0,-3.2222177253286435,decision_function
+SVM,1,365,1,1,4.900537065011778,decision_function
+SVM,1,168,1,1,6.598062458460768,decision_function
+SVM,1,377,0,0,-1.196159506010451,decision_function
+SVM,1,88,0,0,-1.297844122394943,decision_function
+SVM,1,248,0,0,-1.1738661885352792,decision_function
+SVM,1,167,1,1,2.132237603271037,decision_function
+SVM,1,232,0,0,-1.2121769979087205,decision_function
+SVM,1,449,1,1,6.995668649924228,decision_function
+SVM,1,129,1,1,6.450074682845364,decision_function
+SVM,1,544,0,0,-2.7340749540166294,decision_function
+SVM,1,200,0,0,-1.2580600690640478,decision_function
+SVM,1,474,0,0,-5.036004822628734,decision_function
+SVM,1,156,1,1,3.8678739438239953,decision_function
+SVM,1,184,1,1,0.026390375829854325,decision_function
+SVM,1,445,0,0,-1.3714236735160923,decision_function
+SVM,1,547,0,0,-4.761472684862061,decision_function
+SVM,1,55,0,0,-2.3101658502833953,decision_function
+SVM,1,351,1,1,3.347324866206086,decision_function
+SVM,1,363,0,0,-0.023918642095063107,decision_function
+SVM,1,230,1,1,3.9839406919782934,decision_function
+SVM,1,192,0,0,-7.566129835232484,decision_function
+SVM,1,415,0,0,-2.2420682194517014,decision_function
+SVM,2,170,0,0,-3.4954880833711006,decision_function
+SVM,2,353,1,1,3.926905356873422,decision_function
+SVM,2,470,0,0,-3.1192263050773392,decision_function
+SVM,2,45,1,1,5.830811480841539,decision_function
+SVM,2,251,0,0,-2.8446954378033045,decision_function
+SVM,2,286,0,0,-2.860729317599984,decision_function
+SVM,2,299,0,0,-4.171092115796319,decision_function
+SVM,2,18,1,1,8.884724328647271,decision_function
+SVM,2,485,0,0,-2.1528203245726605,decision_function
+SVM,2,413,0,1,0.4147283521496196,decision_function
+SVM,2,51,0,0,-3.2428654642054586,decision_function
+SVM,2,327,0,0,-4.468306482781997,decision_function
+SVM,2,316,0,0,-5.193948354241891,decision_function
+SVM,2,520,0,0,-3.899463824603039,decision_function
+SVM,2,310,0,0,-3.0752417292551844,decision_function
+SVM,2,201,1,1,2.516726202727397,decision_function
+SVM,2,228,0,0,-0.7814760697964533,decision_function
+SVM,2,268,0,0,-2.6245480975124367,decision_function
+SVM,2,517,1,1,4.912177955103575,decision_function
+SVM,2,102,0,0,-2.047249695247084,decision_function
+SVM,2,72,1,1,5.99808296075341,decision_function
+SVM,2,226,0,0,-4.730543022545291,decision_function
+SVM,2,421,0,0,-1.1026757305854493,decision_function
+SVM,2,312,0,0,-3.821159895341702,decision_function
+SVM,2,331,0,0,-1.6951470436104934,decision_function
+SVM,2,515,0,0,-2.7139030352833977,decision_function
+SVM,2,493,0,0,-5.6787624217815615,decision_function
+SVM,2,163,0,0,-2.3728919423975494,decision_function
+SVM,2,203,1,1,6.556989647352833,decision_function
+SVM,2,6,1,1,4.589455953969226,decision_function
+SVM,2,376,0,0,-3.2487679451915543,decision_function
+SVM,2,267,0,0,-2.173579956372185,decision_function
+SVM,2,204,0,0,-0.7745486516449553,decision_function
+SVM,2,96,0,0,-3.6477709648306416,decision_function
+SVM,2,0,1,1,8.68201012112302,decision_function
+SVM,2,140,0,0,-6.099176486587684,decision_function
+SVM,2,322,0,0,-2.855613079906539,decision_function
+SVM,2,119,1,1,3.02982118556055,decision_function
+SVM,2,69,0,0,-3.368517523054743,decision_function
+SVM,2,431,0,0,-3.3446673912709803,decision_function
+SVM,2,17,1,1,5.752072817243266,decision_function
+SVM,2,342,0,0,-3.330926176991965,decision_function
+SVM,2,467,0,0,-3.926650620061393,decision_function
+SVM,2,254,1,1,6.204368273548325,decision_function
+SVM,2,145,0,0,-4.5242804035310185,decision_function
+SVM,2,1,1,1,4.5193359311208265,decision_function
+SVM,2,95,1,1,6.256117127351029,decision_function
+SVM,2,401,0,0,-3.6963263265978474,decision_function
+SVM,2,235,0,0,-1.70685679785104,decision_function
+SVM,2,213,1,1,0.020818875534722767,decision_function
+SVM,2,313,0,0,-5.498022619166673,decision_function
+SVM,2,32,1,1,6.490978639124556,decision_function
+SVM,2,31,1,1,2.957361944373459,decision_function
+SVM,2,409,0,0,-1.9272455521592176,decision_function
+SVM,2,181,1,1,10.052384961536022,decision_function
+SVM,2,508,0,0,-1.2743671744242107,decision_function
+SVM,2,87,1,1,6.563180754458983,decision_function
+SVM,2,174,0,0,-5.747006780803367,decision_function
+SVM,2,535,1,1,6.818032016710461,decision_function
+SVM,2,24,1,1,8.556052892825132,decision_function
+SVM,2,57,1,1,2.7504243417001453,decision_function
+SVM,2,146,1,1,0.6115148864462769,decision_function
+SVM,2,541,0,1,0.5592828580959284,decision_function
+SVM,2,80,0,0,-1.5750038122324799,decision_function
+SVM,2,29,1,1,1.507550350590778,decision_function
+SVM,2,82,1,1,12.569842082772553,decision_function
+SVM,2,530,0,0,-1.7618498555867266,decision_function
+SVM,2,350,0,0,-3.919711366583691,decision_function
+SVM,2,50,0,0,-3.014940477973356,decision_function
+SVM,2,35,1,1,4.573314430194709,decision_function
+SVM,2,453,0,0,-1.8995873028874246,decision_function
+SVM,2,320,0,0,-4.476210221054979,decision_function
+SVM,2,336,0,0,-4.617413590466064,decision_function
+SVM,2,444,1,1,1.7555514691903684,decision_function
+SVM,2,559,0,0,-1.5535976174028494,decision_function
+SVM,2,379,1,1,2.2719672546618783,decision_function
+SVM,2,266,0,0,-3.326404339614785,decision_function
+SVM,2,149,0,0,-3.0680187252288036,decision_function
+SVM,2,9,1,1,4.714412249400724,decision_function
+SVM,2,161,1,1,3.892903642447175,decision_function
+SVM,2,509,1,1,3.4290173230208687,decision_function
+SVM,2,56,1,1,7.166419710076818,decision_function
+SVM,2,395,0,0,-2.9677468420471365,decision_function
+SVM,2,256,1,1,8.26105124322943,decision_function
+SVM,2,562,1,1,6.870700080730779,decision_function
+SVM,2,191,0,0,-2.401774287235783,decision_function
+SVM,2,136,0,0,-3.2202538008815487,decision_function
+SVM,2,457,0,0,-0.9344450090744865,decision_function
+SVM,2,427,0,0,-1.7717889900262223,decision_function
+SVM,2,527,0,0,-3.325949875465273,decision_function
+SVM,2,37,0,0,-4.53702703575096,decision_function
+SVM,3,84,0,0,-2.896067971892281,decision_function
+SVM,3,315,0,0,-3.7815677994832146,decision_function
+SVM,3,526,0,0,-0.21211208176376495,decision_function
+SVM,3,504,0,0,-3.3172867558475065,decision_function
+SVM,3,236,1,1,15.281920061025486,decision_function
+SVM,3,3,1,1,5.697205078586448,decision_function
+SVM,3,110,0,0,-3.7745939201862786,decision_function
+SVM,3,330,1,1,0.9525593352612116,decision_function
+SVM,3,425,0,0,-4.011359472670309,decision_function
+SVM,3,176,0,0,-7.009463545661079,decision_function
+SVM,3,326,0,0,-3.510610360216875,decision_function
+SVM,3,113,0,0,-5.144411768561243,decision_function
+SVM,3,16,1,1,3.2793605739427942,decision_function
+SVM,3,105,1,1,2.079972411846283,decision_function
+SVM,3,328,1,1,3.927723423051047,decision_function
+SVM,3,404,0,0,-3.1364145784092177,decision_function
+SVM,3,450,0,0,-6.0649719247936975,decision_function
+SVM,3,252,1,1,7.551717354466488,decision_function
+SVM,3,289,0,0,-4.132280488899854,decision_function
+SVM,3,417,1,1,10.626999321849636,decision_function
+SVM,3,244,1,1,4.153957566813601,decision_function
+SVM,3,257,1,1,3.6050844508784206,decision_function
+SVM,3,288,0,0,-4.254530824572017,decision_function
+SVM,3,369,1,1,12.163956402269063,decision_function
+SVM,3,482,0,0,-2.2587356280335786,decision_function
+SVM,3,489,1,1,1.0894696758330422,decision_function
+SVM,3,186,1,1,3.149910195407328,decision_function
+SVM,3,241,0,0,-3.6359406793170894,decision_function
+SVM,3,243,0,0,-1.6249820374407324,decision_function
+SVM,3,258,1,1,10.022943480735107,decision_function
+SVM,3,391,0,0,-5.208374243679971,decision_function
+SVM,3,343,1,1,6.351473858817171,decision_function
+SVM,3,79,0,0,-2.802019384640433,decision_function
+SVM,3,279,0,0,-2.202089699663448,decision_function
+SVM,3,195,0,0,-3.0580691951995806,decision_function
+SVM,3,107,0,0,-2.346291985845342,decision_function
+SVM,3,352,1,1,16.08186398453384,decision_function
+SVM,3,172,1,1,3.1171133024763247,decision_function
+SVM,3,13,1,1,0.20288648353473882,decision_function
+SVM,3,61,0,0,-3.611184124893983,decision_function
+SVM,3,434,0,0,-1.942554011497835,decision_function
+SVM,3,484,0,0,-1.5177593619751821,decision_function
+SVM,3,272,1,1,11.513216711245574,decision_function
+SVM,3,41,1,1,0.9318496375783791,decision_function
+SVM,3,240,0,0,-1.7355296602345067,decision_function
+SVM,3,217,0,0,-5.157576539134398,decision_function
+SVM,3,271,0,0,-4.024703089332464,decision_function
+SVM,3,519,0,0,-1.9678664227761562,decision_function
+SVM,3,89,0,0,-0.2997695402392271,decision_function
+SVM,3,300,1,1,10.665844889410463,decision_function
+SVM,3,66,0,0,-3.8589618277706297,decision_function
+SVM,3,397,0,0,-3.9286951507895385,decision_function
+SVM,3,332,0,0,-3.5678268986632435,decision_function
+SVM,3,19,0,0,-1.3790496873937474,decision_function
+SVM,3,465,0,0,-2.7525278358953944,decision_function
+SVM,3,126,1,1,2.0561975249711093,decision_function
+SVM,3,492,1,1,4.804769181372391,decision_function
+SVM,3,58,0,0,-3.3674756991177635,decision_function
+SVM,3,25,1,1,8.301712484581257,decision_function
+SVM,3,155,0,0,-2.5741304416549458,decision_function
+SVM,3,435,1,1,1.6315769715842787,decision_function
+SVM,3,15,1,1,4.43937133515257,decision_function
+SVM,3,536,1,0,-0.600318062533093,decision_function
+SVM,3,185,0,0,-3.425474680733517,decision_function
+SVM,3,273,0,0,-4.791692741473499,decision_function
+SVM,3,261,1,1,1.2204344558051883,decision_function
+SVM,3,103,0,0,-3.5076069475184983,decision_function
+SVM,3,101,0,0,-5.677062335457011,decision_function
+SVM,3,454,0,0,-2.0467006772397287,decision_function
+SVM,3,152,0,0,-3.7327433331551294,decision_function
+SVM,3,287,0,0,-4.486608912474852,decision_function
+SVM,3,225,0,1,0.1815236479332878,decision_function
+SVM,3,491,0,0,-0.09097736268316403,decision_function
+SVM,3,78,1,1,12.794227800440039,decision_function
+SVM,3,546,0,0,-4.343221232435015,decision_function
+SVM,3,142,0,0,-4.111526474464343,decision_function
+SVM,3,538,0,0,-3.888967371483689,decision_function
+SVM,3,567,1,1,11.787154046899529,decision_function
+SVM,3,354,0,0,-4.917457643903534,decision_function
+SVM,3,8,1,1,3.616135174643061,decision_function
+SVM,3,38,1,1,2.752983238971778,decision_function
+SVM,3,446,1,1,6.398131671365176,decision_function
+SVM,3,539,0,0,-4.693463066966531,decision_function
+SVM,3,422,0,0,-2.5016522627188653,decision_function
+SVM,3,513,0,0,-0.8407851232351238,decision_function
+SVM,3,153,0,0,-3.8036024224344107,decision_function
+SVM,3,93,0,0,-1.86846792782754,decision_function
+SVM,3,59,0,0,-4.224954656348219,decision_function
+SVM,3,229,1,1,1.1447575881770984,decision_function
+SVM,3,324,0,0,-3.0496522849854006,decision_function
+SVM,3,476,0,0,-1.157374025598843,decision_function
+SVM,4,27,1,1,3.9349428356104603,decision_function
+SVM,4,180,1,1,12.349197939108823,decision_function
+SVM,4,292,0,0,-2.215548753555762,decision_function
+SVM,4,52,0,0,-3.6521742029153152,decision_function
+SVM,4,43,1,1,1.3835065120692356,decision_function
+SVM,4,566,1,1,1.580902192966338,decision_function
+SVM,4,253,1,1,2.0708234480351315,decision_function
+SVM,4,173,0,0,-5.771711438304518,decision_function
+SVM,4,306,0,0,-4.219597085602739,decision_function
+SVM,4,263,1,0,-0.5652795527927843,decision_function
+SVM,4,160,0,0,-1.2554700859113233,decision_function
+SVM,4,339,1,1,11.255953926235808,decision_function
+SVM,4,150,0,0,-1.3217744128208402,decision_function
+SVM,4,378,0,0,-3.3076282495883866,decision_function
+SVM,4,211,0,0,-3.325015976303174,decision_function
+SVM,4,532,0,0,-2.5646725419472283,decision_function
+SVM,4,551,0,0,-3.6027616771603412,decision_function
+SVM,4,26,1,1,3.0909006797138012,decision_function
+SVM,4,565,1,1,6.14113885173828,decision_function
+SVM,4,104,0,0,-4.212776659011464,decision_function
+SVM,4,486,0,0,-1.8470137723937192,decision_function
+SVM,4,443,0,0,-5.91713835354113,decision_function
+SVM,4,439,0,0,-3.861857351260195,decision_function
+SVM,4,558,0,0,-2.276815673058021,decision_function
+SVM,4,227,0,0,-2.2334530016060476,decision_function
+SVM,4,305,0,0,-3.1736879580777746,decision_function
+SVM,4,182,1,1,2.2943434026536274,decision_function
+SVM,4,121,1,1,3.9327535201291006,decision_function
+SVM,4,501,1,1,2.041703352961182,decision_function
+SVM,4,297,1,0,-2.65611840948662,decision_function
+SVM,4,437,0,0,-2.137114826248361,decision_function
+SVM,4,124,0,0,-4.328345505694582,decision_function
+SVM,4,164,1,1,7.38288173579264,decision_function
+SVM,4,65,1,1,2.700665006519049,decision_function
+SVM,4,166,0,0,-5.522995699291354,decision_function
+SVM,4,389,1,1,3.671642106682558,decision_function
+SVM,4,298,0,0,-2.8193643075371106,decision_function
+SVM,4,132,1,1,2.4328920067600315,decision_function
+SVM,4,494,0,0,-2.7999708772611562,decision_function
+SVM,4,259,1,1,6.144618027537778,decision_function
+SVM,4,357,0,0,-2.9784266126582075,decision_function
+SVM,4,157,0,0,-1.1092944183664564,decision_function
+SVM,4,561,0,0,-3.972226778386979,decision_function
+SVM,4,134,1,1,4.829426281125112,decision_function
+SVM,4,223,1,1,2.7819956829917523,decision_function
+SVM,4,477,0,0,-3.876261062078978,decision_function
+SVM,4,175,0,0,-6.400166662339469,decision_function
+SVM,4,543,0,0,-1.1140896786632162,decision_function
+SVM,4,307,0,0,-6.330186144096782,decision_function
+SVM,4,368,1,1,9.584086582253978,decision_function
+SVM,4,249,0,0,-3.2729432527055984,decision_function
+SVM,4,151,0,0,-4.288871633466382,decision_function
+SVM,4,356,0,0,-1.9293988897141467,decision_function
+SVM,4,472,0,0,-2.298052180486419,decision_function
+SVM,4,521,1,1,9.912040437366901,decision_function
+SVM,4,518,0,0,-1.2576890424833742,decision_function
+SVM,4,303,0,0,-4.157666291527274,decision_function
+SVM,4,91,1,1,0.3766116952454617,decision_function
+SVM,4,220,0,0,-3.544236430931786,decision_function
+SVM,4,523,0,0,-1.4167541236283192,decision_function
+SVM,4,516,1,1,4.234194236336467,decision_function
+SVM,4,301,0,0,-3.357592695015395,decision_function
+SVM,4,537,0,0,-1.0609804553101263,decision_function
+SVM,4,525,0,0,-4.7710030072911955,decision_function
+SVM,4,405,0,0,-2.7296997887066787,decision_function
+SVM,4,202,1,1,9.360715694194543,decision_function
+SVM,4,497,0,0,-2.4511840362762847,decision_function
+SVM,4,54,1,1,1.0135798965130256,decision_function
+SVM,4,165,0,0,-2.358605285644156,decision_function
+SVM,4,133,0,0,-1.3849455121677998,decision_function
+SVM,4,360,0,0,-4.006314550717828,decision_function
+SVM,4,414,1,1,1.6818318267053805,decision_function
+SVM,4,419,0,0,-2.5478744905972768,decision_function
+SVM,4,545,0,0,-1.5556272125929205,decision_function
+SVM,4,274,1,1,2.3347130764690895,decision_function
+SVM,4,374,0,0,-3.0627588199651505,decision_function
+SVM,4,199,1,1,3.1249801799578485,decision_function
+SVM,4,276,0,0,-4.767873181369676,decision_function
+SVM,4,337,1,1,5.5973264150471245,decision_function
+SVM,4,148,0,0,-1.4404919632049165,decision_function
+SVM,4,197,1,0,-0.1477014399294454,decision_function
+SVM,4,432,1,1,5.267398477346607,decision_function
+SVM,4,81,0,0,-0.6433930992487227,decision_function
+SVM,4,21,0,0,-5.206195466441212,decision_function
+SVM,4,63,0,0,-6.374626323074661,decision_function
+SVM,4,159,0,0,-4.8192334796260035,decision_function
+SVM,4,392,1,1,4.843231195068544,decision_function
+SVM,4,112,0,0,-2.9911749919481814,decision_function
+SVM,4,549,0,0,-2.049061307624523,decision_function
+SVM,4,92,0,0,-2.756893411829136,decision_function
+SVM,4,335,1,1,5.130674303892366,decision_function
+SVM,5,10,1,1,1.1435553721474154,decision_function
+SVM,5,36,1,1,1.6591223898446386,decision_function
+SVM,5,171,1,1,1.1920778924320246,decision_function
+SVM,5,237,1,1,4.032275133439641,decision_function
+SVM,5,461,1,1,23.30274413558665,decision_function
+SVM,5,488,0,0,-2.108572434371025,decision_function
+SVM,5,390,0,0,-4.768785798351777,decision_function
+SVM,5,311,0,0,-2.155406408702538,decision_function
+SVM,5,473,0,0,-2.337556526458096,decision_function
+SVM,5,466,0,0,-0.3953087392427138,decision_function
+SVM,5,28,1,1,5.546488095089577,decision_function
+SVM,5,46,0,0,-4.916059983732935,decision_function
+SVM,5,384,0,0,-3.0551539279238646,decision_function
+SVM,5,552,0,0,-0.6839141361027569,decision_function
+SVM,5,97,0,0,-4.8895548143585215,decision_function
+SVM,5,122,1,1,11.255970306407603,decision_function
+SVM,5,555,0,0,-1.952669782752888,decision_function
+SVM,5,2,1,1,6.315520192401011,decision_function
+SVM,5,540,0,0,-4.270922948054417,decision_function
+SVM,5,44,1,1,0.9421482375379328,decision_function
+SVM,5,359,0,0,-2.7022237564937983,decision_function
+SVM,5,53,1,1,3.255349800468722,decision_function
+SVM,5,42,1,1,7.003847500716608,decision_function
+SVM,5,358,0,0,-4.452838355253669,decision_function
+SVM,5,143,0,0,-1.834569045060111,decision_function
+SVM,5,242,0,0,-1.5464270823736037,decision_function
+SVM,5,85,1,1,4.989034933567557,decision_function
+SVM,5,127,1,1,3.24907253529653,decision_function
+SVM,5,398,0,0,-4.303320424827168,decision_function
+SVM,5,106,0,0,-1.0817722709157225,decision_function
+SVM,5,367,0,0,-1.5447405311299565,decision_function
+SVM,5,48,0,0,-2.1697035408480345,decision_function
+SVM,5,30,1,1,7.88715193530011,decision_function
+SVM,5,278,0,0,-2.231562470256512,decision_function
+SVM,5,247,0,0,-2.2526824986148584,decision_function
+SVM,5,338,0,0,-3.327256504922482,decision_function
+SVM,5,117,1,1,3.1029091007813245,decision_function
+SVM,5,400,1,1,5.991924994684249,decision_function
+SVM,5,531,0,0,-1.378938909491545,decision_function
+SVM,5,498,1,1,3.751212953040373,decision_function
+SVM,5,319,0,0,-4.790195050367718,decision_function
+SVM,5,399,0,0,-2.7583412983885975,decision_function
+SVM,5,408,1,1,3.084587285130192,decision_function
+SVM,5,469,0,0,-0.6677380618486789,decision_function
+SVM,5,441,1,1,3.590649298450661,decision_function
+SVM,5,380,0,0,-2.1476148860664117,decision_function
+SVM,5,206,0,0,-3.749373493282965,decision_function
+SVM,5,490,0,0,-1.5370647925932177,decision_function
+SVM,5,260,1,1,6.837031132672647,decision_function
+SVM,5,416,0,0,-2.8086916863756373,decision_function
+SVM,5,290,0,0,-4.294620763442867,decision_function
+SVM,5,302,1,1,7.806083353664444,decision_function
+SVM,5,194,1,1,1.181940218263664,decision_function
+SVM,5,108,1,1,13.046488893029933,decision_function
+SVM,5,507,0,0,-4.032395943167855,decision_function
+SVM,5,499,1,1,6.33161645546867,decision_function
+SVM,5,403,0,0,-2.658849141001775,decision_function
+SVM,5,475,0,0,-2.162211393322479,decision_function
+SVM,5,295,0,0,-3.69933270788139,decision_function
+SVM,5,239,1,1,6.57928489298826,decision_function
+SVM,5,323,1,1,9.408822274892623,decision_function
+SVM,5,137,0,0,-3.430873939672634,decision_function
+SVM,5,77,1,1,4.314464930441041,decision_function
+SVM,5,370,1,1,5.203751268168762,decision_function
+SVM,5,462,0,0,-0.832037035373729,decision_function
+SVM,5,394,0,0,-1.7950693126194948,decision_function
+SVM,5,341,0,0,-3.257685118283436,decision_function
+SVM,5,135,1,0,-0.386387991162784,decision_function
+SVM,5,68,0,1,1.7075975717608718,decision_function
+SVM,5,265,1,1,12.851797148861243,decision_function
+SVM,5,412,0,0,-4.714339044492915,decision_function
+SVM,5,238,0,1,0.44075811802027864,decision_function
+SVM,5,62,1,1,3.129811355812781,decision_function
+SVM,5,344,0,0,-2.5808181370646204,decision_function
+SVM,5,334,0,0,-3.099630926783961,decision_function
+SVM,5,284,0,0,-2.9169530358641693,decision_function
+SVM,5,131,1,1,2.849409835702819,decision_function
+SVM,5,406,0,0,-0.9307199177662719,decision_function
+SVM,5,500,0,0,-1.5111267643052777,decision_function
+SVM,5,366,1,1,7.351746256981363,decision_function
+SVM,5,178,0,0,-3.1702552307193383,decision_function
+SVM,5,233,1,1,6.23715550709486,decision_function
+SVM,5,480,0,0,-2.8583209521638575,decision_function
+SVM,5,495,0,0,-0.8082137076964182,decision_function
+SVM,5,270,0,0,-3.7746395553112433,decision_function
+SVM,5,109,0,0,-0.9876473075482913,decision_function
+SVM,5,189,0,0,-3.735646259675792,decision_function
+SVM,5,291,0,0,-0.5258337042655112,decision_function
+SVM,5,49,0,0,-0.3307111104289602,decision_function
+SVM,5,333,0,0,-4.259113838316015,decision_function
+SVM,5,458,0,0,-1.4571754803979098,decision_function
+Logistic Regression,1,407,0,0,0.001095544143472739,probability
+Logistic Regression,1,430,1,1,0.9761694746218879,probability
+Logistic Regression,1,212,1,1,1.0,probability
+Logistic Regression,1,90,0,0,0.07929529152096174,probability
+Logistic Regression,1,67,0,0,0.0025420432903689285,probability
+Logistic Regression,1,262,1,1,0.9991059062239067,probability
+Logistic Regression,1,209,0,0,0.008372115736881782,probability
+Logistic Regression,1,373,1,1,0.9999990740958733,probability
+Logistic Regression,1,361,0,0,0.005158881968132381,probability
+Logistic Regression,1,372,1,1,0.9987688183977282,probability
+Logistic Regression,1,76,0,0,0.00023752348565651244,probability
+Logistic Regression,1,317,1,1,0.9993373214379399,probability
+Logistic Regression,1,514,1,1,0.6845761276002303,probability
+Logistic Regression,1,264,1,1,0.999945189502872,probability
+Logistic Regression,1,138,1,1,0.9999990963439994,probability
+Logistic Regression,1,215,1,0,0.30314044044990973,probability
+Logistic Regression,1,436,0,0,0.016174295252974473,probability
+Logistic Regression,1,524,0,0,0.00011189279777665303,probability
+Logistic Regression,1,246,0,0,0.0011559807751009242,probability
+Logistic Regression,1,224,0,0,0.029483781150293674,probability
+Logistic Regression,1,231,0,0,0.000370162659382237,probability
+Logistic Regression,1,114,0,0,0.00020660750590656407,probability
+Logistic Regression,1,304,0,0,0.00010814544308626759,probability
+Logistic Regression,1,423,0,0,0.027517647396426204,probability
+Logistic Regression,1,283,1,1,0.893393332820491,probability
+Logistic Regression,1,550,0,0,2.1100510796113758e-05,probability
+Logistic Regression,1,158,0,0,9.12922374318802e-05,probability
+Logistic Regression,1,340,0,0,0.11466482700011443,probability
+Logistic Regression,1,382,0,0,0.00015447763004740753,probability
+Logistic Regression,1,281,0,0,0.013305332684781903,probability
+Logistic Regression,1,364,0,0,0.0005231342334360047,probability
+Logistic Regression,1,187,0,0,0.010275298539595738,probability
+Logistic Regression,1,210,1,1,0.9999999590120968,probability
+Logistic Regression,1,542,0,1,0.5702467764223638,probability
+Logistic Regression,1,424,0,0,0.005353667536134056,probability
+Logistic Regression,1,460,1,1,0.9999999373892582,probability
+Logistic Regression,1,510,0,0,1.6340085699256698e-05,probability
+Logistic Regression,1,47,1,1,0.9893110532787659,probability
+Logistic Regression,1,481,0,0,0.030802463639289783,probability
+Logistic Regression,1,214,1,1,0.9989717237575421,probability
+Logistic Regression,1,355,0,0,0.002796064707183938,probability
+Logistic Regression,1,12,1,1,0.9999955416251514,probability
+Logistic Regression,1,426,0,0,0.00023032041891116618,probability
+Logistic Regression,1,564,1,1,0.9999999999841658,probability
+Logistic Regression,1,388,0,0,2.2903742257155147e-06,probability
+Logistic Regression,1,471,0,0,0.3360641520203555,probability
+Logistic Regression,1,23,1,1,0.9999999964021322,probability
+Logistic Regression,1,442,0,0,0.00013768871725564592,probability
+Logistic Regression,1,386,0,0,0.00015050843111417782,probability
+Logistic Regression,1,11,1,1,0.9968640295214843,probability
+Logistic Regression,1,463,0,0,0.002856340791550667,probability
+Logistic Regression,1,234,0,0,0.00012865773146650633,probability
+Logistic Regression,1,285,0,0,7.753358568632845e-05,probability
+Logistic Regression,1,141,1,1,0.9969630996383311,probability
+Logistic Regression,1,115,0,0,0.003977417579654903,probability
+Logistic Regression,1,33,1,1,0.9999973925432853,probability
+Logistic Regression,1,452,0,0,0.02225129808815335,probability
+Logistic Regression,1,147,0,0,0.005869779416734387,probability
+Logistic Regression,1,402,0,0,0.0002821917884597583,probability
+Logistic Regression,1,193,1,1,0.9837743292303465,probability
+Logistic Regression,1,255,1,0,0.47003875820189983,probability
+Logistic Regression,1,496,0,0,0.05922172442947141,probability
+Logistic Regression,1,396,0,0,0.2069947866974475,probability
+Logistic Regression,1,144,0,0,1.5971579791501427e-05,probability
+Logistic Regression,1,40,1,0,0.11606219110005901,probability
+Logistic Regression,1,293,0,0,0.003215735560462246,probability
+Logistic Regression,1,478,0,0,0.0003276389366083624,probability
+Logistic Regression,1,512,1,1,0.9977409473773845,probability
+Logistic Regression,1,557,0,0,0.0014920759260520743,probability
+Logistic Regression,1,365,1,1,0.9999914533702611,probability
+Logistic Regression,1,168,1,1,0.9999999794661645,probability
+Logistic Regression,1,377,0,0,0.07838126373588207,probability
+Logistic Regression,1,88,0,0,0.07362027609923258,probability
+Logistic Regression,1,248,0,0,0.08435511780647423,probability
+Logistic Regression,1,167,1,1,0.9966448739942153,probability
+Logistic Regression,1,232,0,0,0.05383778005857153,probability
+Logistic Regression,1,449,1,1,0.9999999680717248,probability
+Logistic Regression,1,129,1,1,0.9999973742891656,probability
+Logistic Regression,1,544,0,0,0.0024795555780167612,probability
+Logistic Regression,1,200,0,0,0.07508348513916717,probability
+Logistic Regression,1,474,0,0,7.304755982333383e-06,probability
+Logistic Regression,1,156,1,1,0.999850229050624,probability
+Logistic Regression,1,184,1,0,0.47827970710166173,probability
+Logistic Regression,1,445,0,0,0.10688428002521586,probability
+Logistic Regression,1,547,0,0,2.152033693896907e-05,probability
+Logistic Regression,1,55,0,0,0.00668886360608687,probability
+Logistic Regression,1,351,1,1,0.9979443850362633,probability
+Logistic Regression,1,363,0,1,0.5507579659385106,probability
+Logistic Regression,1,230,1,1,0.9997178883687758,probability
+Logistic Regression,1,192,0,0,1.6223173287876188e-07,probability
+Logistic Regression,1,415,0,0,0.0030477030563634856,probability
+Logistic Regression,2,170,0,0,0.0004691760478734982,probability
+Logistic Regression,2,353,1,1,0.9998742271501835,probability
+Logistic Regression,2,470,0,0,0.00235731186601985,probability
+Logistic Regression,2,45,1,1,0.9999976498009547,probability
+Logistic Regression,2,251,0,0,0.008818547897063983,probability
+Logistic Regression,2,286,0,0,0.0005259738593481138,probability
+Logistic Regression,2,299,0,0,0.00017898311405218433,probability
+Logistic Regression,2,18,1,1,0.9999999972903026,probability
+Logistic Regression,2,485,0,0,0.0014276210528502726,probability
+Logistic Regression,2,413,0,1,0.738753250841368,probability
+Logistic Regression,2,51,0,0,0.0008814393802807806,probability
+Logistic Regression,2,327,0,0,9.725206103768417e-05,probability
+Logistic Regression,2,316,0,0,1.7585993928868563e-05,probability
+Logistic Regression,2,520,0,0,0.00013339002984548366,probability
+Logistic Regression,2,310,0,0,0.0009839202924856515,probability
+Logistic Regression,2,201,1,1,0.9964439232958432,probability
+Logistic Regression,2,228,0,0,0.22840502908249063,probability
+Logistic Regression,2,268,0,0,0.0024029659920218396,probability
+Logistic Regression,2,517,1,1,0.9999187193054174,probability
+Logistic Regression,2,102,0,0,0.026275666928685857,probability
+Logistic Regression,2,72,1,1,0.9999953308177477,probability
+Logistic Regression,2,226,0,0,2.3644636540986763e-05,probability
+Logistic Regression,2,421,0,0,0.03907636618413064,probability
+Logistic Regression,2,312,0,0,0.00025541610361551006,probability
+Logistic Regression,2,331,0,0,0.016119494493230156,probability
+Logistic Regression,2,515,0,0,0.0027464176947829618,probability
+Logistic Regression,2,493,0,0,9.642464886117483e-06,probability
+Logistic Regression,2,163,0,0,0.0017935335071223113,probability
+Logistic Regression,2,203,1,1,0.9999996670708602,probability
+Logistic Regression,2,6,1,1,0.9999482412635837,probability
+Logistic Regression,2,376,0,0,1.940249098510149e-05,probability
+Logistic Regression,2,267,0,0,0.012191792007765484,probability
+Logistic Regression,2,204,0,0,0.24120128480313505,probability
+Logistic Regression,2,96,0,0,0.0004781597897918997,probability
+Logistic Regression,2,0,1,1,0.9999999991686648,probability
+Logistic Regression,2,140,0,0,1.4904439832561158e-06,probability
+Logistic Regression,2,322,0,0,0.0010661344937924764,probability
+Logistic Regression,2,119,1,1,0.9998607140598624,probability
+Logistic Regression,2,69,0,0,0.0007365568785238341,probability
+Logistic Regression,2,431,0,0,6.382230776927357e-05,probability
+Logistic Regression,2,17,1,1,0.999998507583223,probability
+Logistic Regression,2,342,0,0,0.0006262351968326885,probability
+Logistic Regression,2,467,0,0,0.00048062620444673586,probability
+Logistic Regression,2,254,1,1,0.9999983165851839,probability
+Logistic Regression,2,145,0,0,1.4966528975376606e-05,probability
+Logistic Regression,2,1,1,1,0.9998201773032137,probability
+Logistic Regression,2,95,1,1,0.999999237611083,probability
+Logistic Regression,2,401,0,0,0.0005477927677148383,probability
+Logistic Regression,2,235,0,0,0.011869088386384551,probability
+Logistic Regression,2,213,1,0,0.008833788193829534,probability
+Logistic Regression,2,313,0,0,5.1231436519214e-06,probability
+Logistic Regression,2,32,1,1,0.9999993588162134,probability
+Logistic Regression,2,31,1,1,0.9994212417679887,probability
+Logistic Regression,2,409,0,0,0.04166019011384221,probability
+Logistic Regression,2,181,1,1,0.9999999996138094,probability
+Logistic Regression,2,508,0,0,0.014650715784753493,probability
+Logistic Regression,2,87,1,1,0.9999998287221015,probability
+Logistic Regression,2,174,0,0,9.138463166318005e-06,probability
+Logistic Regression,2,535,1,1,0.9999998103466421,probability
+Logistic Regression,2,24,1,1,0.9999999979799858,probability
+Logistic Regression,2,57,1,1,0.9987548714221078,probability
+Logistic Regression,2,146,1,1,0.9561378224605138,probability
+Logistic Regression,2,541,0,0,0.27505714066780823,probability
+Logistic Regression,2,80,0,0,0.02102492701244529,probability
+Logistic Regression,2,29,1,1,0.9755450656326426,probability
+Logistic Regression,2,82,1,1,0.9999999999850893,probability
+Logistic Regression,2,530,0,0,0.10395119179539045,probability
+Logistic Regression,2,350,0,0,0.0008312475032079576,probability
+Logistic Regression,2,50,0,0,0.00589740012591556,probability
+Logistic Regression,2,35,1,1,0.9999659039201789,probability
+Logistic Regression,2,453,0,0,0.017733778624945205,probability
+Logistic Regression,2,320,0,0,7.161641029210151e-05,probability
+Logistic Regression,2,336,0,0,1.5540051778977356e-05,probability
+Logistic Regression,2,444,1,1,0.968777608599606,probability
+Logistic Regression,2,559,0,0,0.03083920767644986,probability
+Logistic Regression,2,379,1,1,0.9953437296930572,probability
+Logistic Regression,2,266,0,0,0.003039431220750512,probability
+Logistic Regression,2,149,0,0,0.0018962238728875978,probability
+Logistic Regression,2,9,1,1,0.9999123852920311,probability
+Logistic Regression,2,161,1,1,0.99997566224401,probability
+Logistic Regression,2,509,1,1,0.9970091285922773,probability
+Logistic Regression,2,56,1,1,0.9999998548409319,probability
+Logistic Regression,2,395,0,0,0.0011948644385873584,probability
+Logistic Regression,2,256,1,1,0.9999999839435953,probability
+Logistic Regression,2,562,1,1,0.9999997923728461,probability
+Logistic Regression,2,191,0,0,0.055406754030964595,probability
+Logistic Regression,2,136,0,0,0.0017754746639447106,probability
+Logistic Regression,2,457,0,0,0.09085288918616413,probability
+Logistic Regression,2,427,0,0,0.02861028904006428,probability
+Logistic Regression,2,527,0,0,0.001083522516706481,probability
+Logistic Regression,2,37,0,0,5.554729838898428e-05,probability
+Logistic Regression,3,84,0,0,0.08501173038649674,probability
+Logistic Regression,3,315,0,0,0.0128354393856639,probability
+Logistic Regression,3,526,0,0,0.3613275579106102,probability
+Logistic Regression,3,504,0,0,0.029364773967488395,probability
+Logistic Regression,3,236,1,1,0.9999526431016733,probability
+Logistic Regression,3,3,1,1,0.9673668177670602,probability
+Logistic Regression,3,110,0,0,0.012909139596251465,probability
+Logistic Regression,3,330,1,1,0.8467336896646284,probability
+Logistic Regression,3,425,0,0,0.010788394454743892,probability
+Logistic Regression,3,176,0,0,0.03584686114484477,probability
+Logistic Regression,3,326,0,0,0.06896605772625007,probability
+Logistic Regression,3,113,0,0,0.017648834569149112,probability
+Logistic Regression,3,16,1,1,0.8662744640568881,probability
+Logistic Regression,3,105,1,1,0.807399070577027,probability
+Logistic Regression,3,328,1,1,0.9343083189989763,probability
+Logistic Regression,3,404,0,0,0.017497350187874967,probability
+Logistic Regression,3,450,0,0,0.04687388645402626,probability
+Logistic Regression,3,252,1,1,0.9975792113972836,probability
+Logistic Regression,3,289,0,0,0.04205434061919987,probability
+Logistic Regression,3,417,1,1,0.9908294401301645,probability
+Logistic Regression,3,244,1,1,0.9752394106587783,probability
+Logistic Regression,3,257,1,1,0.947493381376519,probability
+Logistic Regression,3,288,0,0,0.054888777703376884,probability
+Logistic Regression,3,369,1,1,0.9996346876438035,probability
+Logistic Regression,3,482,0,0,0.2277471175078912,probability
+Logistic Regression,3,489,1,1,0.6888474208623847,probability
+Logistic Regression,3,186,1,1,0.9286616365685506,probability
+Logistic Regression,3,241,0,0,0.022258655703932317,probability
+Logistic Regression,3,243,0,0,0.09855247602597307,probability
+Logistic Regression,3,258,1,1,0.9927446005062585,probability
+Logistic Regression,3,391,0,0,0.00411810819641652,probability
+Logistic Regression,3,343,1,1,0.9971467872788655,probability
+Logistic Regression,3,79,0,0,0.0910051899645315,probability
+Logistic Regression,3,279,0,0,0.15202643516300435,probability
+Logistic Regression,3,195,0,0,0.06630247654021988,probability
+Logistic Regression,3,107,0,0,0.07225112207175156,probability
+Logistic Regression,3,352,1,1,0.9999930865879016,probability
+Logistic Regression,3,172,1,1,0.8962555955454705,probability
+Logistic Regression,3,13,1,0,0.4830673959075495,probability
+Logistic Regression,3,61,0,0,0.008881574536470097,probability
+Logistic Regression,3,434,0,0,0.15426399275544866,probability
+Logistic Regression,3,484,0,0,0.3910634879635011,probability
+Logistic Regression,3,272,1,1,0.9991166120535305,probability
+Logistic Regression,3,41,1,0,0.3726821305664031,probability
+Logistic Regression,3,240,0,0,0.10303843307663112,probability
+Logistic Regression,3,217,0,0,0.012721174576801721,probability
+Logistic Regression,3,271,0,0,0.025242387477578062,probability
+Logistic Regression,3,519,0,0,0.11334885225396091,probability
+Logistic Regression,3,89,0,0,0.4526354220099824,probability
+Logistic Regression,3,300,1,1,0.997746943763382,probability
+Logistic Regression,3,66,0,0,0.02532439156751971,probability
+Logistic Regression,3,397,0,0,0.05075998572793646,probability
+Logistic Regression,3,332,0,0,0.022053409768509138,probability
+Logistic Regression,3,19,0,0,0.22576552410061826,probability
+Logistic Regression,3,465,0,0,0.24358930961605618,probability
+Logistic Regression,3,126,1,1,0.6728406197933466,probability
+Logistic Regression,3,492,1,1,0.9553548806523939,probability
+Logistic Regression,3,58,0,0,0.023101598886194424,probability
+Logistic Regression,3,25,1,1,0.9966856835765449,probability
+Logistic Regression,3,155,0,0,0.07994489923351554,probability
+Logistic Regression,3,435,1,1,0.8162740840282827,probability
+Logistic Regression,3,15,1,1,0.9383468015297881,probability
+Logistic Regression,3,536,1,1,0.5397045411554652,probability
+Logistic Regression,3,185,0,0,0.011379579675055452,probability
+Logistic Regression,3,273,0,0,0.011109583697988245,probability
+Logistic Regression,3,261,1,1,0.6764682812052275,probability
+Logistic Regression,3,103,0,0,0.03341323540800737,probability
+Logistic Regression,3,101,0,0,0.0014931158072987152,probability
+Logistic Regression,3,454,0,0,0.10567331065448492,probability
+Logistic Regression,3,152,0,0,0.09938708058649295,probability
+Logistic Regression,3,287,0,0,0.01608522868330007,probability
+Logistic Regression,3,225,0,0,0.29249050729901677,probability
+Logistic Regression,3,491,0,0,0.4046710237989796,probability
+Logistic Regression,3,78,1,1,0.9996594167300771,probability
+Logistic Regression,3,546,0,0,0.008366800247249149,probability
+Logistic Regression,3,142,0,0,0.0448629430016418,probability
+Logistic Regression,3,538,0,0,0.005258802654921551,probability
+Logistic Regression,3,567,1,1,0.9998791099507147,probability
+Logistic Regression,3,354,0,0,0.00857352659255647,probability
+Logistic Regression,3,8,1,1,0.8927966302432484,probability
+Logistic Regression,3,38,1,0,0.05347882213212423,probability
+Logistic Regression,3,446,1,1,0.9881725553537137,probability
+Logistic Regression,3,539,0,0,0.010082407049669565,probability
+Logistic Regression,3,422,0,0,0.06667998249963923,probability
+Logistic Regression,3,513,0,0,0.2161346008024662,probability
+Logistic Regression,3,153,0,0,0.014438372379407842,probability
+Logistic Regression,3,93,0,0,0.14868932189359746,probability
+Logistic Regression,3,59,0,0,0.00466682861062148,probability
+Logistic Regression,3,229,1,1,0.7314131107641388,probability
+Logistic Regression,3,324,0,0,0.03992156270832305,probability
+Logistic Regression,3,476,0,0,0.34045580298055156,probability
+Logistic Regression,4,27,1,1,0.9999407936836785,probability
+Logistic Regression,4,180,1,1,0.9999999999999691,probability
+Logistic Regression,4,292,0,0,0.00440375170069956,probability
+Logistic Regression,4,52,0,0,0.00033086934992929677,probability
+Logistic Regression,4,43,1,1,0.9810459979009623,probability
+Logistic Regression,4,566,1,1,0.9921932500433045,probability
+Logistic Regression,4,253,1,1,0.9983225959077797,probability
+Logistic Regression,4,173,0,0,5.70513875675812e-07,probability
+Logistic Regression,4,306,0,0,4.7617689094795495e-05,probability
+Logistic Regression,4,263,1,1,0.5184552931511148,probability
+Logistic Regression,4,160,0,0,0.026502354899893804,probability
+Logistic Regression,4,339,1,1,0.999999999999319,probability
+Logistic Regression,4,150,0,0,0.06094941938238352,probability
+Logistic Regression,4,378,0,0,0.0007462583771441034,probability
+Logistic Regression,4,211,0,0,0.0004405705230569179,probability
+Logistic Regression,4,532,0,0,0.0043029403244934416,probability
+Logistic Regression,4,551,0,0,0.00021096146863063364,probability
+Logistic Regression,4,26,1,1,0.9999065139320283,probability
+Logistic Regression,4,565,1,1,0.9999998300478834,probability
+Logistic Regression,4,104,0,0,4.3084942828493964e-05,probability
+Logistic Regression,4,486,0,0,0.02267735560978527,probability
+Logistic Regression,4,443,0,0,2.4955968296313433e-06,probability
+Logistic Regression,4,439,0,0,0.000280298610398153,probability
+Logistic Regression,4,558,0,0,0.007294609499168223,probability
+Logistic Regression,4,227,0,0,0.019452238725744867,probability
+Logistic Regression,4,305,0,0,0.0006428012654760122,probability
+Logistic Regression,4,182,1,1,0.9986638676953594,probability
+Logistic Regression,4,121,1,1,0.9999637824560381,probability
+Logistic Regression,4,501,1,1,0.9924563676134385,probability
+Logistic Regression,4,297,1,0,0.001694681656466554,probability
+Logistic Regression,4,437,0,0,0.010428159211638385,probability
+Logistic Regression,4,124,0,0,9.462513963630157e-05,probability
+Logistic Regression,4,164,1,1,0.9999999958122714,probability
+Logistic Regression,4,65,1,1,0.9990409377571509,probability
+Logistic Regression,4,166,0,0,1.3483490425788158e-06,probability
+Logistic Regression,4,389,1,1,0.9999217396019084,probability
+Logistic Regression,4,298,0,0,0.004532676908891351,probability
+Logistic Regression,4,132,1,1,0.999209824087583,probability
+Logistic Regression,4,494,0,0,0.001862575483528503,probability
+Logistic Regression,4,259,1,1,0.9999998592825305,probability
+Logistic Regression,4,357,0,0,0.0011590340499613933,probability
+Logistic Regression,4,157,0,0,0.2056067430619669,probability
+Logistic Regression,4,561,0,0,1.729225090335835e-05,probability
+Logistic Regression,4,134,1,1,0.9999954649021193,probability
+Logistic Regression,4,223,1,1,0.9993180769504583,probability
+Logistic Regression,4,477,0,0,0.0003294333124590186,probability
+Logistic Regression,4,175,0,0,1.0773183607740227e-07,probability
+Logistic Regression,4,543,0,0,0.12685889618484486,probability
+Logistic Regression,4,307,0,0,2.945206875920569e-07,probability
+Logistic Regression,4,368,1,1,0.9999999999789015,probability
+Logistic Regression,4,249,0,0,0.0008127493333676627,probability
+Logistic Regression,4,151,0,0,2.7379627643770903e-05,probability
+Logistic Regression,4,356,0,0,0.014797668340458347,probability
+Logistic Regression,4,472,0,0,0.013192546226576887,probability
+Logistic Regression,4,521,1,1,0.9999999999835727,probability
+Logistic Regression,4,518,0,0,0.03604656663310446,probability
+Logistic Regression,4,303,0,0,3.687684159236808e-05,probability
+Logistic Regression,4,91,1,1,0.8482777270106473,probability
+Logistic Regression,4,220,0,0,0.0001895609286410885,probability
+Logistic Regression,4,523,0,0,0.053517466417821125,probability
+Logistic Regression,4,516,1,1,0.9999797694197929,probability
+Logistic Regression,4,301,0,0,0.0003979089685906521,probability
+Logistic Regression,4,537,0,0,0.1018344132017363,probability
+Logistic Regression,4,525,0,0,9.13350252952683e-06,probability
+Logistic Regression,4,405,0,0,0.0010984609153031695,probability
+Logistic Regression,4,202,1,1,0.9999999999452052,probability
+Logistic Regression,4,497,0,0,0.005187645727510915,probability
+Logistic Regression,4,54,1,1,0.9780018603707179,probability
+Logistic Regression,4,165,0,0,0.004844179074922105,probability
+Logistic Regression,4,133,0,0,0.11679858383164755,probability
+Logistic Regression,4,360,0,0,6.134583123660569e-05,probability
+Logistic Regression,4,414,1,1,0.9821916143172579,probability
+Logistic Regression,4,419,0,0,0.001175525444581984,probability
+Logistic Regression,4,545,0,0,0.028941386608386167,probability
+Logistic Regression,4,274,1,1,0.9981621149572585,probability
+Logistic Regression,4,374,0,0,0.001364344909441752,probability
+Logistic Regression,4,199,1,1,0.9998228824109738,probability
+Logistic Regression,4,276,0,0,1.0784947372496485e-05,probability
+Logistic Regression,4,337,1,1,0.9999996619231216,probability
+Logistic Regression,4,148,0,0,0.09620095876039882,probability
+Logistic Regression,4,197,1,1,0.5914907834622221,probability
+Logistic Regression,4,432,1,1,0.9999977116076162,probability
+Logistic Regression,4,81,0,0,0.29490213302309176,probability
+Logistic Regression,4,21,0,0,5.019382537195108e-06,probability
+Logistic Regression,4,63,0,0,2.6811467252331653e-07,probability
+Logistic Regression,4,159,0,0,9.6592154389562e-06,probability
+Logistic Regression,4,392,1,1,0.9999956384841849,probability
+Logistic Regression,4,112,0,0,0.0011441170494431757,probability
+Logistic Regression,4,549,0,0,0.006694332021676093,probability
+Logistic Regression,4,92,0,0,0.00451689238045184,probability
+Logistic Regression,4,335,1,1,0.99999764855729,probability
+Logistic Regression,5,10,1,1,0.7601902441918893,probability
+Logistic Regression,5,36,1,1,0.6524695821214195,probability
+Logistic Regression,5,171,1,1,0.6476091003477181,probability
+Logistic Regression,5,237,1,1,0.9685680182544507,probability
+Logistic Regression,5,461,1,1,0.9999995681284193,probability
+Logistic Regression,5,488,0,0,0.08519836395085868,probability
+Logistic Regression,5,390,0,0,0.010195064323143148,probability
+Logistic Regression,5,311,0,0,0.1013326134152518,probability
+Logistic Regression,5,473,0,0,0.093735435214903,probability
+Logistic Regression,5,466,0,0,0.20532513848066655,probability
+Logistic Regression,5,28,1,1,0.9903129868333738,probability
+Logistic Regression,5,46,0,0,0.0043645449130341775,probability
+Logistic Regression,5,384,0,0,0.04536267085339949,probability
+Logistic Regression,5,552,0,0,0.1639930571789801,probability
+Logistic Regression,5,97,0,0,0.014034481495965716,probability
+Logistic Regression,5,122,1,1,0.9999359633070062,probability
+Logistic Regression,5,555,0,0,0.08340093931394628,probability
+Logistic Regression,5,2,1,1,0.9977122264875585,probability
+Logistic Regression,5,540,0,0,0.02515898323959733,probability
+Logistic Regression,5,44,1,1,0.6549894525987573,probability
+Logistic Regression,5,359,0,0,0.036691156979475,probability
+Logistic Regression,5,53,1,1,0.9666729011111571,probability
+Logistic Regression,5,42,1,1,0.9990339400054654,probability
+Logistic Regression,5,358,0,0,0.008358303044881912,probability
+Logistic Regression,5,143,0,0,0.1188081626803338,probability
+Logistic Regression,5,242,0,0,0.1279234113724159,probability
+Logistic Regression,5,85,1,1,0.9886403532017172,probability
+Logistic Regression,5,127,1,1,0.9216475054701022,probability
+Logistic Regression,5,398,0,0,0.015318802408631716,probability
+Logistic Regression,5,106,0,0,0.2110058102387968,probability
+Logistic Regression,5,367,0,0,0.10044273943443024,probability
+Logistic Regression,5,48,0,0,0.05967728166032125,probability
+Logistic Regression,5,30,1,1,0.9985345956999295,probability
+Logistic Regression,5,278,0,0,0.08589149681358142,probability
+Logistic Regression,5,247,0,0,0.10369225372675651,probability
+Logistic Regression,5,338,0,0,0.03368391906774801,probability
+Logistic Regression,5,117,1,1,0.9546913024796325,probability
+Logistic Regression,5,400,1,1,0.9894409345824532,probability
+Logistic Regression,5,531,0,0,0.12126151920781783,probability
+Logistic Regression,5,498,1,1,0.9776110290535519,probability
+Logistic Regression,5,319,0,0,0.015728325454750707,probability
+Logistic Regression,5,399,0,0,0.0538541870134655,probability
+Logistic Regression,5,408,1,1,0.9638527884514082,probability
+Logistic Regression,5,469,0,0,0.29843490932987743,probability
+Logistic Regression,5,441,1,1,0.956920858770246,probability
+Logistic Regression,5,380,0,0,0.14496995027719176,probability
+Logistic Regression,5,206,0,0,0.01652924110504986,probability
+Logistic Regression,5,490,0,0,0.13601887993171802,probability
+Logistic Regression,5,260,1,1,0.9975435966703732,probability
+Logistic Regression,5,416,0,0,0.04673436346005259,probability
+Logistic Regression,5,290,0,0,0.4400399166490281,probability
+Logistic Regression,5,302,1,1,0.9985287076409828,probability
+Logistic Regression,5,194,1,1,0.7671307421528712,probability
+Logistic Regression,5,108,1,1,0.9999803222230792,probability
+Logistic Regression,5,507,0,0,0.04798774661372914,probability
+Logistic Regression,5,499,1,1,0.996585648215623,probability
+Logistic Regression,5,403,0,0,0.06703060592502523,probability
+Logistic Regression,5,475,0,0,0.06547896527999364,probability
+Logistic Regression,5,295,0,0,0.03399338697711481,probability
+Logistic Regression,5,239,1,1,0.9976251303884648,probability
+Logistic Regression,5,323,1,1,0.9998162521725916,probability
+Logistic Regression,5,137,0,0,0.034615886498773,probability
+Logistic Regression,5,77,1,1,0.9891079802672074,probability
+Logistic Regression,5,370,1,1,0.9799319674161717,probability
+Logistic Regression,5,462,0,0,0.16314972738798442,probability
+Logistic Regression,5,394,0,0,0.11179309564149911,probability
+Logistic Regression,5,341,0,0,0.021301927241068462,probability
+Logistic Regression,5,135,1,0,0.27579912750217384,probability
+Logistic Regression,5,68,0,0,0.10401918040503776,probability
+Logistic Regression,5,265,1,1,0.9999758765861815,probability
+Logistic Regression,5,412,0,0,0.008600685781085542,probability
+Logistic Regression,5,238,0,1,0.5938739481474835,probability
+Logistic Regression,5,62,1,1,0.9352789037441506,probability
+Logistic Regression,5,344,0,0,0.045972101830510294,probability
+Logistic Regression,5,334,0,0,0.04570064276157131,probability
+Logistic Regression,5,284,0,0,0.05330926726069702,probability
+Logistic Regression,5,131,1,1,0.8990032493176398,probability
+Logistic Regression,5,406,0,0,0.30696811934496177,probability
+Logistic Regression,5,500,0,0,0.31625067543923907,probability
+Logistic Regression,5,366,1,1,0.9991962384450096,probability
+Logistic Regression,5,178,0,0,0.03194510106188196,probability
+Logistic Regression,5,233,1,1,0.995111632850271,probability
+Logistic Regression,5,480,0,0,0.05646685942080746,probability
+Logistic Regression,5,495,0,0,0.36655656276754656,probability
+Logistic Regression,5,270,0,0,0.02369628771046741,probability
+Logistic Regression,5,109,0,0,0.1080692785994815,probability
+Logistic Regression,5,189,0,0,0.02229934725090242,probability
+Logistic Regression,5,291,0,0,0.4585587381459329,probability
+Logistic Regression,5,49,0,0,0.34747125682794344,probability
+Logistic Regression,5,333,0,0,0.014859778295584634,probability
+Logistic Regression,5,458,0,0,0.13089062493649947,probability
+CatBoost,1,407,0,0,0.00011818628447428802,probability
+CatBoost,1,430,1,1,0.9996571343100461,probability
+CatBoost,1,212,1,1,0.9967122231724574,probability
+CatBoost,1,90,0,0,0.003926248043536635,probability
+CatBoost,1,67,0,0,0.00017910718598130674,probability
+CatBoost,1,262,1,1,0.9998862475604746,probability
+CatBoost,1,209,0,0,0.02024122739824104,probability
+CatBoost,1,373,1,1,0.9993735077373455,probability
+CatBoost,1,361,0,0,0.00016258147279675286,probability
+CatBoost,1,372,1,1,0.9983042960119066,probability
+CatBoost,1,76,0,0,0.00037989841722893666,probability
+CatBoost,1,317,1,1,0.9997545218389127,probability
+CatBoost,1,514,1,1,0.5204726680320632,probability
+CatBoost,1,264,1,1,0.9999346863125081,probability
+CatBoost,1,138,1,1,0.99875514285425,probability
+CatBoost,1,215,1,1,0.9716597626982474,probability
+CatBoost,1,436,0,0,0.00017867357225618825,probability
+CatBoost,1,524,0,0,6.201399694985171e-05,probability
+CatBoost,1,246,0,0,0.0001590658828782073,probability
+CatBoost,1,224,0,0,0.0007311007795091622,probability
+CatBoost,1,231,0,0,0.0016430539309013905,probability
+CatBoost,1,114,0,0,6.11303773066076e-05,probability
+CatBoost,1,304,0,0,3.523549172351038e-05,probability
+CatBoost,1,423,0,0,0.001317199300202903,probability
+CatBoost,1,283,1,1,0.9988508773158575,probability
+CatBoost,1,550,0,0,0.0001572204423814087,probability
+CatBoost,1,158,0,0,8.700530427637036e-05,probability
+CatBoost,1,340,0,0,0.000720026964287607,probability
+CatBoost,1,382,0,0,0.00035890005198339686,probability
+CatBoost,1,281,0,0,0.0006358633772189982,probability
+CatBoost,1,364,0,0,5.9531737727405724e-05,probability
+CatBoost,1,187,0,0,0.0005330898940190479,probability
+CatBoost,1,210,1,1,0.9998934298420098,probability
+CatBoost,1,542,0,0,0.10688250907050438,probability
+CatBoost,1,424,0,0,0.0018856702217708108,probability
+CatBoost,1,460,1,1,0.9999595924365046,probability
+CatBoost,1,510,0,0,2.501781626746509e-05,probability
+CatBoost,1,47,1,1,0.992832106797221,probability
+CatBoost,1,481,0,0,0.004445499950278008,probability
+CatBoost,1,214,1,1,0.9997535232105916,probability
+CatBoost,1,355,0,0,0.00013101183826591414,probability
+CatBoost,1,12,1,1,0.9998554675003473,probability
+CatBoost,1,426,0,0,4.073188514061091e-05,probability
+CatBoost,1,564,1,1,0.999964528065814,probability
+CatBoost,1,388,0,0,5.260177303269395e-05,probability
+CatBoost,1,471,0,0,0.014057261279054883,probability
+CatBoost,1,23,1,1,0.9999598299313296,probability
+CatBoost,1,442,0,0,4.699548056327286e-05,probability
+CatBoost,1,386,0,0,1.8133391712270307e-05,probability
+CatBoost,1,11,1,1,0.9999660987721326,probability
+CatBoost,1,463,0,0,5.224730466351012e-05,probability
+CatBoost,1,234,0,0,7.630545374899605e-05,probability
+CatBoost,1,285,0,0,9.676557534010786e-05,probability
+CatBoost,1,141,1,1,0.9989647564604391,probability
+CatBoost,1,115,0,0,0.0005348933230106262,probability
+CatBoost,1,33,1,1,0.9999565669160604,probability
+CatBoost,1,452,0,0,0.0005259397812564403,probability
+CatBoost,1,147,0,0,0.0009367183808902571,probability
+CatBoost,1,402,0,0,1.5527297697695433e-05,probability
+CatBoost,1,193,1,1,0.532893802362411,probability
+CatBoost,1,255,1,0,0.08115602791750975,probability
+CatBoost,1,496,0,0,0.005608002519895745,probability
+CatBoost,1,396,0,0,0.3952270947689023,probability
+CatBoost,1,144,0,0,5.302361233164681e-05,probability
+CatBoost,1,40,1,0,0.031398764348154695,probability
+CatBoost,1,293,0,0,8.502710130454353e-05,probability
+CatBoost,1,478,0,0,6.569282170658341e-05,probability
+CatBoost,1,512,1,1,0.9979479346935132,probability
+CatBoost,1,557,0,0,0.0014742959739076843,probability
+CatBoost,1,365,1,1,0.9999004144967154,probability
+CatBoost,1,168,1,1,0.9999780945283432,probability
+CatBoost,1,377,0,0,0.0036863539356929063,probability
+CatBoost,1,88,0,0,0.00032680621544647345,probability
+CatBoost,1,248,0,0,0.006695799905252894,probability
+CatBoost,1,167,1,1,0.9993961297243099,probability
+CatBoost,1,232,0,0,0.0012262579334309416,probability
+CatBoost,1,449,1,1,0.9999344866251801,probability
+CatBoost,1,129,1,1,0.9999418764477241,probability
+CatBoost,1,544,0,0,0.0006447262615315766,probability
+CatBoost,1,200,0,0,0.000975077243874935,probability
+CatBoost,1,474,0,0,4.940929284974791e-05,probability
+CatBoost,1,156,1,1,0.9998894576440063,probability
+CatBoost,1,184,1,1,0.8108549471888397,probability
+CatBoost,1,445,0,0,0.0005796620145392767,probability
+CatBoost,1,547,0,0,2.061989608815837e-05,probability
+CatBoost,1,55,0,0,0.00024137394462051277,probability
+CatBoost,1,351,1,1,0.9997795870369567,probability
+CatBoost,1,363,0,0,0.19054220732171231,probability
+CatBoost,1,230,1,1,0.9996873222300724,probability
+CatBoost,1,192,0,0,0.0008082314953258463,probability
+CatBoost,1,415,0,0,0.00021109413834896813,probability
+CatBoost,2,170,0,0,4.029710595631102e-05,probability
+CatBoost,2,353,1,1,0.9999256527735413,probability
+CatBoost,2,470,0,0,0.00018709481331818267,probability
+CatBoost,2,45,1,1,0.9996931900000345,probability
+CatBoost,2,251,0,0,0.0007488950491983615,probability
+CatBoost,2,286,0,0,0.0004021381532292166,probability
+CatBoost,2,299,0,0,8.901855825356322e-05,probability
+CatBoost,2,18,1,1,0.9999789652300816,probability
+CatBoost,2,485,0,0,0.00250759992745695,probability
+CatBoost,2,413,0,1,0.6450949043975303,probability
+CatBoost,2,51,0,0,0.0001333949013853824,probability
+CatBoost,2,327,0,0,6.867927631723871e-05,probability
+CatBoost,2,316,0,0,4.8462220928856736e-05,probability
+CatBoost,2,520,0,0,0.00016085259378205506,probability
+CatBoost,2,310,0,0,0.00012922876091920997,probability
+CatBoost,2,201,1,1,0.999722135951467,probability
+CatBoost,2,228,0,0,0.008439875377425535,probability
+CatBoost,2,268,0,0,7.250245894987041e-05,probability
+CatBoost,2,517,1,1,0.999911588614999,probability
+CatBoost,2,102,0,0,0.0006001914899851473,probability
+CatBoost,2,72,1,1,0.9999821109209497,probability
+CatBoost,2,226,0,0,3.906100557144132e-05,probability
+CatBoost,2,421,0,0,0.0746401442898566,probability
+CatBoost,2,312,0,0,3.0435442820379065e-05,probability
+CatBoost,2,331,0,0,0.00016104864509309071,probability
+CatBoost,2,515,0,0,6.685226192060779e-05,probability
+CatBoost,2,493,0,0,6.663823160130863e-05,probability
+CatBoost,2,163,0,0,0.00043995723883909893,probability
+CatBoost,2,203,1,1,0.9996735273612857,probability
+CatBoost,2,6,1,1,0.9999104354007149,probability
+CatBoost,2,376,0,0,0.0017887365497867196,probability
+CatBoost,2,267,0,0,0.0005983475333027412,probability
+CatBoost,2,204,0,0,0.0032447656157457688,probability
+CatBoost,2,96,0,0,0.0003218844783589051,probability
+CatBoost,2,0,1,1,0.9989547504874803,probability
+CatBoost,2,140,0,0,3.6384772186699236e-05,probability
+CatBoost,2,322,0,0,4.480510915676119e-05,probability
+CatBoost,2,119,1,1,0.9926521183296738,probability
+CatBoost,2,69,0,0,0.0001963568857076805,probability
+CatBoost,2,431,0,0,7.932039865427941e-05,probability
+CatBoost,2,17,1,1,0.9999846544572034,probability
+CatBoost,2,342,0,0,4.135626139080019e-05,probability
+CatBoost,2,467,0,0,5.0952781683183645e-05,probability
+CatBoost,2,254,1,1,0.9998875089783332,probability
+CatBoost,2,145,0,0,6.574195522664781e-05,probability
+CatBoost,2,1,1,1,0.9896028866240838,probability
+CatBoost,2,95,1,1,0.9999783173527342,probability
+CatBoost,2,401,0,0,9.253125520393623e-05,probability
+CatBoost,2,235,0,0,0.001043859826172249,probability
+CatBoost,2,213,1,1,0.9966683758426303,probability
+CatBoost,2,313,0,0,4.619228284499916e-05,probability
+CatBoost,2,32,1,1,0.9999880379141762,probability
+CatBoost,2,31,1,1,0.9979187558475273,probability
+CatBoost,2,409,0,0,5.965777597244268e-05,probability
+CatBoost,2,181,1,1,0.9999565120345855,probability
+CatBoost,2,508,0,0,0.027439667924135328,probability
+CatBoost,2,87,1,1,0.9999591437710443,probability
+CatBoost,2,174,0,0,0.00011251479467654905,probability
+CatBoost,2,535,1,1,0.9999568562112483,probability
+CatBoost,2,24,1,1,0.9999760168224507,probability
+CatBoost,2,57,1,1,0.9999417509594576,probability
+CatBoost,2,146,1,0,0.09185261600547645,probability
+CatBoost,2,541,0,1,0.8559725552346635,probability
+CatBoost,2,80,0,0,0.00030727246047553035,probability
+CatBoost,2,29,1,1,0.9935274548078683,probability
+CatBoost,2,82,1,1,0.9999886794632499,probability
+CatBoost,2,530,0,0,0.0006172580885595225,probability
+CatBoost,2,350,0,0,7.061650651095131e-05,probability
+CatBoost,2,50,0,0,0.0008248736278019992,probability
+CatBoost,2,35,1,1,0.9999803297982142,probability
+CatBoost,2,453,0,0,0.00029748616680665406,probability
+CatBoost,2,320,0,0,6.52148906400608e-05,probability
+CatBoost,2,336,0,0,2.2816406737550717e-05,probability
+CatBoost,2,444,1,1,0.9939117929542661,probability
+CatBoost,2,559,0,0,0.006324610417202373,probability
+CatBoost,2,379,1,1,0.9784518762710841,probability
+CatBoost,2,266,0,0,0.00012336524159070025,probability
+CatBoost,2,149,0,0,0.000338659128919132,probability
+CatBoost,2,9,1,1,0.9713098511291531,probability
+CatBoost,2,161,1,1,0.9932035002464894,probability
+CatBoost,2,509,1,1,0.9999628324167155,probability
+CatBoost,2,56,1,1,0.9999637157653409,probability
+CatBoost,2,395,0,0,0.0002200794825116722,probability
+CatBoost,2,256,1,1,0.9999676007868045,probability
+CatBoost,2,562,1,1,0.9999615107084215,probability
+CatBoost,2,191,0,0,0.01957032799091006,probability
+CatBoost,2,136,0,0,0.0035661784334314293,probability
+CatBoost,2,457,0,0,0.0026519370203214833,probability
+CatBoost,2,427,0,0,0.00228045191226494,probability
+CatBoost,2,527,0,0,0.00014581722356518732,probability
+CatBoost,2,37,0,0,0.0004118715027946466,probability
+CatBoost,3,84,0,0,7.372835251907176e-05,probability
+CatBoost,3,315,0,0,5.4831353866323394e-05,probability
+CatBoost,3,526,0,0,0.007921661709383297,probability
+CatBoost,3,504,0,0,0.0010117389451838417,probability
+CatBoost,3,236,1,1,0.9999830948260756,probability
+CatBoost,3,3,1,1,0.9936451097161841,probability
+CatBoost,3,110,0,0,3.2677988268255926e-05,probability
+CatBoost,3,330,1,1,0.9984722188509381,probability
+CatBoost,3,425,0,0,0.00035948711158549553,probability
+CatBoost,3,176,0,0,0.00020641590472496226,probability
+CatBoost,3,326,0,0,0.0005588040897815095,probability
+CatBoost,3,113,0,0,5.3307363207239e-05,probability
+CatBoost,3,16,1,1,0.9995683302401792,probability
+CatBoost,3,105,1,1,0.8377725336542748,probability
+CatBoost,3,328,1,1,0.9999518784221578,probability
+CatBoost,3,404,0,0,0.00011004661520861827,probability
+CatBoost,3,450,0,0,0.0007011904904634848,probability
+CatBoost,3,252,1,1,0.9999413765602998,probability
+CatBoost,3,289,0,0,0.00020417892763100568,probability
+CatBoost,3,417,1,1,0.9999733766103652,probability
+CatBoost,3,244,1,1,0.9999733629752001,probability
+CatBoost,3,257,1,1,0.999739958299497,probability
+CatBoost,3,288,0,0,0.0006689704522949116,probability
+CatBoost,3,369,1,1,0.9999131223930835,probability
+CatBoost,3,482,0,0,0.00031385421638321063,probability
+CatBoost,3,489,1,1,0.9621177584848286,probability
+CatBoost,3,186,1,1,0.9980330808265875,probability
+CatBoost,3,241,0,0,0.000507581306139626,probability
+CatBoost,3,243,0,0,0.0022804457362268805,probability
+CatBoost,3,258,1,1,0.9999502829779476,probability
+CatBoost,3,391,0,0,5.1618316934409556e-05,probability
+CatBoost,3,343,1,1,0.9999517070604412,probability
+CatBoost,3,79,0,0,9.41934433314589e-05,probability
+CatBoost,3,279,0,0,4.05789011857245e-05,probability
+CatBoost,3,195,0,0,9.28892789971557e-05,probability
+CatBoost,3,107,0,0,0.0019443245773049314,probability
+CatBoost,3,352,1,1,0.999943674343656,probability
+CatBoost,3,172,1,1,0.9989980320033643,probability
+CatBoost,3,13,1,1,0.9558377459842731,probability
+CatBoost,3,61,0,0,0.00030624506114893137,probability
+CatBoost,3,434,0,0,5.442945491403648e-05,probability
+CatBoost,3,484,0,0,0.12856581815805013,probability
+CatBoost,3,272,1,1,0.9999543825564751,probability
+CatBoost,3,41,1,0,0.07594281719658452,probability
+CatBoost,3,240,0,0,1.8865975383151353e-05,probability
+CatBoost,3,217,0,0,0.0001535706760022623,probability
+CatBoost,3,271,0,0,5.0796198215646844e-05,probability
+CatBoost,3,519,0,0,0.0001460228037617124,probability
+CatBoost,3,89,0,0,0.19060659063389568,probability
+CatBoost,3,300,1,1,0.9999833461059926,probability
+CatBoost,3,66,0,0,0.0002148609939004573,probability
+CatBoost,3,397,0,0,2.260625121675953e-05,probability
+CatBoost,3,332,0,0,0.00014441207310843642,probability
+CatBoost,3,19,0,0,0.00039094108177464143,probability
+CatBoost,3,465,0,0,0.00820447147850821,probability
+CatBoost,3,126,1,1,0.9743842155922083,probability
+CatBoost,3,492,1,1,0.999911940007991,probability
+CatBoost,3,58,0,0,0.0002468936868409759,probability
+CatBoost,3,25,1,1,0.9996330859514829,probability
+CatBoost,3,155,0,0,7.589080250367898e-05,probability
+CatBoost,3,435,1,1,0.9970107065157031,probability
+CatBoost,3,15,1,1,0.9998606218275093,probability
+CatBoost,3,536,1,0,0.31697919480273967,probability
+CatBoost,3,185,0,0,0.0002848713841924007,probability
+CatBoost,3,273,0,0,0.0001362083691190705,probability
+CatBoost,3,261,1,1,0.976387983089666,probability
+CatBoost,3,103,0,0,0.0005122499990742725,probability
+CatBoost,3,101,0,0,7.093639931385396e-05,probability
+CatBoost,3,454,0,0,0.00029208047579960984,probability
+CatBoost,3,152,0,0,0.05994733646423701,probability
+CatBoost,3,287,0,0,2.5081951618116195e-05,probability
+CatBoost,3,225,0,0,0.042961922894644455,probability
+CatBoost,3,491,0,0,0.4147217331090816,probability
+CatBoost,3,78,1,1,0.9999543229030698,probability
+CatBoost,3,546,0,0,9.39762392688205e-05,probability
+CatBoost,3,142,0,0,0.00011956718604724162,probability
+CatBoost,3,538,0,0,0.0002939167322108822,probability
+CatBoost,3,567,1,1,0.9999747264535074,probability
+CatBoost,3,354,0,0,3.2611330570420074e-05,probability
+CatBoost,3,8,1,1,0.9983071179064686,probability
+CatBoost,3,38,1,0,0.2934484497380016,probability
+CatBoost,3,446,1,1,0.9999601549102932,probability
+CatBoost,3,539,0,0,0.0074153594747721945,probability
+CatBoost,3,422,0,0,0.00010404792902916382,probability
+CatBoost,3,513,0,0,0.0665866559640842,probability
+CatBoost,3,153,0,0,6.848973214623329e-05,probability
+CatBoost,3,93,0,0,0.0001739447176490785,probability
+CatBoost,3,59,0,0,0.00011956801462923305,probability
+CatBoost,3,229,1,1,0.9948921663489442,probability
+CatBoost,3,324,0,0,2.2694224837607557e-05,probability
+CatBoost,3,476,0,0,0.17048980572612615,probability
+CatBoost,4,27,1,1,0.9868108288011576,probability
+CatBoost,4,180,1,1,0.9967010663052022,probability
+CatBoost,4,292,0,0,0.01879004901256269,probability
+CatBoost,4,52,0,0,0.00503016206070547,probability
+CatBoost,4,43,1,1,0.9544592544632449,probability
+CatBoost,4,566,1,1,0.9643650766598344,probability
+CatBoost,4,253,1,1,0.9787927900057328,probability
+CatBoost,4,173,0,0,0.002878258433300895,probability
+CatBoost,4,306,0,0,0.0062570506759706416,probability
+CatBoost,4,263,1,1,0.732021084468693,probability
+CatBoost,4,160,0,0,0.027882464395693668,probability
+CatBoost,4,339,1,1,0.9950611987523393,probability
+CatBoost,4,150,0,0,0.028108680928911417,probability
+CatBoost,4,378,0,0,0.014539313302068509,probability
+CatBoost,4,211,0,0,0.00629347748208408,probability
+CatBoost,4,532,0,0,0.02960726942282869,probability
+CatBoost,4,551,0,0,0.016981719474789086,probability
+CatBoost,4,26,1,1,0.9889396196623931,probability
+CatBoost,4,565,1,1,0.9925932726792179,probability
+CatBoost,4,104,0,0,0.006483503589470136,probability
+CatBoost,4,486,0,0,0.056529602241735685,probability
+CatBoost,4,443,0,0,0.004873880807956138,probability
+CatBoost,4,439,0,0,0.010662540258554164,probability
+CatBoost,4,558,0,0,0.1613196426095568,probability
+CatBoost,4,227,0,0,0.10739683707328004,probability
+CatBoost,4,305,0,0,0.013770730856778539,probability
+CatBoost,4,182,1,1,0.9657845129210686,probability
+CatBoost,4,121,1,1,0.9885909692821551,probability
+CatBoost,4,501,1,1,0.9578630077721934,probability
+CatBoost,4,297,1,0,0.015052844528883945,probability
+CatBoost,4,437,0,0,0.024631985510869366,probability
+CatBoost,4,124,0,0,0.015087350802772796,probability
+CatBoost,4,164,1,1,0.9947817926510828,probability
+CatBoost,4,65,1,1,0.9818317292850244,probability
+CatBoost,4,166,0,0,0.004026755813420007,probability
+CatBoost,4,389,1,1,0.9922774395448658,probability
+CatBoost,4,298,0,0,0.040676639420481414,probability
+CatBoost,4,132,1,1,0.9820093902906276,probability
+CatBoost,4,494,0,0,0.022569181418611993,probability
+CatBoost,4,259,1,1,0.9934979679989872,probability
+CatBoost,4,357,0,0,0.014757992078162648,probability
+CatBoost,4,157,0,1,0.6550236923669023,probability
+CatBoost,4,561,0,0,0.015175830865999124,probability
+CatBoost,4,134,1,1,0.9880212966321786,probability
+CatBoost,4,223,1,1,0.9874617301493299,probability
+CatBoost,4,477,0,0,0.016316053213315317,probability
+CatBoost,4,175,0,0,0.003137417390747176,probability
+CatBoost,4,543,0,0,0.03928557994502763,probability
+CatBoost,4,307,0,0,0.0032370781151302578,probability
+CatBoost,4,368,1,1,0.9865373212627585,probability
+CatBoost,4,249,0,0,0.005482154352459193,probability
+CatBoost,4,151,0,0,0.08889902207615552,probability
+CatBoost,4,356,0,0,0.2056899989047905,probability
+CatBoost,4,472,0,0,0.11018919908958494,probability
+CatBoost,4,521,1,1,0.9960061408934249,probability
+CatBoost,4,518,0,0,0.06512545353875052,probability
+CatBoost,4,303,0,0,0.006592312144480681,probability
+CatBoost,4,91,1,1,0.7586305328767629,probability
+CatBoost,4,220,0,0,0.01069306312471554,probability
+CatBoost,4,523,0,0,0.08851732052273505,probability
+CatBoost,4,516,1,1,0.9895815641414955,probability
+CatBoost,4,301,0,0,0.012485274237951486,probability
+CatBoost,4,537,0,0,0.07184262849617944,probability
+CatBoost,4,525,0,0,0.004261158943409576,probability
+CatBoost,4,405,0,0,0.0077478249467514545,probability
+CatBoost,4,202,1,1,0.9965267884149441,probability
+CatBoost,4,497,0,0,0.02294623852518511,probability
+CatBoost,4,54,1,1,0.9076022668701487,probability
+CatBoost,4,165,0,0,0.05343525153755294,probability
+CatBoost,4,133,0,0,0.3045565071170701,probability
+CatBoost,4,360,0,0,0.008669485271583703,probability
+CatBoost,4,414,1,0,0.47853926912011496,probability
+CatBoost,4,419,0,0,0.016199447348556377,probability
+CatBoost,4,545,0,0,0.05919349486221565,probability
+CatBoost,4,274,1,1,0.8940868465969048,probability
+CatBoost,4,374,0,0,0.010030999728884495,probability
+CatBoost,4,199,1,1,0.9817154700568487,probability
+CatBoost,4,276,0,0,0.003583198664590636,probability
+CatBoost,4,337,1,1,0.9962162824616106,probability
+CatBoost,4,148,0,0,0.20835196437323167,probability
+CatBoost,4,197,1,1,0.9184372181634242,probability
+CatBoost,4,432,1,1,0.9914841993361839,probability
+CatBoost,4,81,0,1,0.743551260346808,probability
+CatBoost,4,21,0,0,0.0027631352702626425,probability
+CatBoost,4,63,0,0,0.00405131339040706,probability
+CatBoost,4,159,0,0,0.0028728270572729252,probability
+CatBoost,4,392,1,1,0.9945478536814508,probability
+CatBoost,4,112,0,0,0.4592821854875762,probability
+CatBoost,4,549,0,0,0.015452821718520065,probability
+CatBoost,4,92,0,0,0.05779207756098894,probability
+CatBoost,4,335,1,1,0.9931092491273974,probability
+CatBoost,5,10,1,1,0.9834814843132482,probability
+CatBoost,5,36,1,1,0.9843234401278139,probability
+CatBoost,5,171,1,1,0.943278511002486,probability
+CatBoost,5,237,1,1,0.9993819661877986,probability
+CatBoost,5,461,1,1,0.9999324490099162,probability
+CatBoost,5,488,0,0,0.00014982960857497105,probability
+CatBoost,5,390,0,0,1.8819499969687037e-05,probability
+CatBoost,5,311,0,0,0.001971896916727732,probability
+CatBoost,5,473,0,0,0.0014985705772742437,probability
+CatBoost,5,466,0,0,0.002748984102086481,probability
+CatBoost,5,28,1,1,0.9999389354993625,probability
+CatBoost,5,46,0,0,2.0278261957445476e-05,probability
+CatBoost,5,384,0,0,0.00010209031373101841,probability
+CatBoost,5,552,0,0,0.00019675124196619366,probability
+CatBoost,5,97,0,0,0.00042722073638039066,probability
+CatBoost,5,122,1,1,0.9997813750006369,probability
+CatBoost,5,555,0,0,0.00045718833933891805,probability
+CatBoost,5,2,1,1,0.9999552573238516,probability
+CatBoost,5,540,0,0,6.807411818591154e-05,probability
+CatBoost,5,44,1,1,0.859418161636066,probability
+CatBoost,5,359,0,0,0.00019596932360694982,probability
+CatBoost,5,53,1,1,0.998848557980721,probability
+CatBoost,5,42,1,1,0.999882496062622,probability
+CatBoost,5,358,0,0,0.0003358029632462278,probability
+CatBoost,5,143,0,0,0.00014391208510236442,probability
+CatBoost,5,242,0,0,0.007446101900271256,probability
+CatBoost,5,85,1,1,0.9999542057527375,probability
+CatBoost,5,127,1,1,0.9977025084621168,probability
+CatBoost,5,398,0,0,5.96713071708481e-05,probability
+CatBoost,5,106,0,0,0.000771820385019184,probability
+CatBoost,5,367,0,0,0.00021902986797011587,probability
+CatBoost,5,48,0,0,0.00010485513795162072,probability
+CatBoost,5,30,1,1,0.9999573745522109,probability
+CatBoost,5,278,0,0,0.0006753398334314958,probability
+CatBoost,5,247,0,0,0.006861717065118156,probability
+CatBoost,5,338,0,0,5.1927647649040455e-05,probability
+CatBoost,5,117,1,1,0.9998367983068415,probability
+CatBoost,5,400,1,1,0.9999449674533594,probability
+CatBoost,5,531,0,0,0.0005962442605900351,probability
+CatBoost,5,498,1,1,0.9998396777635616,probability
+CatBoost,5,319,0,0,0.0013545262120185971,probability
+CatBoost,5,399,0,0,0.00014397763989862218,probability
+CatBoost,5,408,1,1,0.9998584353763407,probability
+CatBoost,5,469,0,0,0.03767858681809118,probability
+CatBoost,5,441,1,1,0.9998045150760229,probability
+CatBoost,5,380,0,0,0.0013709382395586639,probability
+CatBoost,5,206,0,0,2.484126655157993e-05,probability
+CatBoost,5,490,0,0,0.00039699511699227094,probability
+CatBoost,5,260,1,1,0.9999617137937514,probability
+CatBoost,5,416,0,0,0.00019092490688729294,probability
+CatBoost,5,290,0,0,0.031824261605510475,probability
+CatBoost,5,302,1,1,0.9999652063943385,probability
+CatBoost,5,194,1,1,0.986868372690091,probability
+CatBoost,5,108,1,1,0.9999568164163561,probability
+CatBoost,5,507,0,0,0.00012405073713532696,probability
+CatBoost,5,499,1,1,0.9999738045012135,probability
+CatBoost,5,403,0,0,0.0005648535361049942,probability
+CatBoost,5,475,0,0,6.404704367426087e-05,probability
+CatBoost,5,295,0,0,2.8827272655157834e-05,probability
+CatBoost,5,239,1,1,0.9999423091299865,probability
+CatBoost,5,323,1,1,0.9999737770334093,probability
+CatBoost,5,137,0,0,6.049514217580758e-05,probability
+CatBoost,5,77,1,1,0.9993534953935067,probability
+CatBoost,5,370,1,1,0.9999673467956319,probability
+CatBoost,5,462,0,0,0.0010046693656224858,probability
+CatBoost,5,394,0,0,0.00010918521051678878,probability
+CatBoost,5,341,0,0,0.00016470658811553176,probability
+CatBoost,5,135,1,0,0.002062368625897741,probability
+CatBoost,5,68,0,0,0.03522846139076096,probability
+CatBoost,5,265,1,1,0.9999399412661975,probability
+CatBoost,5,412,0,0,0.00012751584442574106,probability
+CatBoost,5,238,0,0,0.10849739285860763,probability
+CatBoost,5,62,1,1,0.9998336713996341,probability
+CatBoost,5,344,0,0,0.00010454234478046918,probability
+CatBoost,5,334,0,0,6.445238733727011e-05,probability
+CatBoost,5,284,0,0,0.0005076045445814238,probability
+CatBoost,5,131,1,1,0.9998992738845845,probability
+CatBoost,5,406,0,0,0.030295768652730405,probability
+CatBoost,5,500,0,0,0.006859635189999668,probability
+CatBoost,5,366,1,1,0.9999426316931255,probability
+CatBoost,5,178,0,0,0.0027601349711787833,probability
+CatBoost,5,233,1,1,0.9998991471327769,probability
+CatBoost,5,480,0,0,8.791549825505388e-05,probability
+CatBoost,5,495,0,0,0.002862664202169083,probability
+CatBoost,5,270,0,0,0.0010808266471937324,probability
+CatBoost,5,109,0,0,0.0001967784507986369,probability
+CatBoost,5,189,0,0,5.4609067295334214e-05,probability
+CatBoost,5,291,0,0,0.045368606273997365,probability
+CatBoost,5,49,0,0,0.002500896672545145,probability
+CatBoost,5,333,0,0,3.219157323983238e-05,probability
+CatBoost,5,458,0,0,0.000576877457708509,probability

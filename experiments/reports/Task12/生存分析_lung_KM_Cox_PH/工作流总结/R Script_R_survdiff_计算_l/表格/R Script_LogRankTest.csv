@@ -1,0 +1,2 @@
+Test,ChiSquare,Df,PValue,N_Female,N_Male,Events_Female,Events_Male,Expected_Female,Expected_Male
+"Log-rank (Mantel-Cox), two-sided",10.0082,1,0.00155847,90,137,53,111,73.0421,90.9579

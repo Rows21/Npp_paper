@@ -1,0 +1,316 @@
+{
+  "WorkflowFile": "C:\\Users\\RW\\NPP\\SessionHistory\\2026-10-18_22_22_23_234e68\\\u751F\u5B58\u5206\u6790_KM_Cox_PH\u68C0\u9A8C\\\u751F\u5B58\u5206\u6790_KM_Cox_PH\u68C0\u9A8C.npp",
+  "CollectedAt": "2026-10-19T02:31:18.8337551Z",
+  "TotalNodes": 10,
+  "TotalFiles": 1,
+  "Nodes": [
+    {
+      "NodeId": "11:1",
+      "NodeName": "StatisticalSampleData",
+      "Remark": "\u6570\u636E\u6E90\uFF1AR survival \u5305 lung \u6570\u636E\u96C6\uFF08NCCTG \u80BA\u764C\uFF0C228 \u884C\uFF09\u3002",
+      "Directory": "C:\\Users\\RW\\NPP\\SessionHistory\\2026-10-18_22_22_23_234e68\\\u751F\u5B58\u5206\u6790_KM_Cox_PH\u68C0\u9A8C\\\u5DE5\u4F5C\u6D41\u603B\u7ED3\\StatisticalSampleData_\u6570\u636E",
+      "Files": [
+        "\u8868\u683C/StatisticalSampleData_Sample Data.csv"
+      ],
+      "Ports": [
+        {
+          "PortName": "Variable Outport",
+          "PortType": "Flow Variable",
+          "FileName": ""
+        },
+        {
+          "PortName": "Demo Data",
+          "PortType": "DataTable",
+          "FileName": ""
+        }
+      ]
+    },
+    {
+      "NodeId": "11:2",
+      "NodeName": "R Script",
+      "Remark": "R \u811A\u672C\uFF1A\u4FDD\u7559 time/status/age/sex/ph.ecog\uFF1B\u5220\u7F3A\u5931\u2192n=227\uFF1Bstatus \u91CD\u7F16\u7801 1=\u6B7B\u4EA1/0=\u5220\u5931\uFF1Bsex \u91CD\u7F16\u7801 Male/Female\uFF1B\u8F93\u51FA\u6E05\u6D17\u8868 \u002B \u6E05\u6D17\u6C47\u603B \u002B \u5206\u7EC4\u57FA\u7EBF\u3002",
+      "Directory": "C:\\Users\\RW\\NPP\\SessionHistory\\2026-10-18_22_22_23_234e68\\\u751F\u5B58\u5206\u6790_KM_Cox_PH\u68C0\u9A8C\\\u5DE5\u4F5C\u6D41\u603B\u7ED3\\R Script_R_\u811A\u672C_\u4FDD\u7559_time_st",
+      "Files": [
+        "\u8868\u683C/R Script_baseline_by_sex.csv",
+        "\u8868\u683C/R Script_cleaned_lung.csv",
+        "\u8868\u683C/R Script_cleaning_summary.csv"
+      ],
+      "Ports": [
+        {
+          "PortName": "Variable Outport",
+          "PortType": "Flow Variable",
+          "FileName": ""
+        },
+        {
+          "PortName": "resource:Npp.Core.Example.NodeFields.RScript_Table",
+          "PortType": "DataTable",
+          "FileName": ""
+        },
+        {
+          "PortName": "resource:Npp.Core.Example.NodeFields.RScript_DynamicOutputTable",
+          "PortType": "DataTable",
+          "FileName": ""
+        },
+        {
+          "PortName": "resource:Npp.Core.Example.NodeFields.RScript_DynamicOutputTable",
+          "PortType": "DataTable",
+          "FileName": ""
+        }
+      ]
+    },
+    {
+      "NodeId": "11:3",
+      "NodeName": "KM Survival Curve Analysis",
+      "Remark": "KM \u4F30\u8BA1\uFF1A\u6309 sex \u5206\u5C42\uFF0C\u8F93\u51FA\u4E2D\u4F4D\u751F\u5B58\u4E0E survfit RDS\u3002",
+      "Directory": "C:\\Users\\RW\\NPP\\SessionHistory\\2026-10-18_22_22_23_234e68\\\u751F\u5B58\u5206\u6790_KM_Cox_PH\u68C0\u9A8C\\\u5DE5\u4F5C\u6D41\u603B\u7ED3\\KM Survival Curve Analys",
+      "Files": [
+        "\u8868\u683C/KM Survival Curve Analysis_DownStream.csv",
+        "\u8868\u683C/KM Survival Curve Analysis_KM_table.csv",
+        "\u8868\u683C/KM Survival Curve Analysis_KM_value.csv",
+        "\u6A21\u578B/KM Survival Curve Analysis_Survfit Model.rds"
+      ],
+      "Ports": [
+        {
+          "PortName": "Variable Outport",
+          "PortType": "Flow Variable",
+          "FileName": ""
+        },
+        {
+          "PortName": "Down Stream Table",
+          "PortType": "DataTable",
+          "FileName": ""
+        },
+        {
+          "PortName": "Result Table",
+          "PortType": "DataTable",
+          "FileName": ""
+        },
+        {
+          "PortName": "KM Survival Table",
+          "PortType": "DataTable",
+          "FileName": ""
+        },
+        {
+          "PortName": "Survfit Model",
+          "PortType": "RdsURI",
+          "FileName": "KM Survival Curve Analysis_Survfit Model.rds"
+        }
+      ]
+    },
+    {
+      "NodeId": "11:4",
+      "NodeName": "KM Plot",
+      "Remark": "KM \u751F\u5B58\u66F2\u7EBF\u56FE\uFF08\u6309 sex \u5206\u5C42\uFF0C\u542B\u98CE\u9669\u8868\u4E0E p \u503C\uFF09\u3002",
+      "Directory": "C:\\Users\\RW\\NPP\\SessionHistory\\2026-10-18_22_22_23_234e68\\\u751F\u5B58\u5206\u6790_KM_Cox_PH\u68C0\u9A8C\\\u5DE5\u4F5C\u6D41\u603B\u7ED3\\KM Plot_KM_\u751F\u5B58\u66F2\u7EBF\u56FE_\u6309_sex_\u5206",
+      "Files": [
+        "\u56FE\u7247/KM Plot_KM Plot.svg"
+      ],
+      "Ports": [
+        {
+          "PortName": "Variable Outport",
+          "PortType": "Flow Variable",
+          "FileName": ""
+        },
+        {
+          "PortName": "KM Plot",
+          "PortType": "Plot",
+          "FileName": "KM Plot_KM Plot.svg"
+        }
+      ]
+    },
+    {
+      "NodeId": "11:5",
+      "NodeName": "KM Survival Multiple Comparisons",
+      "Remark": "log-rank \u591A\u7EC4\u6BD4\u8F83\uFF08\u4E24\u7EC4\u5373 log-rank p \u503C\u77E9\u9635\uFF09\u3002",
+      "Directory": "C:\\Users\\RW\\NPP\\SessionHistory\\2026-10-18_22_22_23_234e68\\\u751F\u5B58\u5206\u6790_KM_Cox_PH\u68C0\u9A8C\\\u5DE5\u4F5C\u6D41\u603B\u7ED3\\KM Survival Multiple Com",
+      "Files": [
+        "\u8868\u683C/KM Survival Multiple Comparisons_DownStream.csv",
+        "\u8868\u683C/KM Survival Multiple Comparisons_KM_mcPvalue.csv",
+        "\u6A21\u578B/KM Survival Multiple Comparisons_Rds Model URI.rds"
+      ],
+      "Ports": [
+        {
+          "PortName": "Variable Outport",
+          "PortType": "Flow Variable",
+          "FileName": ""
+        },
+        {
+          "PortName": "Down Stream Table",
+          "PortType": "DataTable",
+          "FileName": ""
+        },
+        {
+          "PortName": "P Value Result Table",
+          "PortType": "DataTable",
+          "FileName": ""
+        },
+        {
+          "PortName": "Rds Model URI",
+          "PortType": "RdsURI",
+          "FileName": "KM Survival Multiple Comparisons_Rds Model URI.rds"
+        }
+      ]
+    },
+    {
+      "NodeId": "11:6",
+      "NodeName": "COX Regression",
+      "Remark": "\u591A\u53D8\u91CF Cox \u6A21\u578B\uFF1Aage \u002B sex \u002B ph.ecog\uFF0CCOXType=1\uFF08\u666E\u901A COX\uFF09\uFF0Cefron \u7ED3\u5904\u7406\u3002",
+      "Directory": "C:\\Users\\RW\\NPP\\SessionHistory\\2026-10-18_22_22_23_234e68\\\u751F\u5B58\u5206\u6790_KM_Cox_PH\u68C0\u9A8C\\\u5DE5\u4F5C\u6D41\u603B\u7ED3\\COX Regression_\u591A\u53D8\u91CF_Cox_\u6A21",
+      "Files": [
+        "\u6A21\u578B/COX Regression_\u6A21\u578B\u7ED3\u679C\u6570\u636E.rds",
+        "\u8868\u683C/COX Regression_run_DownStream.csv",
+        "\u8868\u683C/COX Regression_run_MCOX_Cindex.csv",
+        "\u8868\u683C/COX Regression_run_MCOX_Coeff.csv",
+        "\u8868\u683C/COX Regression_run_MCOX_overall.csv"
+      ],
+      "Ports": [
+        {
+          "PortName": "Variable Outport",
+          "PortType": "Flow Variable",
+          "FileName": ""
+        },
+        {
+          "PortName": "Down Stream Table",
+          "PortType": "DataTable",
+          "FileName": ""
+        },
+        {
+          "PortName": "Result Table1",
+          "PortType": "DataTable",
+          "FileName": ""
+        },
+        {
+          "PortName": "Result Table2",
+          "PortType": "DataTable",
+          "FileName": ""
+        },
+        {
+          "PortName": "Result Table3",
+          "PortType": "DataTable",
+          "FileName": ""
+        },
+        {
+          "PortName": "\u6A21\u578B\u7ED3\u679C\u6570\u636E",
+          "PortType": "RdsURI",
+          "FileName": "COX Regression_\u6A21\u578B\u7ED3\u679C\u6570\u636E.rds"
+        }
+      ]
+    },
+    {
+      "NodeId": "11:7",
+      "NodeName": "Regression Model Forest Plot",
+      "Remark": "Forest plot HR and 95 percent CI",
+      "Directory": "C:\\Users\\RW\\NPP\\SessionHistory\\2026-10-18_22_22_23_234e68\\\u751F\u5B58\u5206\u6790_KM_Cox_PH\u68C0\u9A8C\\\u5DE5\u4F5C\u6D41\u603B\u7ED3\\Regression Model Forest ",
+      "Files": [
+        "\u8868\u683C/Regression Model Forest Plot_coefficients.csv",
+        "\u56FE\u7247/Regression Model Forest Plot_Surv Forest Plot.svg"
+      ],
+      "Ports": [
+        {
+          "PortName": "Variable Outport",
+          "PortType": "Flow Variable",
+          "FileName": ""
+        },
+        {
+          "PortName": "Surv Forest Plot",
+          "PortType": "Plot",
+          "FileName": "Regression Model Forest Plot_Surv Forest Plot.svg"
+        },
+        {
+          "PortName": "Model Coefficients",
+          "PortType": "DataTable",
+          "FileName": ""
+        }
+      ]
+    },
+    {
+      "NodeId": "11:8",
+      "NodeName": "COX Regression Proportional Hazards Test",
+      "Remark": "PH \u5047\u5B9A\u68C0\u9A8C\uFF1ASchoenfeld \u6B8B\u5DEE \u002B \u5404\u53D8\u91CF\u4E0E\u5168\u5C40\u68C0\u9A8C\u3002",
+      "Directory": "C:\\Users\\RW\\NPP\\SessionHistory\\2026-10-18_22_22_23_234e68\\\u751F\u5B58\u5206\u6790_KM_Cox_PH\u68C0\u9A8C\\\u5DE5\u4F5C\u6D41\u603B\u7ED3\\COX Regression Proportio",
+      "Files": [
+        "\u8868\u683C/COX Regression Proportional Hazards Test_DownStream.csv",
+        "\u6A21\u578B/COX Regression Proportional Hazards Test_Rds Model URI.rds",
+        "\u8868\u683C/COX Regression Proportional Hazards Test_phtestrestable.csv",
+        "\u8868\u683C/COX Regression Proportional Hazards Test_SchoenfeldResidual.csv"
+      ],
+      "Ports": [
+        {
+          "PortName": "Variable Outport",
+          "PortType": "Flow Variable",
+          "FileName": ""
+        },
+        {
+          "PortName": "Down Stream Table",
+          "PortType": "DataTable",
+          "FileName": ""
+        },
+        {
+          "PortName": "Result Table",
+          "PortType": "DataTable",
+          "FileName": ""
+        },
+        {
+          "PortName": "Schoenfeld Residual Table",
+          "PortType": "DataTable",
+          "FileName": ""
+        },
+        {
+          "PortName": "Rds Model URI",
+          "PortType": "RdsURI",
+          "FileName": "COX Regression Proportional Hazards Test_Rds Model URI.rds"
+        }
+      ]
+    },
+    {
+      "NodeId": "11:9",
+      "NodeName": "Schoenfeld Residual Plot",
+      "Remark": "Schoenfeld \u6B8B\u5DEE\u56FE\uFF1ATimeColumn=time_raw\uFF0CResidualColumn=residual_raw\uFF0CCovPValueColumn=covp\u3002",
+      "Directory": "C:\\Users\\RW\\NPP\\SessionHistory\\2026-10-18_22_22_23_234e68\\\u751F\u5B58\u5206\u6790_KM_Cox_PH\u68C0\u9A8C\\\u5DE5\u4F5C\u6D41\u603B\u7ED3\\Schoenfeld Residual Plot",
+      "Files": [
+        "\u56FE\u7247/Schoenfeld Residual Plot_Schoenfeld Residual Plot.svg"
+      ],
+      "Ports": [
+        {
+          "PortName": "Variable Outport",
+          "PortType": "Flow Variable",
+          "FileName": ""
+        },
+        {
+          "PortName": "Schoenfeld Residual Plot",
+          "PortType": "Plot",
+          "FileName": "Schoenfeld Residual Plot_Schoenfeld Residual Plot.svg"
+        }
+      ]
+    },
+    {
+      "NodeId": "11:10",
+      "NodeName": "R Script",
+      "Remark": "R \u811A\u672C\uFF1Asurvdiff \u53CC\u4FA7 log-rank \u68C0\u9A8C\uFF0C\u8F93\u51FA\u5206\u7EC4 O/E \u4E0E \u03C7\u00B2/df/p\u3002",
+      "Directory": "C:\\Users\\RW\\NPP\\SessionHistory\\2026-10-18_22_22_23_234e68\\\u751F\u5B58\u5206\u6790_KM_Cox_PH\u68C0\u9A8C\\\u5DE5\u4F5C\u6D41\u603B\u7ED3\\R Script_R_\u811A\u672C_survdiff_\u53CC",
+      "Files": [
+        "\u8868\u683C/R Script_logrank_groups.csv",
+        "\u8868\u683C/R Script_logrank_test.csv"
+      ],
+      "Ports": [
+        {
+          "PortName": "Variable Outport",
+          "PortType": "Flow Variable",
+          "FileName": ""
+        },
+        {
+          "PortName": "resource:Npp.Core.Example.NodeFields.RScript_Table",
+          "PortType": "DataTable",
+          "FileName": ""
+        },
+        {
+          "PortName": "resource:Npp.Core.Example.NodeFields.RScript_DynamicOutputTable",
+          "PortType": "DataTable",
+          "FileName": ""
+        }
+      ]
+    }
+  ],
+  "SkippedLargeFiles": [],
+  "Failed": []
+}

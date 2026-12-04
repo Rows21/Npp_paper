@@ -1,0 +1,11 @@
+"metric","CatBoost"
+"accuracy",0.972028
+"balanced_accuracy",0.962264
+"kappa",0.939097
+"mcc",0.940844
+"f1_macro",0.969523
+"precision_macro",0.978723
+"recall_macro",0.962264
+"log_loss",0.073414
+"brier",0.020561
+"roc_auc_macro",0.998113

@@ -1,0 +1,11 @@
+"metric","SVM"
+"accuracy",0.958042
+"balanced_accuracy",0.951153
+"kappa",0.90936
+"mcc",0.909775
+"f1_macro",0.95467
+"precision_macro",0.958653
+"recall_macro",0.951153
+"log_loss",0.119031
+"brier",0.03628
+"roc_auc_macro",0.990776

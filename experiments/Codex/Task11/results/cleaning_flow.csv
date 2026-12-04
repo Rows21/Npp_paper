@@ -1,0 +1,5 @@
+"stage","n"
+"Original dataset",228
+"Removed: missing requested variables",1
+"Removed: invalid time/status/sex after missingness",0
+"Cleaned dataset",227

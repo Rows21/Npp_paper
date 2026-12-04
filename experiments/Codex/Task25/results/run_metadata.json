@@ -1,0 +1,75 @@
+{
+  "completed_at_utc": "2026-10-21T01:25:02.328720+00:00",
+  "seed": 42,
+  "folds": 5,
+  "candidates_per_model": 24,
+  "parallel_jobs": 4,
+  "selection_metric": "mean_cv_roc_auc",
+  "selected_model": "LR",
+  "selection_tie_break": "First in RF, SVM, LR, CatBoost order",
+  "target_mapping": {
+    "0": "benign",
+    "1": "malignant"
+  },
+  "original_sklearn_target_mapping": {
+    "0": "malignant",
+    "1": "benign"
+  },
+  "n_samples": 569,
+  "n_features": 30,
+  "n_train": 455,
+  "n_test": 114,
+  "train_class_counts": {
+    "0": 285,
+    "1": 170
+  },
+  "test_class_counts": {
+    "0": 72,
+    "1": 42
+  },
+  "missing_feature_values": 0,
+  "feature_names": [
+    "mean radius",
+    "mean texture",
+    "mean perimeter",
+    "mean area",
+    "mean smoothness",
+    "mean compactness",
+    "mean concavity",
+    "mean concave points",
+    "mean symmetry",
+    "mean fractal dimension",
+    "radius error",
+    "texture error",
+    "perimeter error",
+    "area error",
+    "smoothness error",
+    "compactness error",
+    "concavity error",
+    "concave points error",
+    "symmetry error",
+    "fractal dimension error",
+    "worst radius",
+    "worst texture",
+    "worst perimeter",
+    "worst area",
+    "worst smoothness",
+    "worst compactness",
+    "worst concavity",
+    "worst concave points",
+    "worst symmetry",
+    "worst fractal dimension"
+  ],
+  "python_version": "3.12.14",
+  "package_versions": {
+    "numpy": "2.5.4",
+    "pandas": "3.0.6",
+    "scipy": "1.18.1",
+    "scikit-learn": "1.9.1",
+    "catboost": "1.2.10",
+    "matplotlib": "3.11.2",
+    "joblib": "1.6.0"
+  },
+  "elapsed_seconds": 82.94190809997963,
+  "cv_interpretation": "CV scores were used for tuning and selection and can be optimistic; test scores are held out."
+}

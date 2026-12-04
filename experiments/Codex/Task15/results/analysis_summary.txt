@@ -1,0 +1,80 @@
+SURVIVAL ANALYSIS: survival::lung
+
+                                                         step   n
+                                                Original rows 228
+                          Removed: missing selected variables   1
+ Removed: invalid time/status/sex after missing-value removal   0
+                                                Retained rows 227
+
+Overall summary:
+   n events censored age_mean   age_sd time_min_days time_max_days
+ 227    164       63 62.45815 9.092045             5          1022
+
+Summary by sex:
+    sex   n events censored age_mean   age_sd
+   Male 137    111       26 63.36496 9.168260
+ Female  90     53       37 61.07778 8.847304
+
+Cleaned data summary:
+      time            status            age            sex     
+ Min.   :   5.0   Min.   :0.0000   Min.   :39.00   Male  :137  
+ 1st Qu.: 168.5   1st Qu.:0.0000   1st Qu.:56.00   Female: 90  
+ Median : 259.0   Median :1.0000   Median :63.00               
+ Mean   : 306.3   Mean   :0.7225   Mean   :62.46               
+ 3rd Qu.: 399.0   3rd Qu.:1.0000   3rd Qu.:69.00               
+ Max.   :1022.0   Max.   :1.0000   Max.   :82.00               
+    ph.ecog      
+ Min.   :0.0000  
+ 1st Qu.:0.0000  
+ Median :1.0000  
+ Mean   :0.9515  
+ 3rd Qu.:1.0000  
+ Max.   :3.0000  
+
+KM median survival (95% CI, days):
+    sex median_days lower_95_days upper_95_days
+   Male         270           212           310
+ Female         426           345           524
+
+Two-sided log-rank test:
+               test    chisq df    p_value
+ Two-sided log-rank 10.00817  1 0.00155847
+
+Cox model (age per year; Female vs Male; ECOG per point):
+      term             comparison coefficient standard_error hazard_ratio
+       age         Age (per year)  0.01106676    0.009267411    1.0111282
+ sexFemale         Female vs Male -0.55261240    0.167739054    0.5754446
+   ph.ecog ECOG score (per point)  0.46372848    0.113577266    1.5899912
+  lower_95  upper_95         z      p_value
+ 0.9929281 1.0296620  1.194159 2.324157e-01
+ 0.4142130 0.7994351 -3.294477 9.860514e-04
+ 1.2726752 1.9864236  4.082934 4.447067e-05
+
+Schoenfeld proportional hazards tests (KM time transform):
+    term     chisq df   p_value
+     age 0.1879877  1 0.6645968
+     sex 2.3054372  1 0.1289220
+ ph.ecog 2.0542488  1 0.1517821
+  GLOBAL 4.4636576  3 0.2155549
+
+Validation:
+                                                                    check
+                                                Cleaning counts reconcile
+                                      Death/censor mapping matches source
+                                                   Group totals reconcile
+                                        Cox uses all cleaned observations
+ Log-rank statistic independently recovered from observed/expected events
+                                    Hazard ratios equal exp(coefficients)
+                        Wald confidence intervals independently recovered
+                                   KM estimates bounded and nonincreasing
+                          PH tests include valid global and term p-values
+ result
+   PASS
+   PASS
+   PASS
+   PASS
+   PASS
+   PASS
+   PASS
+   PASS
+   PASS
